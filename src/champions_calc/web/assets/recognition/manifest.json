@@ -1,0 +1,2109 @@
+[
+  {
+    "file": "mb_0018_9.png",
+    "key": "mb:0018:9",
+    "name": "ピジョット",
+    "formKey": "mb:0018:9",
+    "source": "https://www.serebii.net/pokedex-champions/icon/018.png"
+  },
+  {
+    "file": "mb_0018_10.png",
+    "key": "mb:0018:9",
+    "name": "メガピジョット",
+    "formKey": "mb:0018:10",
+    "source": "https://www.serebii.net/pokedex-champions/icon/018-m.png"
+  },
+  {
+    "file": "mb_0115_30.png",
+    "key": "mb:0115:30",
+    "name": "ガルーラ",
+    "formKey": "mb:0115:30",
+    "source": "https://www.serebii.net/pokedex-champions/icon/115.png"
+  },
+  {
+    "file": "mb_0115_31.png",
+    "key": "mb:0115:30",
+    "name": "メガガルーラ",
+    "formKey": "mb:0115:31",
+    "source": "https://www.serebii.net/pokedex-champions/icon/115-m.png"
+  },
+  {
+    "file": "mb_0128_36.png",
+    "key": "mb:0128:36",
+    "name": "ケンタロス（RFあり）",
+    "formKey": "mb:0128:36",
+    "source": "https://www.serebii.net/pokedex-champions/icon/128.png"
+  },
+  {
+    "file": "mb_0132_39.png",
+    "key": "mb:0132:39",
+    "name": "メタモン",
+    "formKey": "mb:0132:39",
+    "source": "https://www.serebii.net/pokedex-champions/icon/132.png"
+  },
+  {
+    "file": "mb_0143_45.png",
+    "key": "mb:0143:45",
+    "name": "カビゴン",
+    "formKey": "mb:0143:45",
+    "source": "https://www.serebii.net/pokedex-champions/icon/143.png"
+  },
+  {
+    "file": "mb_0351_102.png",
+    "key": "mb:0351:102",
+    "name": "ポワルン",
+    "formKey": "mb:0351:102",
+    "source": "https://www.serebii.net/pokedex-champions/icon/351.png"
+  },
+  {
+    "file": "mb_0398_119.png",
+    "key": "mb:0398:119",
+    "name": "ムクホーク",
+    "formKey": "mb:0398:119",
+    "source": "https://www.serebii.net/pokedex-champions/icon/398.png"
+  },
+  {
+    "file": "mb_0428_125.png",
+    "key": "mb:0428:125",
+    "name": "ミミロップ",
+    "formKey": "mb:0428:125",
+    "source": "https://www.serebii.net/pokedex-champions/icon/428.png"
+  },
+  {
+    "file": "mb_0428_126.png",
+    "key": "mb:0428:125",
+    "name": "メガミミロップ",
+    "formKey": "mb:0428:126",
+    "source": "https://www.serebii.net/pokedex-champions/icon/428-m.png"
+  },
+  {
+    "file": "mb_0505_156.png",
+    "key": "mb:0505:156",
+    "name": "ミルホッグ",
+    "formKey": "mb:0505:156",
+    "source": "https://www.serebii.net/pokedex-champions/icon/505.png"
+  },
+  {
+    "file": "mb_0531_164.png",
+    "key": "mb:0531:164",
+    "name": "タブンネ",
+    "formKey": "mb:0531:164",
+    "source": "https://www.serebii.net/pokedex-champions/icon/531.png"
+  },
+  {
+    "file": "mb_0531_165.png",
+    "key": "mb:0531:164",
+    "name": "メガタブンネ",
+    "formKey": "mb:0531:165",
+    "source": "https://www.serebii.net/pokedex-champions/icon/531-m.png"
+  },
+  {
+    "file": "mb_0571_276.png",
+    "key": "mb:0571:175",
+    "name": "Hゾロアーク",
+    "formKey": "mb:0571:276",
+    "source": "https://www.serebii.net/pokedex-champions/icon/571-h.png"
+  },
+  {
+    "file": "mb_0660_195.png",
+    "key": "mb:0660:195",
+    "name": "ホルード",
+    "formKey": "mb:0660:195",
+    "source": "https://www.serebii.net/pokedex-champions/icon/660.png"
+  },
+  {
+    "file": "mb_0668_198.png",
+    "key": "mb:0668:198",
+    "name": "カエンジシ",
+    "formKey": "mb:0668:198",
+    "source": "https://www.serebii.net/pokedex-champions/icon/668.png"
+  },
+  {
+    "file": "mb_0668_199.png",
+    "key": "mb:0668:198",
+    "name": "メガカエンジシ",
+    "formKey": "mb:0668:199",
+    "source": "https://www.serebii.net/pokedex-champions/icon/668-m.png"
+  },
+  {
+    "file": "mb_0676_202.png",
+    "key": "mb:0676:202",
+    "name": "トリミアン",
+    "formKey": "mb:0676:202",
+    "source": "https://www.serebii.net/pokedex-champions/icon/676.png"
+  },
+  {
+    "file": "mb_0695_218.png",
+    "key": "mb:0695:218",
+    "name": "エレザード",
+    "formKey": "mb:0695:218",
+    "source": "https://www.serebii.net/pokedex-champions/icon/695.png"
+  },
+  {
+    "file": "mb_0733_239.png",
+    "key": "mb:0733:239",
+    "name": "ドデカバシ",
+    "formKey": "mb:0733:239",
+    "source": "https://www.serebii.net/pokedex-champions/icon/733.png"
+  },
+  {
+    "file": "mb_0765_250.png",
+    "key": "mb:0765:250",
+    "name": "ヤレユータン",
+    "formKey": "mb:0765:250",
+    "source": "https://www.serebii.net/pokedex-champions/icon/765.png"
+  },
+  {
+    "file": "mb_0780_253.png",
+    "key": "mb:0780:253",
+    "name": "ジジーロン",
+    "formKey": "mb:0780:253",
+    "source": "https://www.serebii.net/pokedex-champions/icon/780.png"
+  },
+  {
+    "file": "mb_0780_254.png",
+    "key": "mb:0780:253",
+    "name": "メガジジーロン",
+    "formKey": "mb:0780:254",
+    "source": "https://www.serebii.net/pokedex-champions/icon/780-m.png"
+  },
+  {
+    "file": "mb_0899_280.png",
+    "key": "mb:0899:280",
+    "name": "アヤシシ",
+    "formKey": "mb:0899:280",
+    "source": "https://www.serebii.net/pokedex-champions/icon/899.png"
+  },
+  {
+    "file": "mb_0925_292.png",
+    "key": "mb:0925:292",
+    "name": "イッカネズミ",
+    "formKey": "mb:0925:292",
+    "source": "https://www.serebii.net/pokedex-champions/icon/925.png"
+  },
+  {
+    "file": "mb_0981_308.png",
+    "key": "mb:0981:308",
+    "name": "リキキリン",
+    "formKey": "mb:0981:308",
+    "source": "https://www.serebii.net/pokedex-champions/icon/981.png"
+  },
+  {
+    "file": "Charizard.png",
+    "key": "Charizard",
+    "name": "リザードン",
+    "formKey": "Charizard",
+    "source": "https://www.serebii.net/pokedex-champions/icon/006.png"
+  },
+  {
+    "file": "mb_0038_18.png",
+    "key": "mb:0038:18",
+    "name": "キュウコン（RFあり）",
+    "formKey": "mb:0038:18",
+    "source": "https://www.serebii.net/pokedex-champions/icon/038.png"
+  },
+  {
+    "file": "mb_0059_20.png",
+    "key": "mb:0059:20",
+    "name": "ウインディ（RFあり）",
+    "formKey": "mb:0059:20",
+    "source": "https://www.serebii.net/pokedex-champions/icon/059.png"
+  },
+  {
+    "file": "mb_0059_273.png",
+    "key": "mb:0059:20",
+    "name": "Hウインディ",
+    "formKey": "mb:0059:273",
+    "source": "https://www.serebii.net/pokedex-champions/icon/059-h.png"
+  },
+  {
+    "file": "mb_0128_287.png",
+    "key": "mb:0128:36",
+    "name": "Pケンタロス(炎)",
+    "formKey": "mb:0128:287",
+    "source": "https://www.serebii.net/pokedex-champions/icon/128-b.png"
+  },
+  {
+    "file": "mb_0136_42.png",
+    "key": "mb:0136:42",
+    "name": "ブースター",
+    "formKey": "mb:0136:42",
+    "source": "https://www.serebii.net/pokedex-champions/icon/136.png"
+  },
+  {
+    "file": "mb_0157_50.png",
+    "key": "mb:0157:50",
+    "name": "バクフーン（RFあり）",
+    "formKey": "mb:0157:50",
+    "source": "https://www.serebii.net/pokedex-champions/icon/157.png"
+  },
+  {
+    "file": "mb_0157_274.png",
+    "key": "mb:0157:50",
+    "name": "Hバクフーン",
+    "formKey": "mb:0157:274",
+    "source": "https://www.serebii.net/pokedex-champions/icon/157-h.png"
+  },
+  {
+    "file": "mb_0229_71.png",
+    "key": "mb:0229:71",
+    "name": "ヘルガー",
+    "formKey": "mb:0229:71",
+    "source": "https://www.serebii.net/pokedex-champions/icon/229.png"
+  },
+  {
+    "file": "mb_0229_72.png",
+    "key": "mb:0229:71",
+    "name": "メガヘルガー",
+    "formKey": "mb:0229:72",
+    "source": "https://www.serebii.net/pokedex-champions/icon/229-m.png"
+  },
+  {
+    "file": "mb_0257_77.png",
+    "key": "mb:0257:77",
+    "name": "バシャーモ",
+    "formKey": "mb:0257:77",
+    "source": "https://www.serebii.net/pokedex-champions/icon/257.png"
+  },
+  {
+    "file": "mb_0257_78.png",
+    "key": "mb:0257:77",
+    "name": "メガバシャーモ",
+    "formKey": "mb:0257:78",
+    "source": "https://www.serebii.net/pokedex-champions/icon/257-m.png"
+  },
+  {
+    "file": "mb_0323_96.png",
+    "key": "mb:0323:96",
+    "name": "バクーダ",
+    "formKey": "mb:0323:96",
+    "source": "https://www.serebii.net/pokedex-champions/icon/323.png"
+  },
+  {
+    "file": "mb_0323_97.png",
+    "key": "mb:0323:96",
+    "name": "メガバクーダ",
+    "formKey": "mb:0323:97",
+    "source": "https://www.serebii.net/pokedex-champions/icon/323-m.png"
+  },
+  {
+    "file": "mb_0324_98.png",
+    "key": "mb:0324:98",
+    "name": "コータス",
+    "formKey": "mb:0324:98",
+    "source": "https://www.serebii.net/pokedex-champions/icon/324.png"
+  },
+  {
+    "file": "mb_0392_117.png",
+    "key": "mb:0392:117",
+    "name": "ゴウカザル",
+    "formKey": "mb:0392:117",
+    "source": "https://www.serebii.net/pokedex-champions/icon/392.png"
+  },
+  {
+    "file": "mb_0479_147.png",
+    "key": "mb:0479:146",
+    "name": "ヒートロトム",
+    "formKey": "mb:0479:147",
+    "source": "https://www.serebii.net/pokedex-champions/icon/479-h.png"
+  },
+  {
+    "file": "mb_0500_153.png",
+    "key": "mb:0500:153",
+    "name": "エンブオー",
+    "formKey": "mb:0500:153",
+    "source": "https://www.serebii.net/pokedex-champions/icon/500.png"
+  },
+  {
+    "file": "mb_0500_154.png",
+    "key": "mb:0500:153",
+    "name": "メガエンブオー",
+    "formKey": "mb:0500:154",
+    "source": "https://www.serebii.net/pokedex-champions/icon/500-m.png"
+  },
+  {
+    "file": "mb_0514_159.png",
+    "key": "mb:0514:159",
+    "name": "バオッキー",
+    "formKey": "mb:0514:159",
+    "source": "https://www.serebii.net/pokedex-champions/icon/514.png"
+  },
+  {
+    "file": "mb_0609_181.png",
+    "key": "mb:0609:181",
+    "name": "シャンデラ",
+    "formKey": "mb:0609:181",
+    "source": "https://www.serebii.net/pokedex-champions/icon/609.png"
+  },
+  {
+    "file": "mb_0609_182.png",
+    "key": "mb:0609:181",
+    "name": "メガシャンデラ",
+    "formKey": "mb:0609:182",
+    "source": "https://www.serebii.net/pokedex-champions/icon/609-m.png"
+  },
+  {
+    "file": "mb_0637_188.png",
+    "key": "mb:0637:188",
+    "name": "ウルガモス",
+    "formKey": "mb:0637:188",
+    "source": "https://www.serebii.net/pokedex-champions/icon/637.png"
+  },
+  {
+    "file": "mb_0655_191.png",
+    "key": "mb:0655:191",
+    "name": "マフォクシー",
+    "formKey": "mb:0655:191",
+    "source": "https://www.serebii.net/pokedex-champions/icon/655.png"
+  },
+  {
+    "file": "mb_0655_192.png",
+    "key": "mb:0655:191",
+    "name": "メガマフォクシー",
+    "formKey": "mb:0655:192",
+    "source": "https://www.serebii.net/pokedex-champions/icon/655-m.png"
+  },
+  {
+    "file": "mb_0663_196.png",
+    "key": "mb:0663:196",
+    "name": "ファイアロー",
+    "formKey": "mb:0663:196",
+    "source": "https://www.serebii.net/pokedex-champions/icon/663.png"
+  },
+  {
+    "file": "mb_0727_237.png",
+    "key": "mb:0727:237",
+    "name": "ガオガエン",
+    "formKey": "mb:0727:237",
+    "source": "https://www.serebii.net/pokedex-champions/icon/727.png"
+  },
+  {
+    "file": "mb_0758_248.png",
+    "key": "mb:0758:248",
+    "name": "エンニュート",
+    "formKey": "mb:0758:248",
+    "source": "https://www.serebii.net/pokedex-champions/icon/758.png"
+  },
+  {
+    "file": "mb_0911_290.png",
+    "key": "mb:0911:290",
+    "name": "ラウドボーン",
+    "formKey": "mb:0911:290",
+    "source": "https://www.serebii.net/pokedex-champions/icon/911.png"
+  },
+  {
+    "file": "mb_0936_294.png",
+    "key": "mb:0936:294",
+    "name": "グレンアルマ",
+    "formKey": "mb:0936:294",
+    "source": "https://www.serebii.net/pokedex-champions/icon/936.png"
+  },
+  {
+    "file": "mb_0937_295.png",
+    "key": "mb:0937:295",
+    "name": "ソウブレイズ",
+    "formKey": "mb:0937:295",
+    "source": "https://www.serebii.net/pokedex-champions/icon/937.png"
+  },
+  {
+    "file": "mb_0952_297.png",
+    "key": "mb:0952:297",
+    "name": "スコヴィラン",
+    "formKey": "mb:0952:297",
+    "source": "https://www.serebii.net/pokedex-champions/icon/952.png"
+  },
+  {
+    "file": "mb_0009_5.png",
+    "key": "mb:0009:5",
+    "name": "カメックス",
+    "formKey": "mb:0009:5",
+    "source": "https://www.serebii.net/pokedex-champions/icon/009.png"
+  },
+  {
+    "file": "mb_0009_6.png",
+    "key": "mb:0009:5",
+    "name": "メガカメックス",
+    "formKey": "mb:0009:6",
+    "source": "https://www.serebii.net/pokedex-champions/icon/009-m.png"
+  },
+  {
+    "file": "mb_0080_26.png",
+    "key": "mb:0080:26",
+    "name": "ヤドラン（RFあり）",
+    "formKey": "mb:0080:26",
+    "source": "https://www.serebii.net/pokedex-champions/icon/080.png"
+  },
+  {
+    "file": "mb_0080_27.png",
+    "key": "mb:0080:26",
+    "name": "メガヤドラン",
+    "formKey": "mb:0080:27",
+    "source": "https://www.serebii.net/pokedex-champions/icon/080-m.png"
+  },
+  {
+    "file": "mb_0121_32.png",
+    "key": "mb:0121:32",
+    "name": "スターミー",
+    "formKey": "mb:0121:32",
+    "source": "https://www.serebii.net/pokedex-champions/icon/121.png"
+  },
+  {
+    "file": "mb_0121_33.png",
+    "key": "mb:0121:32",
+    "name": "メガスターミー",
+    "formKey": "mb:0121:33",
+    "source": "https://www.serebii.net/pokedex-champions/icon/121-m.png"
+  },
+  {
+    "file": "mb_0128_286.png",
+    "key": "mb:0128:36",
+    "name": "Pケンタロス(単)",
+    "formKey": "mb:0128:286",
+    "source": "https://www.serebii.net/pokedex-champions/icon/128-a.png"
+  },
+  {
+    "file": "mb_0130_37.png",
+    "key": "mb:0130:37",
+    "name": "ギャラドス",
+    "formKey": "mb:0130:37",
+    "source": "https://www.serebii.net/pokedex-champions/icon/130.png"
+  },
+  {
+    "file": "mb_0130_38.png",
+    "key": "mb:0130:37",
+    "name": "メガギャラドス",
+    "formKey": "mb:0130:38",
+    "source": "https://www.serebii.net/pokedex-champions/icon/130-m.png"
+  },
+  {
+    "file": "mb_0134_40.png",
+    "key": "mb:0134:40",
+    "name": "シャワーズ",
+    "formKey": "mb:0134:40",
+    "source": "https://www.serebii.net/pokedex-champions/icon/134.png"
+  },
+  {
+    "file": "mb_0160_51.png",
+    "key": "mb:0160:51",
+    "name": "オーダイル",
+    "formKey": "mb:0160:51",
+    "source": "https://www.serebii.net/pokedex-champions/icon/160.png"
+  },
+  {
+    "file": "mb_0160_52.png",
+    "key": "mb:0160:51",
+    "name": "メガオーダイル",
+    "formKey": "mb:0160:52",
+    "source": "https://www.serebii.net/pokedex-champions/icon/160-m.png"
+  },
+  {
+    "file": "mb_0184_56.png",
+    "key": "mb:0184:56",
+    "name": "マリルリ",
+    "formKey": "mb:0184:56",
+    "source": "https://www.serebii.net/pokedex-champions/icon/184.png"
+  },
+  {
+    "file": "mb_0186_57.png",
+    "key": "mb:0186:57",
+    "name": "ニョロトノ",
+    "formKey": "mb:0186:57",
+    "source": "https://www.serebii.net/pokedex-champions/icon/186.png"
+  },
+  {
+    "file": "mb_0199_60.png",
+    "key": "mb:0199:60",
+    "name": "ヤドキング（RFあり）",
+    "formKey": "mb:0199:60",
+    "source": "https://www.serebii.net/pokedex-champions/icon/199.png"
+  },
+  {
+    "file": "mb_0211_64.png",
+    "key": "mb:0211:64",
+    "name": "ハリーセン（RFあり →ハリーマン）",
+    "formKey": "mb:0211:64",
+    "source": "https://www.serebii.net/pokedex-champions/icon/211.png"
+  },
+  {
+    "file": "mb_0260_79.png",
+    "key": "mb:0260:79",
+    "name": "ラグラージ",
+    "formKey": "mb:0260:79",
+    "source": "https://www.serebii.net/pokedex-champions/icon/260.png"
+  },
+  {
+    "file": "mb_0260_80.png",
+    "key": "mb:0260:79",
+    "name": "メガラグラージ",
+    "formKey": "mb:0260:80",
+    "source": "https://www.serebii.net/pokedex-champions/icon/260-m.png"
+  },
+  {
+    "file": "mb_0279_81.png",
+    "key": "mb:0279:81",
+    "name": "ペリッパー",
+    "formKey": "mb:0279:81",
+    "source": "https://www.serebii.net/pokedex-champions/icon/279.png"
+  },
+  {
+    "file": "mb_0319_94.png",
+    "key": "mb:0319:94",
+    "name": "サメハダー",
+    "formKey": "mb:0319:94",
+    "source": "https://www.serebii.net/pokedex-champions/icon/319.png"
+  },
+  {
+    "file": "mb_0319_95.png",
+    "key": "mb:0319:94",
+    "name": "メガサメハダー",
+    "formKey": "mb:0319:95",
+    "source": "https://www.serebii.net/pokedex-champions/icon/319-m.png"
+  },
+  {
+    "file": "mb_0350_101.png",
+    "key": "mb:0350:101",
+    "name": "ミロカロス",
+    "formKey": "mb:0350:101",
+    "source": "https://www.serebii.net/pokedex-champions/icon/350.png"
+  },
+  {
+    "file": "mb_0395_118.png",
+    "key": "mb:0395:118",
+    "name": "エンペルト",
+    "formKey": "mb:0395:118",
+    "source": "https://www.serebii.net/pokedex-champions/icon/395.png"
+  },
+  {
+    "file": "mb_0479_148.png",
+    "key": "mb:0479:146",
+    "name": "ウォッシュロトム",
+    "formKey": "mb:0479:148",
+    "source": "https://www.serebii.net/pokedex-champions/icon/479-w.png"
+  },
+  {
+    "file": "mb_0503_155.png",
+    "key": "mb:0503:155",
+    "name": "ダイケンキ（RFあり）",
+    "formKey": "mb:0503:155",
+    "source": "https://www.serebii.net/pokedex-champions/icon/503.png"
+  },
+  {
+    "file": "mb_0503_275.png",
+    "key": "mb:0503:155",
+    "name": "Hダイケンキ",
+    "formKey": "mb:0503:275",
+    "source": "https://www.serebii.net/pokedex-champions/icon/503-h.png"
+  },
+  {
+    "file": "mb_0516_160.png",
+    "key": "mb:0516:160",
+    "name": "ヒヤッキー",
+    "formKey": "mb:0516:160",
+    "source": "https://www.serebii.net/pokedex-champions/icon/516.png"
+  },
+  {
+    "file": "mb_0658_193.png",
+    "key": "mb:0658:193",
+    "name": "ゲッコウガ",
+    "formKey": "mb:0658:193",
+    "source": "https://www.serebii.net/pokedex-champions/icon/658.png"
+  },
+  {
+    "file": "mb_0658_194.png",
+    "key": "mb:0658:193",
+    "name": "メガゲッコウガ",
+    "formKey": "mb:0658:194",
+    "source": "https://www.serebii.net/pokedex-champions/icon/658-m.png"
+  },
+  {
+    "file": "mb_0689_213.png",
+    "key": "mb:0689:213",
+    "name": "ガメノデス",
+    "formKey": "mb:0689:213",
+    "source": "https://www.serebii.net/pokedex-champions/icon/689.png"
+  },
+  {
+    "file": "mb_0693_217.png",
+    "key": "mb:0693:217",
+    "name": "ブロスター",
+    "formKey": "mb:0693:217",
+    "source": "https://www.serebii.net/pokedex-champions/icon/693.png"
+  },
+  {
+    "file": "mb_0730_238.png",
+    "key": "mb:0730:238",
+    "name": "アシレーヌ",
+    "formKey": "mb:0730:238",
+    "source": "https://www.serebii.net/pokedex-champions/icon/730.png"
+  },
+  {
+    "file": "mb_0748_245.png",
+    "key": "mb:0748:245",
+    "name": "ドヒドイデ",
+    "formKey": "mb:0748:245",
+    "source": "https://www.serebii.net/pokedex-champions/icon/748.png"
+  },
+  {
+    "file": "mb_0752_247.png",
+    "key": "mb:0752:247",
+    "name": "オニシズクモ",
+    "formKey": "mb:0752:247",
+    "source": "https://www.serebii.net/pokedex-champions/icon/752.png"
+  },
+  {
+    "file": "mb_0902_282.png",
+    "key": "mb:0902:282",
+    "name": "イダイトウ♂",
+    "formKey": "mb:0902:282",
+    "source": "https://www.serebii.net/pokedex-champions/icon/902.png"
+  },
+  {
+    "file": "mb_0902_283.png",
+    "key": "mb:0902:282",
+    "name": "イダイトウ♀",
+    "formKey": "mb:0902:283",
+    "source": "https://www.serebii.net/pokedex-champions/icon/902-f.png"
+  },
+  {
+    "file": "mb_0914_291.png",
+    "key": "mb:0914:291",
+    "name": "ウェーニバル",
+    "formKey": "mb:0914:291",
+    "source": "https://www.serebii.net/pokedex-champions/icon/914.png"
+  },
+  {
+    "file": "mb_0964_301.png",
+    "key": "mb:0964:301",
+    "name": "イルカマン(ナイーブ)",
+    "formKey": "mb:0964:301",
+    "source": "https://www.serebii.net/pokedex-champions/icon/964.png"
+  },
+  {
+    "file": "mb_0025_12.png",
+    "key": "mb:0025:12",
+    "name": "ピカチュウ",
+    "formKey": "mb:0025:12",
+    "source": "https://www.serebii.net/pokedex-champions/icon/025.png"
+  },
+  {
+    "file": "mb_0026_13.png",
+    "key": "Mega Raichu X",
+    "name": "ライチュウ（RFあり）",
+    "formKey": "mb:0026:13",
+    "source": "https://www.serebii.net/pokedex-champions/icon/026.png"
+  },
+  {
+    "file": "mb_0026_234.png",
+    "key": "Mega Raichu X",
+    "name": "Aライチュウ",
+    "formKey": "mb:0026:234",
+    "source": "https://www.serebii.net/pokedex-champions/icon/026-a.png"
+  },
+  {
+    "file": "Mega_Raichu_X.png",
+    "key": "Mega Raichu X",
+    "name": "メガライチュウX",
+    "formKey": "Mega Raichu X",
+    "source": "https://www.serebii.net/pokedex-champions/icon/026-mx.png"
+  },
+  {
+    "file": "mb_0135_41.png",
+    "key": "mb:0135:41",
+    "name": "サンダース",
+    "formKey": "mb:0135:41",
+    "source": "https://www.serebii.net/pokedex-champions/icon/135.png"
+  },
+  {
+    "file": "mb_0181_54.png",
+    "key": "mb:0181:54",
+    "name": "デンリュウ",
+    "formKey": "mb:0181:54",
+    "source": "https://www.serebii.net/pokedex-champions/icon/181.png"
+  },
+  {
+    "file": "mb_0181_55.png",
+    "key": "mb:0181:54",
+    "name": "メガデンリュウ",
+    "formKey": "mb:0181:55",
+    "source": "https://www.serebii.net/pokedex-champions/icon/181-m.png"
+  },
+  {
+    "file": "mb_0310_92.png",
+    "key": "mb:0310:92",
+    "name": "ライボルト",
+    "formKey": "mb:0310:92",
+    "source": "https://www.serebii.net/pokedex-champions/icon/310.png"
+  },
+  {
+    "file": "mb_0310_93.png",
+    "key": "mb:0310:92",
+    "name": "メガライボルト",
+    "formKey": "mb:0310:93",
+    "source": "https://www.serebii.net/pokedex-champions/icon/310-m.png"
+  },
+  {
+    "file": "mb_0405_121.png",
+    "key": "mb:0405:121",
+    "name": "レントラー",
+    "formKey": "mb:0405:121",
+    "source": "https://www.serebii.net/pokedex-champions/icon/405.png"
+  },
+  {
+    "file": "mb_0479_146.png",
+    "key": "mb:0479:146",
+    "name": "ロトム",
+    "formKey": "mb:0479:146",
+    "source": "https://www.serebii.net/pokedex-champions/icon/479.png"
+  },
+  {
+    "file": "mb_0479_150.png",
+    "key": "mb:0479:146",
+    "name": "スピンロトム",
+    "formKey": "mb:0479:150",
+    "source": "https://www.serebii.net/pokedex-champions/icon/479-s.png"
+  },
+  {
+    "file": "mb_0479_149.png",
+    "key": "mb:0479:146",
+    "name": "フロストロトム",
+    "formKey": "mb:0479:149",
+    "source": "https://www.serebii.net/pokedex-champions/icon/479-f.png"
+  },
+  {
+    "file": "mb_0587_178.png",
+    "key": "mb:0587:178",
+    "name": "エモンガ",
+    "formKey": "mb:0587:178",
+    "source": "https://www.serebii.net/pokedex-champions/icon/587.png"
+  },
+  {
+    "file": "mb_0604_179.png",
+    "key": "mb:0604:179",
+    "name": "シビルドン",
+    "formKey": "mb:0604:179",
+    "source": "https://www.serebii.net/pokedex-champions/icon/604.png"
+  },
+  {
+    "file": "mb_0604_180.png",
+    "key": "mb:0604:179",
+    "name": "メガシビルドン",
+    "formKey": "mb:0604:180",
+    "source": "https://www.serebii.net/pokedex-champions/icon/604-m.png"
+  },
+  {
+    "file": "mb_0618_184.png",
+    "key": "mb:0618:184",
+    "name": "マッギョ（RFあり）",
+    "formKey": "mb:0618:184",
+    "source": "https://www.serebii.net/pokedex-champions/icon/618.png"
+  },
+  {
+    "file": "mb_0702_224.png",
+    "key": "mb:0702:224",
+    "name": "デデンネ",
+    "formKey": "mb:0702:224",
+    "source": "https://www.serebii.net/pokedex-champions/icon/702.png"
+  },
+  {
+    "file": "mb_0877_271.png",
+    "key": "mb:0877:271",
+    "name": "モルペコ",
+    "formKey": "mb:0877:271",
+    "source": "https://www.serebii.net/pokedex-champions/icon/877.png"
+  },
+  {
+    "file": "mb_0939_296.png",
+    "key": "mb:0939:296",
+    "name": "ハラバリー",
+    "formKey": "mb:0939:296",
+    "source": "https://www.serebii.net/pokedex-champions/icon/939.png"
+  },
+  {
+    "file": "mb_0003_0.png",
+    "key": "mb:0003:0",
+    "name": "フシギバナ",
+    "formKey": "mb:0003:0",
+    "source": "https://www.serebii.net/pokedex-champions/icon/003.png"
+  },
+  {
+    "file": "mb_0003_1.png",
+    "key": "mb:0003:0",
+    "name": "メガフシギバナ",
+    "formKey": "mb:0003:1",
+    "source": "https://www.serebii.net/pokedex-champions/icon/003-m.png"
+  },
+  {
+    "file": "mb_0045_19.png",
+    "key": "mb:0045:19",
+    "name": "ラフレシア",
+    "formKey": "mb:0045:19",
+    "source": "https://www.serebii.net/pokedex-champions/icon/045.png"
+  },
+  {
+    "file": "mb_0071_24.png",
+    "key": "mb:0071:24",
+    "name": "ウツボット",
+    "formKey": "mb:0071:24",
+    "source": "https://www.serebii.net/pokedex-champions/icon/071.png"
+  },
+  {
+    "file": "mb_0071_25.png",
+    "key": "mb:0071:24",
+    "name": "メガウツボット",
+    "formKey": "mb:0071:25",
+    "source": "https://www.serebii.net/pokedex-champions/icon/071-m.png"
+  },
+  {
+    "file": "mb_0154_48.png",
+    "key": "mb:0154:48",
+    "name": "メガニウム",
+    "formKey": "mb:0154:48",
+    "source": "https://www.serebii.net/pokedex-champions/icon/154.png"
+  },
+  {
+    "file": "mb_0154_49.png",
+    "key": "mb:0154:48",
+    "name": "メガメガニウム",
+    "formKey": "mb:0154:49",
+    "source": "https://www.serebii.net/pokedex-champions/icon/154-m.png"
+  },
+  {
+    "file": "mb_0254_75.png",
+    "key": "mb:0254:75",
+    "name": "ジュカイン",
+    "formKey": "mb:0254:75",
+    "source": "https://www.serebii.net/pokedex-champions/icon/254.png"
+  },
+  {
+    "file": "mb_0254_76.png",
+    "key": "mb:0254:75",
+    "name": "メガジュカイン",
+    "formKey": "mb:0254:76",
+    "source": "https://www.serebii.net/pokedex-champions/icon/254-m.png"
+  },
+  {
+    "file": "mb_0389_116.png",
+    "key": "mb:0389:116",
+    "name": "ドダイトス",
+    "formKey": "mb:0389:116",
+    "source": "https://www.serebii.net/pokedex-champions/icon/389.png"
+  },
+  {
+    "file": "mb_0407_122.png",
+    "key": "mb:0407:122",
+    "name": "ロズレイド",
+    "formKey": "mb:0407:122",
+    "source": "https://www.serebii.net/pokedex-champions/icon/407.png"
+  },
+  {
+    "file": "mb_0460_134.png",
+    "key": "mb:0460:134",
+    "name": "ユキノオー",
+    "formKey": "mb:0460:134",
+    "source": "https://www.serebii.net/pokedex-champions/icon/460.png"
+  },
+  {
+    "file": "mb_0460_135.png",
+    "key": "mb:0460:134",
+    "name": "メガユキノオー",
+    "formKey": "mb:0460:135",
+    "source": "https://www.serebii.net/pokedex-champions/icon/460-m.png"
+  },
+  {
+    "file": "mb_0470_138.png",
+    "key": "mb:0470:138",
+    "name": "リーフィア",
+    "formKey": "mb:0470:138",
+    "source": "https://www.serebii.net/pokedex-champions/icon/470.png"
+  },
+  {
+    "file": "mb_0497_152.png",
+    "key": "mb:0497:152",
+    "name": "ジャローダ",
+    "formKey": "mb:0497:152",
+    "source": "https://www.serebii.net/pokedex-champions/icon/497.png"
+  },
+  {
+    "file": "mb_0512_158.png",
+    "key": "mb:0512:158",
+    "name": "ヤナッキー",
+    "formKey": "mb:0512:158",
+    "source": "https://www.serebii.net/pokedex-champions/icon/512.png"
+  },
+  {
+    "file": "mb_0547_169.png",
+    "key": "mb:0547:169",
+    "name": "エルフーン",
+    "formKey": "mb:0547:169",
+    "source": "https://www.serebii.net/pokedex-champions/icon/547.png"
+  },
+  {
+    "file": "mb_0652_189.png",
+    "key": "mb:0652:189",
+    "name": "ブリガロン",
+    "formKey": "mb:0652:189",
+    "source": "https://www.serebii.net/pokedex-champions/icon/652.png"
+  },
+  {
+    "file": "mb_0652_190.png",
+    "key": "mb:0652:189",
+    "name": "メガブリガロン",
+    "formKey": "mb:0652:190",
+    "source": "https://www.serebii.net/pokedex-champions/icon/652-m.png"
+  },
+  {
+    "file": "mb_0709_227.png",
+    "key": "mb:0709:227",
+    "name": "オーロット",
+    "formKey": "mb:0709:227",
+    "source": "https://www.serebii.net/pokedex-champions/icon/709.png"
+  },
+  {
+    "file": "mb_0711_228.png",
+    "key": "mb:0711:228",
+    "name": "パンプジン(中玉)",
+    "formKey": "mb:0711:228",
+    "source": "https://www.serebii.net/pokedex-champions/icon/711.png"
+  },
+  {
+    "file": "mb_0711_229.png",
+    "key": "mb:0711:228",
+    "name": "パンプジン(小玉)",
+    "formKey": "mb:0711:229",
+    "source": "https://www.serebii.net/pokedex-champions/icon/711-s.png"
+  },
+  {
+    "file": "mb_0711_230.png",
+    "key": "mb:0711:228",
+    "name": "パンプジン(大玉)",
+    "formKey": "mb:0711:230",
+    "source": "https://www.serebii.net/pokedex-champions/icon/711-l.png"
+  },
+  {
+    "file": "mb_0724_236.png",
+    "key": "mb:0724:236",
+    "name": "ジュナイパー（RFあり）",
+    "formKey": "mb:0724:236",
+    "source": "https://www.serebii.net/pokedex-champions/icon/724.png"
+  },
+  {
+    "file": "mb_0724_279.png",
+    "key": "mb:0724:236",
+    "name": "Hジュナイパー",
+    "formKey": "mb:0724:279",
+    "source": "https://www.serebii.net/pokedex-champions/icon/724-h.png"
+  },
+  {
+    "file": "mb_0763_249.png",
+    "key": "mb:0763:249",
+    "name": "アマージョ",
+    "formKey": "mb:0763:249",
+    "source": "https://www.serebii.net/pokedex-champions/icon/763.png"
+  },
+  {
+    "file": "mb_0841_260.png",
+    "key": "mb:0841:260",
+    "name": "アップリュー",
+    "formKey": "mb:0841:260",
+    "source": "https://www.serebii.net/pokedex-champions/icon/841.png"
+  },
+  {
+    "file": "mb_0842_261.png",
+    "key": "mb:0842:261",
+    "name": "タルップル",
+    "formKey": "mb:0842:261",
+    "source": "https://www.serebii.net/pokedex-champions/icon/842.png"
+  },
+  {
+    "file": "mb_0908_289.png",
+    "key": "mb:0908:289",
+    "name": "マスカーニャ",
+    "formKey": "mb:0908:289",
+    "source": "https://www.serebii.net/pokedex-champions/icon/908.png"
+  },
+  {
+    "file": "mb_1013_311.png",
+    "key": "mb:1013:311",
+    "name": "ヤバソチャ",
+    "formKey": "mb:1013:311",
+    "source": "https://www.serebii.net/pokedex-champions/icon/1013.png"
+  },
+  {
+    "file": "Hydrapple.png",
+    "key": "Hydrapple",
+    "name": "カミツオロチ",
+    "formKey": "Hydrapple",
+    "source": "https://www.serebii.net/pokedex-champions/icon/1019.png"
+  },
+  {
+    "file": "mb_0038_235.png",
+    "key": "mb:0038:18",
+    "name": "Aキュウコン",
+    "formKey": "mb:0038:235",
+    "source": "https://www.serebii.net/pokedex-champions/icon/038-a.png"
+  },
+  {
+    "file": "mb_0362_112.png",
+    "key": "mb:0362:112",
+    "name": "オニゴーリ",
+    "formKey": "mb:0362:112",
+    "source": "https://www.serebii.net/pokedex-champions/icon/362.png"
+  },
+  {
+    "file": "mb_0362_113.png",
+    "key": "mb:0362:112",
+    "name": "メガオニゴーリ",
+    "formKey": "mb:0362:113",
+    "source": "https://www.serebii.net/pokedex-champions/icon/362-m.png"
+  },
+  {
+    "file": "mb_0461_136.png",
+    "key": "mb:0461:136",
+    "name": "マニューラ",
+    "formKey": "mb:0461:136",
+    "source": "https://www.serebii.net/pokedex-champions/icon/461.png"
+  },
+  {
+    "file": "mb_0471_139.png",
+    "key": "mb:0471:139",
+    "name": "グレイシア",
+    "formKey": "mb:0471:139",
+    "source": "https://www.serebii.net/pokedex-champions/icon/471.png"
+  },
+  {
+    "file": "mb_0473_141.png",
+    "key": "mb:0473:141",
+    "name": "マンムー",
+    "formKey": "mb:0473:141",
+    "source": "https://www.serebii.net/pokedex-champions/icon/473.png"
+  },
+  {
+    "file": "mb_0478_144.png",
+    "key": "mb:0478:144",
+    "name": "ユキメノコ",
+    "formKey": "mb:0478:144",
+    "source": "https://www.serebii.net/pokedex-champions/icon/478.png"
+  },
+  {
+    "file": "mb_0478_145.png",
+    "key": "mb:0478:144",
+    "name": "メガユキメノコ",
+    "formKey": "mb:0478:145",
+    "source": "https://www.serebii.net/pokedex-champions/icon/478-m.png"
+  },
+  {
+    "file": "mb_0584_177.png",
+    "key": "mb:0584:177",
+    "name": "バイバニラ",
+    "formKey": "mb:0584:177",
+    "source": "https://www.serebii.net/pokedex-champions/icon/584.png"
+  },
+  {
+    "file": "mb_0614_183.png",
+    "key": "mb:0614:183",
+    "name": "ツンベアー",
+    "formKey": "mb:0614:183",
+    "source": "https://www.serebii.net/pokedex-champions/icon/614.png"
+  },
+  {
+    "file": "mb_0699_220.png",
+    "key": "mb:0699:220",
+    "name": "アマルルガ",
+    "formKey": "mb:0699:220",
+    "source": "https://www.serebii.net/pokedex-champions/icon/699.png"
+  },
+  {
+    "file": "mb_0713_232.png",
+    "key": "mb:0713:232",
+    "name": "クレベース（RFあり）",
+    "formKey": "mb:0713:232",
+    "source": "https://www.serebii.net/pokedex-champions/icon/713.png"
+  },
+  {
+    "file": "mb_0713_278.png",
+    "key": "mb:0713:232",
+    "name": "Hクレベース",
+    "formKey": "mb:0713:278",
+    "source": "https://www.serebii.net/pokedex-champions/icon/713-h.png"
+  },
+  {
+    "file": "mb_0740_240.png",
+    "key": "mb:0740:240",
+    "name": "ケケンカニ",
+    "formKey": "mb:0740:240",
+    "source": "https://www.serebii.net/pokedex-champions/icon/740.png"
+  },
+  {
+    "file": "mb_0740_241.png",
+    "key": "mb:0740:240",
+    "name": "メガケケンカニ",
+    "formKey": "mb:0740:241",
+    "source": "https://www.serebii.net/pokedex-champions/icon/740-m.png"
+  },
+  {
+    "file": "mb_0068_23.png",
+    "key": "mb:0068:23",
+    "name": "カイリキー",
+    "formKey": "mb:0068:23",
+    "source": "https://www.serebii.net/pokedex-champions/icon/068.png"
+  },
+  {
+    "file": "mb_0214_67.png",
+    "key": "mb:0214:67",
+    "name": "ヘラクロス",
+    "formKey": "mb:0214:67",
+    "source": "https://www.serebii.net/pokedex-champions/icon/214.png"
+  },
+  {
+    "file": "mb_0214_68.png",
+    "key": "mb:0214:67",
+    "name": "メガヘラクロス",
+    "formKey": "mb:0214:68",
+    "source": "https://www.serebii.net/pokedex-champions/icon/214-m.png"
+  },
+  {
+    "file": "mb_0308_90.png",
+    "key": "mb:0308:90",
+    "name": "チャーレム",
+    "formKey": "mb:0308:90",
+    "source": "https://www.serebii.net/pokedex-champions/icon/308.png"
+  },
+  {
+    "file": "mb_0308_91.png",
+    "key": "mb:0308:90",
+    "name": "メガチャーレム",
+    "formKey": "mb:0308:91",
+    "source": "https://www.serebii.net/pokedex-champions/icon/308-m.png"
+  },
+  {
+    "file": "mb_0398_120.png",
+    "key": "mb:0398:119",
+    "name": "メガムクホーク",
+    "formKey": "mb:0398:120",
+    "source": "https://www.serebii.net/pokedex-champions/icon/398-m.png"
+  },
+  {
+    "file": "mb_0448_130.png",
+    "key": "mb:0448:130",
+    "name": "ルカリオ",
+    "formKey": "mb:0448:130",
+    "source": "https://www.serebii.net/pokedex-champions/icon/448.png"
+  },
+  {
+    "file": "mb_0448_131.png",
+    "key": "mb:0448:130",
+    "name": "メガルカリオ",
+    "formKey": "mb:0448:131",
+    "source": "https://www.serebii.net/pokedex-champions/icon/448-m.png"
+  },
+  {
+    "file": "mb_0454_133.png",
+    "key": "mb:0454:133",
+    "name": "ドクロッグ",
+    "formKey": "mb:0454:133",
+    "source": "https://www.serebii.net/pokedex-champions/icon/454.png"
+  },
+  {
+    "file": "mb_0475_142.png",
+    "key": "mb:0475:142",
+    "name": "エルレイド",
+    "formKey": "mb:0475:142",
+    "source": "https://www.serebii.net/pokedex-champions/icon/475.png"
+  },
+  {
+    "file": "mb_0475_143.png",
+    "key": "mb:0475:142",
+    "name": "メガエルレイド",
+    "formKey": "mb:0475:143",
+    "source": "https://www.serebii.net/pokedex-champions/icon/475-m.png"
+  },
+  {
+    "file": "mb_0534_166.png",
+    "key": "mb:0534:166",
+    "name": "ローブシン",
+    "formKey": "mb:0534:166",
+    "source": "https://www.serebii.net/pokedex-champions/icon/534.png"
+  },
+  {
+    "file": "mb_0560_171.png",
+    "key": "mb:0560:171",
+    "name": "ズルズキン",
+    "formKey": "mb:0560:171",
+    "source": "https://www.serebii.net/pokedex-champions/icon/560.png"
+  },
+  {
+    "file": "mb_0560_172.png",
+    "key": "mb:0560:171",
+    "name": "メガズルズキン",
+    "formKey": "mb:0560:172",
+    "source": "https://www.serebii.net/pokedex-champions/icon/560-m.png"
+  },
+  {
+    "file": "mb_0675_201.png",
+    "key": "mb:0675:201",
+    "name": "ゴロンダ",
+    "formKey": "mb:0675:201",
+    "source": "https://www.serebii.net/pokedex-champions/icon/675.png"
+  },
+  {
+    "file": "mb_0689_214.png",
+    "key": "mb:0689:213",
+    "name": "メガガメノデス",
+    "formKey": "mb:0689:214",
+    "source": "https://www.serebii.net/pokedex-champions/icon/689-m.png"
+  },
+  {
+    "file": "mb_0701_222.png",
+    "key": "mb:0701:222",
+    "name": "ルチャブル",
+    "formKey": "mb:0701:222",
+    "source": "https://www.serebii.net/pokedex-champions/icon/701.png"
+  },
+  {
+    "file": "mb_0701_223.png",
+    "key": "mb:0701:222",
+    "name": "メガルチャブル",
+    "formKey": "mb:0701:223",
+    "source": "https://www.serebii.net/pokedex-champions/icon/701-m.png"
+  },
+  {
+    "file": "mb_0766_251.png",
+    "key": "mb:0766:251",
+    "name": "ナゲツケサル",
+    "formKey": "mb:0766:251",
+    "source": "https://www.serebii.net/pokedex-champions/icon/766.png"
+  },
+  {
+    "file": "mb_0784_255.png",
+    "key": "mb:0784:255",
+    "name": "ジャラランガ",
+    "formKey": "mb:0784:255",
+    "source": "https://www.serebii.net/pokedex-champions/icon/784.png"
+  },
+  {
+    "file": "mb_0870_269.png",
+    "key": "mb:0870:269",
+    "name": "タイレーツ",
+    "formKey": "mb:0870:269",
+    "source": "https://www.serebii.net/pokedex-champions/icon/870.png"
+  },
+  {
+    "file": "mb_0870_270.png",
+    "key": "mb:0870:269",
+    "name": "メガタイレーツ",
+    "formKey": "mb:0870:270",
+    "source": "https://www.serebii.net/pokedex-champions/icon/870-m.png"
+  },
+  {
+    "file": "mb_0903_284.png",
+    "key": "mb:0903:284",
+    "name": "オオニューラ",
+    "formKey": "mb:0903:284",
+    "source": "https://www.serebii.net/pokedex-champions/icon/903.png"
+  },
+  {
+    "file": "mb_0979_307.png",
+    "key": "mb:0979:307",
+    "name": "コノヨザル",
+    "formKey": "mb:0979:307",
+    "source": "https://www.serebii.net/pokedex-champions/icon/979.png"
+  },
+  {
+    "file": "mb_0015_7.png",
+    "key": "mb:0015:7",
+    "name": "スピアー",
+    "formKey": "mb:0015:7",
+    "source": "https://www.serebii.net/pokedex-champions/icon/015.png"
+  },
+  {
+    "file": "mb_0015_8.png",
+    "key": "mb:0015:7",
+    "name": "メガスピアー",
+    "formKey": "mb:0015:8",
+    "source": "https://www.serebii.net/pokedex-champions/icon/015-m.png"
+  },
+  {
+    "file": "mb_0024_11.png",
+    "key": "mb:0024:11",
+    "name": "アーボック",
+    "formKey": "mb:0024:11",
+    "source": "https://www.serebii.net/pokedex-champions/icon/024.png"
+  },
+  {
+    "file": "mb_0080_256.png",
+    "key": "mb:0080:26",
+    "name": "Gヤドラン",
+    "formKey": "mb:0080:256",
+    "source": "https://www.serebii.net/pokedex-champions/icon/080-g.png"
+  },
+  {
+    "file": "mb_0094_28.png",
+    "key": "mb:0094:28",
+    "name": "ゲンガー",
+    "formKey": "mb:0094:28",
+    "source": "https://www.serebii.net/pokedex-champions/icon/094.png"
+  },
+  {
+    "file": "mb_0094_29.png",
+    "key": "mb:0094:28",
+    "name": "メガゲンガー",
+    "formKey": "mb:0094:29",
+    "source": "https://www.serebii.net/pokedex-champions/icon/094-m.png"
+  },
+  {
+    "file": "mb_0168_53.png",
+    "key": "mb:0168:53",
+    "name": "アリアドス",
+    "formKey": "mb:0168:53",
+    "source": "https://www.serebii.net/pokedex-champions/icon/168.png"
+  },
+  {
+    "file": "mb_0199_257.png",
+    "key": "mb:0199:60",
+    "name": "Gヤドキング",
+    "formKey": "mb:0199:257",
+    "source": "https://www.serebii.net/pokedex-champions/icon/199-g.png"
+  },
+  {
+    "file": "mb_0545_167.png",
+    "key": "mb:0545:167",
+    "name": "ペンドラー",
+    "formKey": "mb:0545:167",
+    "source": "https://www.serebii.net/pokedex-champions/icon/545.png"
+  },
+  {
+    "file": "mb_0545_168.png",
+    "key": "mb:0545:167",
+    "name": "メガペンドラー",
+    "formKey": "mb:0545:168",
+    "source": "https://www.serebii.net/pokedex-champions/icon/545-m.png"
+  },
+  {
+    "file": "mb_0569_174.png",
+    "key": "mb:0569:174",
+    "name": "ダストダス",
+    "formKey": "mb:0569:174",
+    "source": "https://www.serebii.net/pokedex-champions/icon/569.png"
+  },
+  {
+    "file": "mb_0691_215.png",
+    "key": "mb:0691:215",
+    "name": "ドラミドロ",
+    "formKey": "mb:0691:215",
+    "source": "https://www.serebii.net/pokedex-champions/icon/691.png"
+  },
+  {
+    "file": "mb_0691_216.png",
+    "key": "mb:0691:215",
+    "name": "メガドラミドロ",
+    "formKey": "mb:0691:216",
+    "source": "https://www.serebii.net/pokedex-champions/icon/691-m.png"
+  },
+  {
+    "file": "mb_0904_285.png",
+    "key": "mb:0904:285",
+    "name": "ハリーマン",
+    "formKey": "mb:0904:285",
+    "source": "https://www.serebii.net/pokedex-champions/icon/904.png"
+  },
+  {
+    "file": "mb_0970_304.png",
+    "key": "mb:0970:304",
+    "name": "キラフロル",
+    "formKey": "mb:0970:304",
+    "source": "https://www.serebii.net/pokedex-champions/icon/970.png"
+  },
+  {
+    "file": "mb_0208_62.png",
+    "key": "mb:0208:62",
+    "name": "ハガネール",
+    "formKey": "mb:0208:62",
+    "source": "https://www.serebii.net/pokedex-champions/icon/208.png"
+  },
+  {
+    "file": "mb_0208_63.png",
+    "key": "mb:0208:62",
+    "name": "メガハガネール",
+    "formKey": "mb:0208:63",
+    "source": "https://www.serebii.net/pokedex-champions/icon/208-m.png"
+  },
+  {
+    "file": "mb_0445_128.png",
+    "key": "mb:0445:128",
+    "name": "ガブリアス",
+    "formKey": "mb:0445:128",
+    "source": "https://www.serebii.net/pokedex-champions/icon/445.png"
+  },
+  {
+    "file": "mb_0445_129.png",
+    "key": "mb:0445:128",
+    "name": "メガガブリアス",
+    "formKey": "mb:0445:129",
+    "source": "https://www.serebii.net/pokedex-champions/icon/445-m.png"
+  },
+  {
+    "file": "mb_0450_132.png",
+    "key": "mb:0450:132",
+    "name": "カバルドン",
+    "formKey": "mb:0450:132",
+    "source": "https://www.serebii.net/pokedex-champions/icon/450.png"
+  },
+  {
+    "file": "mb_0464_137.png",
+    "key": "mb:0464:137",
+    "name": "ドサイドン",
+    "formKey": "mb:0464:137",
+    "source": "https://www.serebii.net/pokedex-champions/icon/464.png"
+  },
+  {
+    "file": "mb_0472_140.png",
+    "key": "mb:0472:140",
+    "name": "グライオン",
+    "formKey": "mb:0472:140",
+    "source": "https://www.serebii.net/pokedex-champions/icon/472.png"
+  },
+  {
+    "file": "mb_0530_162.png",
+    "key": "mb:0530:162",
+    "name": "ドリュウズ",
+    "formKey": "mb:0530:162",
+    "source": "https://www.serebii.net/pokedex-champions/icon/530.png"
+  },
+  {
+    "file": "mb_0530_163.png",
+    "key": "mb:0530:162",
+    "name": "メガドリュウズ",
+    "formKey": "mb:0530:163",
+    "source": "https://www.serebii.net/pokedex-champions/icon/530-m.png"
+  },
+  {
+    "file": "mb_0553_170.png",
+    "key": "mb:0553:170",
+    "name": "ワルビアル",
+    "formKey": "mb:0553:170",
+    "source": "https://www.serebii.net/pokedex-champions/icon/553.png"
+  },
+  {
+    "file": "mb_0618_258.png",
+    "key": "mb:0618:184",
+    "name": "Gマッギョ",
+    "formKey": "mb:0618:258",
+    "source": "https://www.serebii.net/pokedex-champions/icon/618-g.png"
+  },
+  {
+    "file": "mb_0623_185.png",
+    "key": "mb:0623:185",
+    "name": "ゴルーグ",
+    "formKey": "mb:0623:185",
+    "source": "https://www.serebii.net/pokedex-champions/icon/623.png"
+  },
+  {
+    "file": "mb_0623_186.png",
+    "key": "mb:0623:185",
+    "name": "メガゴルーグ",
+    "formKey": "mb:0623:186",
+    "source": "https://www.serebii.net/pokedex-champions/icon/623-m.png"
+  },
+  {
+    "file": "mb_0750_246.png",
+    "key": "mb:0750:246",
+    "name": "バンバドロ",
+    "formKey": "mb:0750:246",
+    "source": "https://www.serebii.net/pokedex-champions/icon/750.png"
+  },
+  {
+    "file": "mb_0844_262.png",
+    "key": "mb:0844:262",
+    "name": "サダイジャ",
+    "formKey": "mb:0844:262",
+    "source": "https://www.serebii.net/pokedex-champions/icon/844.png"
+  },
+  {
+    "file": "mb_0867_267.png",
+    "key": "mb:0867:267",
+    "name": "デスバーン",
+    "formKey": "mb:0867:267",
+    "source": "https://www.serebii.net/pokedex-champions/icon/867.png"
+  },
+  {
+    "file": "mb_0036_17.png",
+    "key": "mb:0036:16",
+    "name": "メガピクシー",
+    "formKey": "mb:0036:17",
+    "source": "https://www.serebii.net/pokedex-champions/icon/036-m.png"
+  },
+  {
+    "file": "mb_0127_35.png",
+    "key": "mb:0127:34",
+    "name": "メガカイロス",
+    "formKey": "mb:0127:35",
+    "source": "https://www.serebii.net/pokedex-champions/icon/127-m.png"
+  },
+  {
+    "file": "mb_0142_43.png",
+    "key": "mb:0142:43",
+    "name": "プテラ",
+    "formKey": "mb:0142:43",
+    "source": "https://www.serebii.net/pokedex-champions/icon/142.png"
+  },
+  {
+    "file": "mb_0142_44.png",
+    "key": "mb:0142:43",
+    "name": "メガプテラ",
+    "formKey": "mb:0142:44",
+    "source": "https://www.serebii.net/pokedex-champions/icon/142-m.png"
+  },
+  {
+    "file": "Dragonite.png",
+    "key": "Dragonite",
+    "name": "カイリュー",
+    "formKey": "Dragonite",
+    "source": "https://www.serebii.net/pokedex-champions/icon/149.png"
+  },
+  {
+    "file": "Mega_Dragonite.png",
+    "key": "Dragonite",
+    "name": "メガカイリュー",
+    "formKey": "Mega Dragonite",
+    "source": "https://www.serebii.net/pokedex-champions/icon/149-m.png"
+  },
+  {
+    "file": "mb_0227_69.png",
+    "key": "mb:0227:69",
+    "name": "エアームド",
+    "formKey": "mb:0227:69",
+    "source": "https://www.serebii.net/pokedex-champions/icon/227.png"
+  },
+  {
+    "file": "mb_0227_70.png",
+    "key": "mb:0227:69",
+    "name": "メガエアームド",
+    "formKey": "mb:0227:70",
+    "source": "https://www.serebii.net/pokedex-champions/icon/227-m.png"
+  },
+  {
+    "file": "mb_0334_99.png",
+    "key": "mb:0334:99",
+    "name": "チルタリス",
+    "formKey": "mb:0334:99",
+    "source": "https://www.serebii.net/pokedex-champions/icon/334.png"
+  },
+  {
+    "file": "mb_0666_197.png",
+    "key": "mb:0666:197",
+    "name": "ビビヨン",
+    "formKey": "mb:0666:197",
+    "source": "https://www.serebii.net/pokedex-champions/icon/666.png"
+  },
+  {
+    "file": "mb_0715_233.png",
+    "key": "mb:0715:233",
+    "name": "オンバーン",
+    "formKey": "mb:0715:233",
+    "source": "https://www.serebii.net/pokedex-champions/icon/715.png"
+  },
+  {
+    "file": "mb_0823_259.png",
+    "key": "mb:0823:259",
+    "name": "アーマーガア",
+    "formKey": "mb:0823:259",
+    "source": "https://www.serebii.net/pokedex-champions/icon/823.png"
+  },
+  {
+    "file": "mb_0065_21.png",
+    "key": "mb:0065:21",
+    "name": "フーディン",
+    "formKey": "mb:0065:21",
+    "source": "https://www.serebii.net/pokedex-champions/icon/065.png"
+  },
+  {
+    "file": "mb_0065_22.png",
+    "key": "mb:0065:21",
+    "name": "メガフーディン",
+    "formKey": "mb:0065:22",
+    "source": "https://www.serebii.net/pokedex-champions/icon/065-m.png"
+  },
+  {
+    "file": "mb_0196_58.png",
+    "key": "mb:0196:58",
+    "name": "エーフィ",
+    "formKey": "mb:0196:58",
+    "source": "https://www.serebii.net/pokedex-champions/icon/196.png"
+  },
+  {
+    "file": "Gardevoir.png",
+    "key": "Gardevoir",
+    "name": "サーナイト",
+    "formKey": "Gardevoir",
+    "source": "https://www.serebii.net/pokedex-champions/icon/282.png"
+  },
+  {
+    "file": "Mega_Gardevoir.png",
+    "key": "Gardevoir",
+    "name": "メガサーナイト",
+    "formKey": "Mega Gardevoir",
+    "source": "https://www.serebii.net/pokedex-champions/icon/282-m.png"
+  },
+  {
+    "file": "mb_0358_108.png",
+    "key": "mb:0358:108",
+    "name": "チリーン",
+    "formKey": "mb:0358:108",
+    "source": "https://www.serebii.net/pokedex-champions/icon/358.png"
+  },
+  {
+    "file": "mb_0358_109.png",
+    "key": "mb:0358:108",
+    "name": "メガチリーン",
+    "formKey": "mb:0358:109",
+    "source": "https://www.serebii.net/pokedex-champions/icon/358-m.png"
+  },
+  {
+    "file": "mb_0376_114.png",
+    "key": "mb:0376:114",
+    "name": "メタグロス",
+    "formKey": "mb:0376:114",
+    "source": "https://www.serebii.net/pokedex-champions/icon/376.png"
+  },
+  {
+    "file": "mb_0376_115.png",
+    "key": "mb:0376:114",
+    "name": "メガメタグロス",
+    "formKey": "mb:0376:115",
+    "source": "https://www.serebii.net/pokedex-champions/icon/376-m.png"
+  },
+  {
+    "file": "mb_0518_161.png",
+    "key": "mb:0518:161",
+    "name": "ムシャーナ",
+    "formKey": "mb:0518:161",
+    "source": "https://www.serebii.net/pokedex-champions/icon/518.png"
+  },
+  {
+    "file": "mb_0579_176.png",
+    "key": "mb:0579:176",
+    "name": "ランクルス",
+    "formKey": "mb:0579:176",
+    "source": "https://www.serebii.net/pokedex-champions/icon/579.png"
+  },
+  {
+    "file": "mb_0678_203.png",
+    "key": "mb:0678:203",
+    "name": "ニャオニクス♂",
+    "formKey": "mb:0678:203",
+    "source": "https://www.serebii.net/pokedex-champions/icon/678.png"
+  },
+  {
+    "file": "mb_0678_205.png",
+    "key": "mb:0678:203",
+    "name": "メガニャオニクス♂",
+    "formKey": "mb:0678:205",
+    "source": "https://www.serebii.net/pokedex-champions/icon/678-m.png"
+  },
+  {
+    "file": "mb_0687_211.png",
+    "key": "mb:0687:211",
+    "name": "カラマネロ",
+    "formKey": "mb:0687:211",
+    "source": "https://www.serebii.net/pokedex-champions/icon/687.png"
+  },
+  {
+    "file": "mb_0687_212.png",
+    "key": "mb:0687:211",
+    "name": "メガカラマネロ",
+    "formKey": "mb:0687:212",
+    "source": "https://www.serebii.net/pokedex-champions/icon/687-m.png"
+  },
+  {
+    "file": "mb_0858_264.png",
+    "key": "mb:0858:264",
+    "name": "ブリムオン",
+    "formKey": "mb:0858:264",
+    "source": "https://www.serebii.net/pokedex-champions/icon/858.png"
+  },
+  {
+    "file": "mb_0956_299.png",
+    "key": "mb:0956:299",
+    "name": "クエスパトラ",
+    "formKey": "mb:0956:299",
+    "source": "https://www.serebii.net/pokedex-champions/icon/956.png"
+  },
+  {
+    "file": "mb_0127_34.png",
+    "key": "mb:0127:34",
+    "name": "カイロス",
+    "formKey": "mb:0127:34",
+    "source": "https://www.serebii.net/pokedex-champions/icon/127.png"
+  },
+  {
+    "file": "mb_0205_61.png",
+    "key": "mb:0205:61",
+    "name": "フォレトス",
+    "formKey": "mb:0205:61",
+    "source": "https://www.serebii.net/pokedex-champions/icon/205.png"
+  },
+  {
+    "file": "mb_0212_65.png",
+    "key": "mb:0212:65",
+    "name": "ハッサム",
+    "formKey": "mb:0212:65",
+    "source": "https://www.serebii.net/pokedex-champions/icon/212.png"
+  },
+  {
+    "file": "mb_0212_66.png",
+    "key": "mb:0212:65",
+    "name": "メガハッサム",
+    "formKey": "mb:0212:66",
+    "source": "https://www.serebii.net/pokedex-champions/icon/212-m.png"
+  },
+  {
+    "file": "mb_0900_281.png",
+    "key": "mb:0900:281",
+    "name": "バサギリ",
+    "formKey": "mb:0900:281",
+    "source": "https://www.serebii.net/pokedex-champions/icon/900.png"
+  },
+  {
+    "file": "mb_0248_73.png",
+    "key": "mb:0248:73",
+    "name": "バンギラス",
+    "formKey": "mb:0248:73",
+    "source": "https://www.serebii.net/pokedex-champions/icon/248.png"
+  },
+  {
+    "file": "mb_0248_74.png",
+    "key": "mb:0248:73",
+    "name": "メガバンギラス",
+    "formKey": "mb:0248:74",
+    "source": "https://www.serebii.net/pokedex-champions/icon/248-m.png"
+  },
+  {
+    "file": "mb_0306_88.png",
+    "key": "mb:0306:88",
+    "name": "ボスゴドラ",
+    "formKey": "mb:0306:88",
+    "source": "https://www.serebii.net/pokedex-champions/icon/306.png"
+  },
+  {
+    "file": "mb_0409_123.png",
+    "key": "mb:0409:123",
+    "name": "ラムパルド",
+    "formKey": "mb:0409:123",
+    "source": "https://www.serebii.net/pokedex-champions/icon/409.png"
+  },
+  {
+    "file": "mb_0411_124.png",
+    "key": "mb:0411:124",
+    "name": "トリデプス",
+    "formKey": "mb:0411:124",
+    "source": "https://www.serebii.net/pokedex-champions/icon/411.png"
+  },
+  {
+    "file": "mb_0697_219.png",
+    "key": "mb:0697:219",
+    "name": "ガチゴラス",
+    "formKey": "mb:0697:219",
+    "source": "https://www.serebii.net/pokedex-champions/icon/697.png"
+  },
+  {
+    "file": "mb_0745_242.png",
+    "key": "mb:0745:242",
+    "name": "ルガルガン(真昼)",
+    "formKey": "mb:0745:242",
+    "source": "https://www.serebii.net/pokedex-champions/icon/745.png"
+  },
+  {
+    "file": "mb_0745_244.png",
+    "key": "mb:0745:242",
+    "name": "ルガルガン(黄昏)",
+    "formKey": "mb:0745:244",
+    "source": "https://www.serebii.net/pokedex-champions/icon/745-d.png"
+  },
+  {
+    "file": "mb_0934_293.png",
+    "key": "mb:0934:293",
+    "name": "キョジオーン",
+    "formKey": "mb:0934:293",
+    "source": "https://www.serebii.net/pokedex-champions/icon/934.png"
+  },
+  {
+    "file": "mb_0302_84.png",
+    "key": "mb:0302:84",
+    "name": "ヤミラミ",
+    "formKey": "mb:0302:84",
+    "source": "https://www.serebii.net/pokedex-champions/icon/302.png"
+  },
+  {
+    "file": "mb_0302_85.png",
+    "key": "mb:0302:84",
+    "name": "メガヤミラミ",
+    "formKey": "mb:0302:85",
+    "source": "https://www.serebii.net/pokedex-champions/icon/302-m.png"
+  },
+  {
+    "file": "mb_354_106.png",
+    "key": "mb:354:106",
+    "name": "ジュペッタ",
+    "formKey": "mb:354:106",
+    "source": "https://www.serebii.net/pokedex-champions/icon/354.png"
+  },
+  {
+    "file": "mb_354_107.png",
+    "key": "mb:354:106",
+    "name": "メガジュペッタ",
+    "formKey": "mb:354:107",
+    "source": "https://www.serebii.net/pokedex-champions/icon/354-m.png"
+  },
+  {
+    "file": "mb_0442_127.png",
+    "key": "mb:0442:127",
+    "name": "ミカルゲ",
+    "formKey": "mb:0442:127",
+    "source": "https://www.serebii.net/pokedex-champions/icon/442.png"
+  },
+  {
+    "file": "mb_0563_173.png",
+    "key": "mb:0563:173",
+    "name": "デスカーン",
+    "formKey": "mb:0563:173",
+    "source": "https://www.serebii.net/pokedex-champions/icon/563.png"
+  },
+  {
+    "file": "mb_0681_207.png",
+    "key": "Aegislash",
+    "name": "ギルガルド(シールド)",
+    "formKey": "mb:0681:207",
+    "source": "https://www.serebii.net/pokedex-champions/icon/681.png"
+  },
+  {
+    "file": "mb_0681_208.png",
+    "key": "Aegislash",
+    "name": "ギルガルド(ブレード)",
+    "formKey": "mb:0681:208",
+    "source": "https://www.serebii.net/pokedex-champions/icon/681-b.png"
+  },
+  {
+    "file": "mb_0778_252.png",
+    "key": "mb:0778:252",
+    "name": "ミミッキュ",
+    "formKey": "mb:0778:252",
+    "source": "https://www.serebii.net/pokedex-champions/icon/778.png"
+  },
+  {
+    "file": "mb_0855_263.png",
+    "key": "mb:0855:263",
+    "name": "ポットデス",
+    "formKey": "mb:0855:263",
+    "source": "https://www.serebii.net/pokedex-champions/icon/855.png"
+  },
+  {
+    "file": "mb_0887_272.png",
+    "key": "mb:0887:272",
+    "name": "ドラパルト",
+    "formKey": "mb:0887:272",
+    "source": "https://www.serebii.net/pokedex-champions/icon/887.png"
+  },
+  {
+    "file": "mb_0972_306.png",
+    "key": "mb:0972:306",
+    "name": "ハカドッグ",
+    "formKey": "mb:0972:306",
+    "source": "https://www.serebii.net/pokedex-champions/icon/972.png"
+  },
+  {
+    "file": "mb_1000_310.png",
+    "key": "mb:1000:310",
+    "name": "サーフゴー",
+    "formKey": "mb:1000:310",
+    "source": "https://www.serebii.net/pokedex-champions/icon/1000.png"
+  },
+  {
+    "file": "mb_0334_100.png",
+    "key": "mb:0334:99",
+    "name": "メガチルタリス",
+    "formKey": "mb:0334:100",
+    "source": "https://www.serebii.net/pokedex-champions/icon/334-m.png"
+  },
+  {
+    "file": "mb_0635_187.png",
+    "key": "mb:0635:187",
+    "name": "サザンドラ",
+    "formKey": "mb:0635:187",
+    "source": "https://www.serebii.net/pokedex-champions/icon/635.png"
+  },
+  {
+    "file": "mb_0706_225.png",
+    "key": "mb:0706:225",
+    "name": "ヌメルゴン（RFあり）",
+    "formKey": "mb:0706:225",
+    "source": "https://www.serebii.net/pokedex-champions/icon/706.png"
+  },
+  {
+    "file": "mb_0706_277.png",
+    "key": "mb:0706:225",
+    "name": "Hヌメルゴン",
+    "formKey": "mb:0706:277",
+    "source": "https://www.serebii.net/pokedex-champions/icon/706-h.png"
+  },
+  {
+    "file": "mb_1018_312.png",
+    "key": "mb:1018:312",
+    "name": "ブリジュラス",
+    "formKey": "mb:1018:312",
+    "source": "https://www.serebii.net/pokedex-champions/icon/1018.png"
+  },
+  {
+    "file": "mb_0197_59.png",
+    "key": "mb:0197:59",
+    "name": "ブラッキー",
+    "formKey": "mb:0197:59",
+    "source": "https://www.serebii.net/pokedex-champions/icon/197.png"
+  },
+  {
+    "file": "mb_0359_110.png",
+    "key": "mb:0359:110",
+    "name": "アブソル",
+    "formKey": "mb:0359:110",
+    "source": "https://www.serebii.net/pokedex-champions/icon/359.png"
+  },
+  {
+    "file": "mb_0359_111.png",
+    "key": "mb:0359:110",
+    "name": "メガアブソル",
+    "formKey": "mb:0359:111",
+    "source": "https://www.serebii.net/pokedex-champions/icon/359-m.png"
+  },
+  {
+    "file": "mb_0510_157.png",
+    "key": "mb:0510:157",
+    "name": "レパルダス",
+    "formKey": "mb:0510:157",
+    "source": "https://www.serebii.net/pokedex-champions/icon/510.png"
+  },
+  {
+    "file": "mb_0571_175.png",
+    "key": "mb:0571:175",
+    "name": "ゾロアーク（RFあり）",
+    "formKey": "mb:0571:175",
+    "source": "https://www.serebii.net/pokedex-champions/icon/571.png"
+  },
+  {
+    "file": "mb_0861_265.png",
+    "key": "mb:0861:265",
+    "name": "オーロンゲ",
+    "formKey": "mb:0861:265",
+    "source": "https://www.serebii.net/pokedex-champions/icon/861.png"
+  },
+  {
+    "file": "mb_0983_309.png",
+    "key": "mb:0983:309",
+    "name": "ドドゲザン",
+    "formKey": "mb:0983:309",
+    "source": "https://www.serebii.net/pokedex-champions/icon/983.png"
+  },
+  {
+    "file": "Mawile.png",
+    "key": "Mega Mawile",
+    "name": "クチート",
+    "formKey": "Mawile",
+    "source": "https://www.serebii.net/pokedex-champions/icon/303.png"
+  },
+  {
+    "file": "Mega_Mawile.png",
+    "key": "Mega Mawile",
+    "name": "メガクチート",
+    "formKey": "Mega Mawile",
+    "source": "https://www.serebii.net/pokedex-champions/icon/303-m.png"
+  },
+  {
+    "file": "mb_0306_89.png",
+    "key": "mb:0306:88",
+    "name": "メガボスゴドラ",
+    "formKey": "mb:0306:89",
+    "source": "https://www.serebii.net/pokedex-champions/icon/306-m.png"
+  },
+  {
+    "file": "mb_0707_226.png",
+    "key": "mb:0707:226",
+    "name": "クレッフィ",
+    "formKey": "mb:0707:226",
+    "source": "https://www.serebii.net/pokedex-champions/icon/707.png"
+  },
+  {
+    "file": "mb_0959_300.png",
+    "key": "mb:0959:300",
+    "name": "デカヌチャン",
+    "formKey": "mb:0959:300",
+    "source": "https://www.serebii.net/pokedex-champions/icon/959.png"
+  },
+  {
+    "file": "mb_0968_303.png",
+    "key": "mb:0968:303",
+    "name": "ミミズズ",
+    "formKey": "mb:0968:303",
+    "source": "https://www.serebii.net/pokedex-champions/icon/968.png"
+  },
+  {
+    "file": "mb_0036_16.png",
+    "key": "mb:0036:16",
+    "name": "ピクシー",
+    "formKey": "mb:0036:16",
+    "source": "https://www.serebii.net/pokedex-champions/icon/036.png"
+  },
+  {
+    "file": "mb_0670_314.png",
+    "key": "mb:0670:314",
+    "name": "フラエッテ(永遠の花)",
+    "formKey": "mb:0670:314",
+    "source": "https://www.serebii.net/pokedex-champions/icon/670.png"
+  },
+  {
+    "file": "mb_0670_315.png",
+    "key": "mb:0670:314",
+    "name": "メガフラエッテ",
+    "formKey": "mb:0670:315",
+    "source": "https://www.serebii.net/pokedex-champions/icon/670-m.png"
+  },
+  {
+    "file": "mb_0671_200.png",
+    "key": "mb:0671:200",
+    "name": "フラージェス",
+    "formKey": "mb:0671:200",
+    "source": "https://www.serebii.net/pokedex-champions/icon/671.png"
+  },
+  {
+    "file": "mb_0683_209.png",
+    "key": "mb:0683:209",
+    "name": "フレフワン",
+    "formKey": "mb:0683:209",
+    "source": "https://www.serebii.net/pokedex-champions/icon/683.png"
+  },
+  {
+    "file": "mb_0685_210.png",
+    "key": "mb:0685:210",
+    "name": "ペロリーム",
+    "formKey": "mb:0685:210",
+    "source": "https://www.serebii.net/pokedex-champions/icon/685.png"
+  },
+  {
+    "file": "mb_0700_221.png",
+    "key": "mb:0700:221",
+    "name": "ニンフィア",
+    "formKey": "mb:0700:221",
+    "source": "https://www.serebii.net/pokedex-champions/icon/700.png"
+  },
+  {
+    "file": "mb_0869_268.png",
+    "key": "mb:0869:268",
+    "name": "マホイップ",
+    "formKey": "mb:0869:268",
+    "source": "https://www.serebii.net/pokedex-champions/icon/869.png"
+  },
+  {
+  "file": "manual_678f.png",
+  "key": "mb:0678:203",
+  "name": "ニャオニクス♀",
+  "formKey": "mb:0678:204",
+  "source": "手動追加"
+ }
+]

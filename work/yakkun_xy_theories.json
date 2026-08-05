@@ -1,0 +1,319 @@
+[
+  {
+    "key": "Mega Charizard X",
+    "url": "https://yakkun.com/ch/theory/p6x",
+    "posts": [
+      {
+        "ability": "かたいツメ",
+        "item": "リザードナイトX",
+        "moves": [
+          {
+            "category": "物理",
+            "name": "ニトロチャージ"
+          },
+          {
+            "category": "物理",
+            "name": "げきりん"
+          },
+          {
+            "category": "物理",
+            "name": "かみなりパンチ"
+          }
+        ],
+        "nature": "いじっぱり",
+        "sp": {
+          "HP": 26,
+          "攻撃": 16,
+          "素早": 24
+        },
+        "url": "https://yakkun.com/ch/theory/n21"
+      },
+      {
+        "ability": "かたいツメ",
+        "item": "リザードナイトX",
+        "moves": [
+          {
+            "category": "物理",
+            "name": "フレアドライブ"
+          },
+          {
+            "category": "物理",
+            "name": "げきりん"
+          }
+        ],
+        "nature": "いじっぱり",
+        "sp": {
+          "HP": 22,
+          "攻撃": 20,
+          "素早": 24
+        },
+        "url": "https://yakkun.com/ch/theory/n35"
+      }
+    ]
+  },
+  {
+    "key": "Mega Charizard Y",
+    "url": "https://yakkun.com/ch/theory/p6y",
+    "posts": [
+      {
+        "ability": "ひでり",
+        "item": "リザードナイトY",
+        "moves": [
+          {
+            "category": "物理",
+            "name": "ニトロチャージ"
+          },
+          {
+            "category": "特殊",
+            "name": "かえんほうしゃ"
+          },
+          {
+            "category": "特殊",
+            "name": "りゅうのはどう"
+          },
+          {
+            "category": "特殊",
+            "name": "ソーラービーム"
+          }
+        ],
+        "nature": "ひかえめ",
+        "sp": {
+          "HP": 2,
+          "特攻": 32,
+          "素早": 32
+        },
+        "url": "https://yakkun.com/ch/theory/n9"
+      },
+      {
+        "ability": "ひでり",
+        "item": "リザードナイトY",
+        "moves": [
+          {
+            "category": "特殊",
+            "name": "ウェザーボール"
+          },
+          {
+            "category": "特殊",
+            "name": "ソーラービーム"
+          },
+          {
+            "category": "特殊",
+            "name": "りゅうのはどう"
+          }
+        ],
+        "nature": "おくびょう",
+        "sp": {
+          "HP": 2,
+          "特攻": 32,
+          "素早": 32
+        },
+        "url": "https://yakkun.com/ch/theory/n27"
+      },
+      {
+        "ability": "ひでり",
+        "item": "リザードナイトY",
+        "moves": [
+          {
+            "category": "物理",
+            "name": "ニトロチャージ"
+          },
+          {
+            "category": "特殊",
+            "name": "かえんほうしゃ"
+          },
+          {
+            "category": "特殊",
+            "name": "ソーラービーム"
+          },
+          {
+            "category": "特殊",
+            "name": "エアスラッシュ"
+          }
+        ],
+        "nature": "ひかえめ",
+        "sp": {
+          "HP": 16,
+          "特攻": 31,
+          "素早": 19
+        },
+        "url": "https://yakkun.com/ch/theory/n166"
+      }
+    ]
+  },
+  {
+    "key": "Mega Raichu X",
+    "url": "https://yakkun.com/ch/theory/p26x",
+    "posts": [
+      {
+        "ability": "エレキメイカー",
+        "item": "ライチュウナイトX",
+        "moves": [
+          {
+            "category": "物理",
+            "name": "ボルテッカー"
+          },
+          {
+            "category": "物理",
+            "name": "くさわけ"
+          },
+          {
+            "category": "物理",
+            "name": "ねこだまし"
+          },
+          {
+            "category": "特殊",
+            "name": "ボルトチェンジ"
+          }
+        ],
+        "nature": "ようき",
+        "sp": {
+          "HP": 2,
+          "攻撃": 32,
+          "素早": 32
+        },
+        "url": "https://yakkun.com/ch/theory/n295"
+      },
+      {
+        "ability": "エレキメイカー",
+        "item": "ライチュウナイトX",
+        "moves": [
+          {
+            "category": "物理",
+            "name": "ボルテッカー"
+          },
+          {
+            "category": "物理",
+            "name": "かわらわり"
+          },
+          {
+            "category": "物理",
+            "name": "じゃれつく"
+          },
+          {
+            "category": "特殊",
+            "name": "なみのり"
+          }
+        ],
+        "nature": "いじっぱり",
+        "sp": {
+          "攻撃": 32,
+          "特防": 1,
+          "素早": 32,
+          "防御": 1
+        },
+        "url": "https://yakkun.com/ch/theory/n309"
+      }
+    ]
+  },
+  {
+    "key": "Mega Raichu Y",
+    "url": "https://yakkun.com/ch/theory/p26y",
+    "posts": [
+      {
+        "ability": "ノーガード",
+        "item": "ライチュウナイトY",
+        "moves": [
+          {
+            "category": "特殊",
+            "name": "でんじほう"
+          },
+          {
+            "category": "特殊",
+            "name": "きあいだま"
+          },
+          {
+            "category": "特殊",
+            "name": "くさむすび"
+          }
+        ],
+        "nature": "おくびょう",
+        "sp": {
+          "HP": 32,
+          "特防": 1,
+          "素早": 32,
+          "防御": 1
+        },
+        "url": "https://yakkun.com/ch/theory/n287"
+      },
+      {
+        "ability": "ノーガード",
+        "item": "ライチュウナイトY",
+        "moves": [
+          {
+            "category": "特殊",
+            "name": "でんじほう"
+          },
+          {
+            "category": "特殊",
+            "name": "きあいだま"
+          },
+          {
+            "category": "特殊",
+            "name": "くさむすび"
+          },
+          {
+            "category": "物理",
+            "name": "くさわけ"
+          }
+        ],
+        "nature": "ひかえめ",
+        "sp": {
+          "HP": 2,
+          "特攻": 32,
+          "素早": 32
+        },
+        "url": "https://yakkun.com/ch/theory/n276"
+      },
+      {
+        "ability": "ノーガード",
+        "item": "ライチュウナイトY",
+        "moves": [
+          {
+            "category": "特殊",
+            "name": "でんじほう"
+          },
+          {
+            "category": "特殊",
+            "name": "ボルトチェンジ"
+          },
+          {
+            "category": "特殊",
+            "name": "きあいだま"
+          },
+          {
+            "category": "特殊",
+            "name": "なみのり"
+          }
+        ],
+        "nature": "おくびょう",
+        "sp": {
+          "HP": 2,
+          "特攻": 32,
+          "素早": 32
+        },
+        "url": "https://yakkun.com/ch/theory/n250"
+      },
+      {
+        "ability": "ノーガード",
+        "item": "ライチュウナイトY",
+        "moves": [
+          {
+            "category": "特殊",
+            "name": "でんじほう"
+          },
+          {
+            "category": "特殊",
+            "name": "きあいだま"
+          }
+        ],
+        "nature": "おくびょう",
+        "sp": {
+          "HP": 32,
+          "素早": 15,
+          "防御": 19
+        },
+        "url": "https://yakkun.com/ch/theory/n336"
+      }
+    ]
+  }
+]

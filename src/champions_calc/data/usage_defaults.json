@@ -1,0 +1,5372 @@
+{
+  "mb:0003:0": {
+    "nature": "bold",
+    "ability": "ja:ようりょくそ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "Earth Power",
+      "Giga Drain",
+      "ja:ヘドロばくだん",
+      "ja:ヘドロウェーブ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p3",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 38.8,
+      "ability": 70,
+      "item": 4.8,
+      "sp": 13.9,
+      "moves": {
+        "Earth Power": 86.1,
+        "Giga Drain": 70.1,
+        "ja:ヘドロばくだん": 55.9,
+        "ja:ヘドロウェーブ": 19.2
+      }
+    }
+  },
+  "mb:0003:1": {
+    "nature": "bold",
+    "ability": "ja:あついしぼう",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "Earth Power",
+      "Giga Drain",
+      "ja:ヘドロばくだん",
+      "ja:ヘドロウェーブ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p3m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 38.8,
+      "ability": 0,
+      "item": 100,
+      "sp": 13.9,
+      "moves": {
+        "Earth Power": 86.1,
+        "Giga Drain": 70.1,
+        "ja:ヘドロばくだん": 55.9,
+        "ja:ヘドロウェーブ": 19.2
+      }
+    }
+  },
+  "Charizard": {
+    "nature": "modest",
+    "ability": "Blaze",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ソーラービーム",
+      "Flamethrower",
+      "Air Slash",
+      "ja:フレアドライブ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p6",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 37,
+      "ability": 85.4,
+      "item": 0,
+      "sp": 33.3,
+      "moves": {
+        "ja:ソーラービーム": 65.6,
+        "Flamethrower": 43.2,
+        "Air Slash": 42.9,
+        "ja:フレアドライブ": 31.3
+      }
+    }
+  },
+  "Mega Charizard X": {
+    "nature": "adamant",
+    "ability": "Tough Claws",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 26,
+      "atk": 16,
+      "spe": 24
+    },
+    "moves": [
+      "ja:げきりん",
+      "ja:ニトロチャージ",
+      "Thunder Punch",
+      "ja:フレアドライブ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p6x",
+    "source_kind": "theory_aggregate",
+    "sample_size": 2,
+    "theory_urls": [
+      "https://yakkun.com/ch/theory/n21",
+      "https://yakkun.com/ch/theory/n35"
+    ],
+    "rates": {
+      "nature": 2,
+      "ability": 2,
+      "item": 2,
+      "sp": 1,
+      "moves": {
+        "ja:ニトロチャージ": 1,
+        "ja:げきりん": 2,
+        "Thunder Punch": 1,
+        "ja:フレアドライブ": 1
+      }
+    }
+  },
+  "Mega Charizard Y": {
+    "nature": "modest",
+    "ability": "Drought",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "spa": 32,
+      "spe": 32
+    },
+    "moves": [
+      "ja:ソーラービーム",
+      "ja:ニトロチャージ",
+      "Flamethrower",
+      "Dragon Pulse"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p6y",
+    "source_kind": "theory_aggregate",
+    "sample_size": 3,
+    "theory_urls": [
+      "https://yakkun.com/ch/theory/n9",
+      "https://yakkun.com/ch/theory/n27",
+      "https://yakkun.com/ch/theory/n166"
+    ],
+    "rates": {
+      "nature": 2,
+      "ability": 3,
+      "item": 3,
+      "sp": 2,
+      "moves": {
+        "ja:ニトロチャージ": 2,
+        "Flamethrower": 2,
+        "Dragon Pulse": 2,
+        "ja:ソーラービーム": 3,
+        "ja:ウェザーボール": 1,
+        "Air Slash": 1
+      }
+    }
+  },
+  "mb:0009:5": {
+    "nature": "modest",
+    "ability": "ja:げきりゅう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 19,
+      "atk": 0,
+      "spa": 18,
+      "spd": 0,
+      "spe": 29,
+      "def": 0
+    },
+    "moves": [
+      "Aura Sphere",
+      "ja:あくのはどう",
+      "ja:みずのはどう",
+      "ja:れいとうビーム"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p9",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 78.9,
+      "ability": 69.8,
+      "item": 0,
+      "sp": 14.4,
+      "moves": {
+        "Aura Sphere": 87.6,
+        "ja:あくのはどう": 82.2,
+        "ja:みずのはどう": 65,
+        "ja:れいとうビーム": 32.3
+      }
+    }
+  },
+  "mb:0009:6": {
+    "nature": "modest",
+    "ability": "ja:メガランチャー",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 19,
+      "atk": 0,
+      "spa": 18,
+      "spd": 0,
+      "spe": 29,
+      "def": 0
+    },
+    "moves": [
+      "Aura Sphere",
+      "ja:あくのはどう",
+      "ja:みずのはどう",
+      "ja:れいとうビーム"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p9m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 78.9,
+      "ability": 0,
+      "item": 100,
+      "sp": 14.4,
+      "moves": {
+        "Aura Sphere": 87.6,
+        "ja:あくのはどう": 82.2,
+        "ja:みずのはどう": 65,
+        "ja:れいとうビーム": 32.3
+      }
+    }
+  },
+  "mb:0015:7": {
+    "nature": "jolly",
+    "ability": "ja:むしのしらせ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:どくづき",
+      "ja:ドリルライナー",
+      "U-turn",
+      "ja:とどめばり"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p15",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 87.6,
+      "ability": 56.1,
+      "item": 0,
+      "sp": 52.8,
+      "moves": {
+        "ja:どくづき": 93.7,
+        "ja:ドリルライナー": 79.1,
+        "U-turn": 76.6,
+        "ja:とどめばり": 51.2
+      }
+    }
+  },
+  "mb:0015:8": {
+    "nature": "jolly",
+    "ability": "ja:てきおうりょく",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:どくづき",
+      "ja:ドリルライナー",
+      "U-turn",
+      "ja:とどめばり"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p15m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 87.6,
+      "ability": 0,
+      "item": 100,
+      "sp": 52.8,
+      "moves": {
+        "ja:どくづき": 93.7,
+        "ja:ドリルライナー": 79.1,
+        "U-turn": 76.6,
+        "ja:とどめばり": 51.2
+      }
+    }
+  },
+  "mb:0018:9": {
+    "nature": "timid",
+    "ability": "ja:はとむね",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ぼうふう",
+      "ja:ねっぷう",
+      "ja:はかいこうせん",
+      "ja:でんこうせっか"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p18",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 58.5,
+      "ability": 55.9,
+      "item": 0,
+      "sp": 32.4,
+      "moves": {
+        "ja:ぼうふう": 98.6,
+        "ja:ねっぷう": 95.9,
+        "ja:はかいこうせん": 67.6,
+        "ja:でんこうせっか": 23.8
+      }
+    }
+  },
+  "mb:0018:10": {
+    "nature": "timid",
+    "ability": "No Guard",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ぼうふう",
+      "ja:ねっぷう",
+      "ja:はかいこうせん",
+      "ja:でんこうせっか"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p18m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 58.5,
+      "ability": 0,
+      "item": 100,
+      "sp": 32.4,
+      "moves": {
+        "ja:ぼうふう": 98.6,
+        "ja:ねっぷう": 95.9,
+        "ja:はかいこうせん": 67.6,
+        "ja:でんこうせっか": 23.8
+      }
+    }
+  },
+  "mb:0024:11": {
+    "nature": "jolly",
+    "ability": "Intimidate",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 2
+    },
+    "moves": [
+      "ja:ドラゴンテール",
+      "ja:ダストシュート",
+      "Knock Off",
+      "ja:どくづき"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p24",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 49.3,
+      "ability": 97.4,
+      "item": 0,
+      "sp": 38.9,
+      "moves": {
+        "ja:ドラゴンテール": 63.7,
+        "ja:ダストシュート": 23,
+        "Knock Off": 13.4,
+        "ja:どくづき": 11.7
+      }
+    }
+  },
+  "mb:0025:12": {
+    "nature": "jolly",
+    "ability": "ja:ひらいしん",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Volt Tackle",
+      "ja:10まんボルト",
+      "ja:くさむすび",
+      "Fake Out"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p25",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 30.1,
+      "ability": 60.7,
+      "item": 0,
+      "sp": 23.2,
+      "moves": {
+        "Volt Tackle": 40.2,
+        "ja:10まんボルト": 39.2,
+        "ja:くさむすび": 36.8,
+        "Fake Out": 32.3
+      }
+    }
+  },
+  "mb:0026:13": {
+    "nature": "timid",
+    "ability": "ja:ひらいしん",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:でんじほう",
+      "Focus Blast",
+      "ja:くさむすび",
+      "ja:ボルトチェンジ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p26",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 75,
+      "ability": 87.6,
+      "item": 0,
+      "sp": 69.2,
+      "moves": {
+        "ja:でんじほう": 96.1,
+        "Focus Blast": 95.7,
+        "ja:くさむすび": 73.6,
+        "ja:ボルトチェンジ": 22.5
+      }
+    }
+  },
+  "Mega Raichu X": {
+    "nature": "jolly",
+    "ability": "Electric Surge",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spe": 32
+    },
+    "moves": [
+      "Volt Tackle",
+      "ja:くさわけ",
+      "Fake Out",
+      "ja:ボルトチェンジ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p26x",
+    "source_kind": "theory_aggregate",
+    "sample_size": 2,
+    "theory_urls": [
+      "https://yakkun.com/ch/theory/n295",
+      "https://yakkun.com/ch/theory/n309"
+    ],
+    "rates": {
+      "nature": 1,
+      "ability": 2,
+      "item": 2,
+      "sp": 1,
+      "moves": {
+        "Volt Tackle": 2,
+        "ja:くさわけ": 1,
+        "Fake Out": 1,
+        "ja:ボルトチェンジ": 1,
+        "Brick Break": 1,
+        "Play Rough": 1,
+        "ja:なみのり": 1
+      }
+    }
+  },
+  "Mega Raichu Y": {
+    "nature": "timid",
+    "ability": "No Guard",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "spa": 32,
+      "spe": 32
+    },
+    "moves": [
+      "ja:でんじほう",
+      "Focus Blast",
+      "ja:くさむすび",
+      "ja:くさわけ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p26y",
+    "source_kind": "theory_aggregate",
+    "sample_size": 4,
+    "theory_urls": [
+      "https://yakkun.com/ch/theory/n287",
+      "https://yakkun.com/ch/theory/n276",
+      "https://yakkun.com/ch/theory/n250",
+      "https://yakkun.com/ch/theory/n336"
+    ],
+    "rates": {
+      "nature": 3,
+      "ability": 4,
+      "item": 4,
+      "sp": 2,
+      "moves": {
+        "ja:でんじほう": 4,
+        "Focus Blast": 4,
+        "ja:くさむすび": 2,
+        "ja:くさわけ": 1,
+        "ja:ボルトチェンジ": 1,
+        "ja:なみのり": 1
+      }
+    }
+  },
+  "mb:0036:16": {
+    "nature": "bold",
+    "ability": "Unaware",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "Moonblast",
+      "ja:アシストパワー",
+      "Flamethrower",
+      "ja:マジカルフレイム"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p36",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 72.4,
+      "ability": 86.6,
+      "item": 1.6,
+      "sp": 26.3,
+      "moves": {
+        "Moonblast": 77.3,
+        "ja:アシストパワー": 48.8,
+        "Flamethrower": 22.7,
+        "ja:マジカルフレイム": 5.4
+      }
+    }
+  },
+  "mb:0036:17": {
+    "nature": "bold",
+    "ability": "ja:マジックミラー",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "Moonblast",
+      "ja:アシストパワー",
+      "Flamethrower",
+      "ja:マジカルフレイム"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p36m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 72.4,
+      "ability": 0,
+      "item": 100,
+      "sp": 26.3,
+      "moves": {
+        "Moonblast": 77.3,
+        "ja:アシストパワー": 48.8,
+        "Flamethrower": 22.7,
+        "ja:マジカルフレイム": 5.4
+      }
+    }
+  },
+  "mb:0038:18": {
+    "nature": "timid",
+    "ability": "Drought",
+    "item": "Charcoal",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ソーラービーム",
+      "Flamethrower",
+      "ja:マジカルフレイム",
+      "ja:オーバーヒート"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p38",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 71.2,
+      "ability": 95.6,
+      "item": 3.9,
+      "sp": 19.9,
+      "moves": {
+        "ja:ソーラービーム": 41.9,
+        "Flamethrower": 38.4,
+        "ja:マジカルフレイム": 25.1,
+        "ja:オーバーヒート": 19.4
+      }
+    }
+  },
+  "mb:0045:19": {
+    "nature": "bold",
+    "ability": "ja:ほうし",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 31,
+      "atk": 0,
+      "spa": 0,
+      "spd": 4,
+      "spe": 0,
+      "def": 31
+    },
+    "moves": [
+      "Giga Drain",
+      "ja:アシッドボム",
+      "ja:ヘドロばくだん",
+      "Moonblast"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p45",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 82.9,
+      "ability": 94.9,
+      "item": 0,
+      "sp": 28.2,
+      "moves": {
+        "Giga Drain": 77.4,
+        "ja:アシッドボム": 42.8,
+        "ja:ヘドロばくだん": 22.3,
+        "Moonblast": 10.8
+      }
+    }
+  },
+  "mb:0059:20": {
+    "nature": "adamant",
+    "ability": "Intimidate",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2,
+      "def": 0
+    },
+    "moves": [
+      "Extreme Speed",
+      "ja:フレアドライブ",
+      "Flamethrower",
+      "Play Rough"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p59",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 34.3,
+      "ability": 96,
+      "item": 9.6,
+      "sp": 15.2,
+      "moves": {
+        "Extreme Speed": 49.6,
+        "ja:フレアドライブ": 47.6,
+        "Flamethrower": 30.4,
+        "Play Rough": 22.8
+      }
+    }
+  },
+  "mb:0065:21": {
+    "nature": "timid",
+    "ability": "ja:マジックガード",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Psychic",
+      "Shadow Ball",
+      "Focus Blast",
+      "ja:マジカルシャイン"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p65",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 72.8,
+      "ability": 86.5,
+      "item": 6.9,
+      "sp": 44.2,
+      "moves": {
+        "Psychic": 86.8,
+        "Shadow Ball": 65.9,
+        "Focus Blast": 53.8,
+        "ja:マジカルシャイン": 47.1
+      }
+    }
+  },
+  "mb:0065:22": {
+    "nature": "timid",
+    "ability": "Trace",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Psychic",
+      "Shadow Ball",
+      "Focus Blast",
+      "ja:マジカルシャイン"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p65m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 72.8,
+      "ability": 0,
+      "item": 100,
+      "sp": 44.2,
+      "moves": {
+        "Psychic": 86.8,
+        "Shadow Ball": 65.9,
+        "Focus Blast": 53.8,
+        "ja:マジカルシャイン": 47.1
+      }
+    }
+  },
+  "mb:0068:23": {
+    "nature": "adamant",
+    "ability": "No Guard",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2,
+      "def": 0
+    },
+    "moves": [
+      "ja:ばくれつパンチ",
+      "ja:バレットパンチ",
+      "Stone Edge",
+      "Ice Punch"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p68",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 79,
+      "ability": 86.3,
+      "item": 10.1,
+      "sp": 29.2,
+      "moves": {
+        "ja:ばくれつパンチ": 82,
+        "ja:バレットパンチ": 75.3,
+        "Stone Edge": 69.9,
+        "Ice Punch": 58
+      }
+    }
+  },
+  "mb:0071:24": {
+    "nature": "modest",
+    "ability": "ja:ようりょくそ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 2,
+      "spa": 32,
+      "spd": 0,
+      "spe": 0,
+      "def": 0
+    },
+    "moves": [
+      "Giga Drain",
+      "Sucker Punch",
+      "ja:ヘドロばくだん",
+      "ja:ヘドロウェーブ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p71",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 24.1,
+      "ability": 92.4,
+      "item": 0,
+      "sp": 23,
+      "moves": {
+        "Giga Drain": 69.3,
+        "Sucker Punch": 54.7,
+        "ja:ヘドロばくだん": 34.1,
+        "ja:ヘドロウェーブ": 18.2
+      }
+    }
+  },
+  "mb:0071:25": {
+    "nature": "modest",
+    "ability": "ja:とびだすなかみ",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 2,
+      "spa": 32,
+      "spd": 0,
+      "spe": 0,
+      "def": 0
+    },
+    "moves": [
+      "Giga Drain",
+      "Sucker Punch",
+      "ja:ヘドロばくだん",
+      "ja:ヘドロウェーブ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p71m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 24.1,
+      "ability": 0,
+      "item": 100,
+      "sp": 23,
+      "moves": {
+        "Giga Drain": 69.3,
+        "Sucker Punch": 54.7,
+        "ja:ヘドロばくだん": 34.1,
+        "ja:ヘドロウェーブ": 18.2
+      }
+    }
+  },
+  "mb:0080:26": {
+    "nature": "bold",
+    "ability": "Regenerator",
+    "item": "Expert Belt",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:ねっとう",
+      "ja:れいとうビーム",
+      "Body Press",
+      "Flamethrower"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p80",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 72.2,
+      "ability": 91.3,
+      "item": 1.9,
+      "sp": 38,
+      "moves": {
+        "ja:ねっとう": 85.3,
+        "ja:れいとうビーム": 39.3,
+        "Body Press": 33,
+        "Flamethrower": 10
+      }
+    }
+  },
+  "mb:0080:27": {
+    "nature": "bold",
+    "ability": "ja:シェルアーマー",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:ねっとう",
+      "ja:れいとうビーム",
+      "Body Press",
+      "Flamethrower"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p80m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 72.2,
+      "ability": 0,
+      "item": 100,
+      "sp": 38,
+      "moves": {
+        "ja:ねっとう": 85.3,
+        "ja:れいとうビーム": 39.3,
+        "Body Press": 33,
+        "Flamethrower": 10
+      }
+    }
+  },
+  "mb:0094:28": {
+    "nature": "timid",
+    "ability": "ja:のろわれボディ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Shadow Ball",
+      "ja:ヘドロウェーブ",
+      "ja:こごえるかぜ",
+      "Focus Blast"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p94",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 84,
+      "ability": 100,
+      "item": 0,
+      "sp": 42.1,
+      "moves": {
+        "Shadow Ball": 87.4,
+        "ja:ヘドロウェーブ": 56,
+        "ja:こごえるかぜ": 23.3,
+        "Focus Blast": 10.5
+      }
+    }
+  },
+  "mb:0094:29": {
+    "nature": "timid",
+    "ability": "ja:かげふみ",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Shadow Ball",
+      "ja:ヘドロウェーブ",
+      "ja:こごえるかぜ",
+      "Focus Blast"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p94m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 84,
+      "ability": 0,
+      "item": 100,
+      "sp": 42.1,
+      "moves": {
+        "Shadow Ball": 87.4,
+        "ja:ヘドロウェーブ": 56,
+        "ja:こごえるかぜ": 23.3,
+        "Focus Blast": 10.5
+      }
+    }
+  },
+  "mb:0115:30": {
+    "nature": "adamant",
+    "ability": "ja:きもったま",
+    "item": "Silk Scarf",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Fake Out",
+      "Earthquake",
+      "Sucker Punch",
+      "Ice Punch"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p115",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 87,
+      "ability": 90.4,
+      "item": 5.5,
+      "sp": 19.3,
+      "moves": {
+        "Fake Out": 69,
+        "Earthquake": 65.7,
+        "Sucker Punch": 60.7,
+        "Ice Punch": 52.8
+      }
+    }
+  },
+  "mb:0115:31": {
+    "nature": "adamant",
+    "ability": "ja:おやこあい",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Fake Out",
+      "Earthquake",
+      "Sucker Punch",
+      "Ice Punch"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p115m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 87,
+      "ability": 0,
+      "item": 100,
+      "sp": 19.3,
+      "moves": {
+        "Fake Out": 69,
+        "Earthquake": 65.7,
+        "Sucker Punch": 60.7,
+        "Ice Punch": 52.8
+      }
+    }
+  },
+  "mb:0121:32": {
+    "nature": "jolly",
+    "ability": "ja:しぜんかいふく",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Aqua Jet",
+      "ja:アクアブレイク",
+      "Ice Spinner",
+      "ja:クイックターン"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p121",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 51.1,
+      "ability": 94,
+      "item": 0,
+      "sp": 52.7,
+      "moves": {
+        "Aqua Jet": 92.3,
+        "ja:アクアブレイク": 89.1,
+        "Ice Spinner": 76.9,
+        "ja:クイックターン": 75.1
+      }
+    }
+  },
+  "mb:0121:33": {
+    "nature": "jolly",
+    "ability": "Huge Power",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Aqua Jet",
+      "ja:アクアブレイク",
+      "Ice Spinner",
+      "ja:クイックターン"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p121m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 51.1,
+      "ability": 0,
+      "item": 100,
+      "sp": 52.7,
+      "moves": {
+        "Aqua Jet": 92.3,
+        "ja:アクアブレイク": 89.1,
+        "Ice Spinner": 76.9,
+        "ja:クイックターン": 75.1
+      }
+    }
+  },
+  "mb:0127:34": {
+    "nature": "jolly",
+    "ability": "ja:じしんかじょう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 1,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 1
+    },
+    "moves": [
+      "ja:でんこうせっか",
+      "ja:やまあらし",
+      "ja:のしかかり",
+      "Earthquake"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p127",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 81,
+      "ability": 53.5,
+      "item": 0,
+      "sp": 30.1,
+      "moves": {
+        "ja:でんこうせっか": 84.5,
+        "ja:やまあらし": 68.5,
+        "ja:のしかかり": 61.6,
+        "Earthquake": 28.6
+      }
+    }
+  },
+  "mb:0127:35": {
+    "nature": "jolly",
+    "ability": "Aerilate",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 1,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 1
+    },
+    "moves": [
+      "ja:でんこうせっか",
+      "ja:やまあらし",
+      "ja:のしかかり",
+      "Earthquake"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p127m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 81,
+      "ability": 0,
+      "item": 100,
+      "sp": 30.1,
+      "moves": {
+        "ja:でんこうせっか": 84.5,
+        "ja:やまあらし": 68.5,
+        "ja:のしかかり": 61.6,
+        "Earthquake": 28.6
+      }
+    }
+  },
+  "mb:0128:36": {
+    "nature": "naive",
+    "ability": "ja:ちからずく",
+    "item": "Life Orb",
+    "opponent_item": "Life Orb",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:いわなだれ",
+      "ja:れいとうビーム",
+      "Iron Head",
+      "ja:10まんボルト"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p128",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 31.5,
+      "ability": 81.8,
+      "item": 79.7,
+      "sp": 21.5,
+      "moves": {
+        "ja:いわなだれ": 47.2,
+        "ja:れいとうビーム": 46.9,
+        "Iron Head": 41.9,
+        "ja:10まんボルト": 31.4
+      }
+    }
+  },
+  "mb:0130:37": {
+    "nature": "jolly",
+    "ability": "Intimidate",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 1,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 1
+    },
+    "moves": [
+      "Earthquake",
+      "ja:たきのぼり",
+      "ja:パワーウィップ",
+      "ja:こおりのキバ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p130",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 48.4,
+      "ability": 99.1,
+      "item": 0,
+      "sp": 26.3,
+      "moves": {
+        "Earthquake": 77.2,
+        "ja:たきのぼり": 76.6,
+        "ja:パワーウィップ": 47.3,
+        "ja:こおりのキバ": 45.8
+      }
+    }
+  },
+  "mb:0130:38": {
+    "nature": "jolly",
+    "ability": "ja:かたやぶり",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 1,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 1
+    },
+    "moves": [
+      "Earthquake",
+      "ja:たきのぼり",
+      "ja:パワーウィップ",
+      "ja:こおりのキバ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p130m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 48.4,
+      "ability": 0,
+      "item": 100,
+      "sp": 26.3,
+      "moves": {
+        "Earthquake": 77.2,
+        "ja:たきのぼり": 76.6,
+        "ja:パワーウィップ": 47.3,
+        "ja:こおりのキバ": 45.8
+      }
+    }
+  },
+  "mb:0132:39": {
+    "nature": "relaxed",
+    "ability": "ja:かわりもの",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0,
+      "def": 0
+    },
+    "moves": [],
+    "source_url": "https://yakkun.com/ch/theory/p132",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 26.1,
+      "ability": 99.2,
+      "item": 0,
+      "sp": 16.9,
+      "moves": {}
+    }
+  },
+  "mb:0134:40": {
+    "nature": "bold",
+    "ability": "ja:ちょすい",
+    "item": "Mystic Water",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:ねっとう",
+      "ja:クイックターン",
+      "ja:れいとうビーム"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p134",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 49.1,
+      "ability": 96.8,
+      "item": 1.6,
+      "sp": 42.7,
+      "moves": {
+        "ja:ねっとう": 67.7,
+        "ja:クイックターン": 36.2,
+        "ja:れいとうビーム": 26.3
+      }
+    }
+  },
+  "mb:0135:41": {
+    "nature": "timid",
+    "ability": "ja:ちくでん",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:10まんボルト",
+      "ja:みわくのボイス",
+      "ja:ボルトチェンジ",
+      "Shadow Ball"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p135",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 75.4,
+      "ability": 90.7,
+      "item": 24,
+      "sp": 39.1,
+      "moves": {
+        "ja:10まんボルト": 78,
+        "ja:みわくのボイス": 66.3,
+        "ja:ボルトチェンジ": 55,
+        "Shadow Ball": 47.6
+      }
+    }
+  },
+  "mb:0136:42": {
+    "nature": "adamant",
+    "ability": "ja:もらいび",
+    "item": "Charcoal",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:フレアドライブ",
+      "ja:ばかぢから",
+      "ja:でんこうせっか",
+      "ja:ニトロチャージ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p136",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 41.9,
+      "ability": 81.5,
+      "item": 18,
+      "sp": 14.4,
+      "moves": {
+        "ja:フレアドライブ": 86.8,
+        "ja:ばかぢから": 55.6,
+        "ja:でんこうせっか": 42.9,
+        "ja:ニトロチャージ": 20
+      }
+    }
+  },
+  "mb:0142:43": {
+    "nature": "jolly",
+    "ability": "ja:きんちょうかん",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ダブルウイング",
+      "ja:いわなだれ",
+      "Earthquake",
+      "ja:こおりのキバ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p142",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 63,
+      "ability": 63.9,
+      "item": 2.5,
+      "sp": 49.3,
+      "moves": {
+        "ja:ダブルウイング": 77.7,
+        "ja:いわなだれ": 54.6,
+        "Earthquake": 54.4,
+        "ja:こおりのキバ": 47.1
+      }
+    }
+  },
+  "mb:0142:44": {
+    "nature": "jolly",
+    "ability": "Tough Claws",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ダブルウイング",
+      "ja:いわなだれ",
+      "Earthquake",
+      "ja:こおりのキバ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p142m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 63,
+      "ability": 0,
+      "item": 100,
+      "sp": 49.3,
+      "moves": {
+        "ja:ダブルウイング": 77.7,
+        "ja:いわなだれ": 54.6,
+        "Earthquake": 54.4,
+        "ja:こおりのキバ": 47.1
+      }
+    }
+  },
+  "mb:0143:45": {
+    "nature": "careful",
+    "ability": "ja:あついしぼう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 32,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Earthquake",
+      "ja:じわれ",
+      "ja:うちおとす",
+      "Ice Punch"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p143",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 57.6,
+      "ability": 90.2,
+      "item": 0,
+      "sp": 29.5,
+      "moves": {
+        "Earthquake": 66.2,
+        "ja:じわれ": 53.6,
+        "ja:うちおとす": 36.4,
+        "Ice Punch": 21.5
+      }
+    }
+  },
+  "Dragonite": {
+    "nature": "modest",
+    "ability": "Multiscale",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Draco Meteor",
+      "Flamethrower",
+      "Air Slash",
+      "Extreme Speed"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p149",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 58,
+      "ability": 99.1,
+      "item": 8.6,
+      "sp": 19.2,
+      "moves": {
+        "Draco Meteor": 61.7,
+        "Flamethrower": 51.3,
+        "Air Slash": 51.2,
+        "Extreme Speed": 42.5
+      }
+    }
+  },
+  "Mega Dragonite": {
+    "nature": "modest",
+    "ability": "Multiscale",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Draco Meteor",
+      "Flamethrower",
+      "Air Slash",
+      "Extreme Speed"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p149m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 58,
+      "ability": 0,
+      "item": 100,
+      "sp": 19.2,
+      "moves": {
+        "Draco Meteor": 61.7,
+        "Flamethrower": 51.3,
+        "Air Slash": 51.2,
+        "Extreme Speed": 42.5
+      }
+    }
+  },
+  "mb:0154:48": {
+    "nature": "modest",
+    "ability": "ja:しんりょく",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 2,
+      "def": 0
+    },
+    "moves": [
+      "ja:ウェザーボール",
+      "ja:ソーラービーム",
+      "ja:マジカルシャイン",
+      "ja:くさわけ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p154",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 66.5,
+      "ability": 61.6,
+      "item": 100,
+      "sp": 17.3,
+      "moves": {
+        "ja:ウェザーボール": 97.6,
+        "ja:ソーラービーム": 94.8,
+        "ja:マジカルシャイン": 60.4,
+        "ja:くさわけ": 16.2
+      }
+    }
+  },
+  "mb:0154:49": {
+    "nature": "modest",
+    "ability": "ja:メガソーラー",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 2,
+      "def": 0
+    },
+    "moves": [
+      "ja:ウェザーボール",
+      "ja:ソーラービーム",
+      "ja:マジカルシャイン",
+      "ja:くさわけ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p154m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 66.5,
+      "ability": 0,
+      "item": 100,
+      "sp": 17.3,
+      "moves": {
+        "ja:ウェザーボール": 97.6,
+        "ja:ソーラービーム": 94.8,
+        "ja:マジカルシャイン": 60.4,
+        "ja:くさわけ": 16.2
+      }
+    }
+  },
+  "mb:0157:50": {
+    "nature": "modest",
+    "ability": "ja:もらいび",
+    "item": "Charcoal",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ふんか",
+      "ja:ねっさのだいち",
+      "Flamethrower",
+      "Shadow Ball"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p157",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 56.3,
+      "ability": 72.5,
+      "item": 12.3,
+      "sp": 51.9,
+      "moves": {
+        "ja:ふんか": 71.1,
+        "ja:ねっさのだいち": 63.7,
+        "Flamethrower": 43.9,
+        "Shadow Ball": 40.2
+      }
+    }
+  },
+  "mb:0160:51": {
+    "nature": "adamant",
+    "ability": "ja:ちからずく",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:アクアブレイク",
+      "Ice Punch",
+      "Aqua Jet",
+      "Earthquake"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p160",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 57.6,
+      "ability": 85.9,
+      "item": 41,
+      "sp": 27.1,
+      "moves": {
+        "ja:アクアブレイク": 82.4,
+        "Ice Punch": 53,
+        "Aqua Jet": 52.9,
+        "Earthquake": 30.1
+      }
+    }
+  },
+  "mb:0160:52": {
+    "nature": "adamant",
+    "ability": "Dragonize",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:アクアブレイク",
+      "Ice Punch",
+      "Aqua Jet",
+      "Earthquake"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p160m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 57.6,
+      "ability": 0,
+      "item": 100,
+      "sp": 27.1,
+      "moves": {
+        "ja:アクアブレイク": 82.4,
+        "Ice Punch": 53,
+        "Aqua Jet": 52.9,
+        "Earthquake": 30.1
+      }
+    }
+  },
+  "mb:0168:53": {
+    "nature": "adamant",
+    "ability": "ja:ふみん",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:であいがしら",
+      "Sucker Punch",
+      "Knock Off",
+      "ja:どくづき"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p168",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 54,
+      "ability": 71.6,
+      "item": 5.5,
+      "sp": 38,
+      "moves": {
+        "ja:であいがしら": 74.8,
+        "Sucker Punch": 44.4,
+        "Knock Off": 14.6,
+        "ja:どくづき": 10.5
+      }
+    }
+  },
+  "mb:0181:54": {
+    "nature": "modest",
+    "ability": "Static",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Dragon Pulse",
+      "ja:パラボラチャージ",
+      "ja:10まんボルト",
+      "Focus Blast"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p181",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 51.4,
+      "ability": 98.4,
+      "item": 0,
+      "sp": 36.5,
+      "moves": {
+        "Dragon Pulse": 82,
+        "ja:パラボラチャージ": 62.5,
+        "ja:10まんボルト": 48.3,
+        "Focus Blast": 29.9
+      }
+    }
+  },
+  "mb:0181:55": {
+    "nature": "modest",
+    "ability": "ja:かたやぶり",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Dragon Pulse",
+      "ja:パラボラチャージ",
+      "ja:10まんボルト",
+      "Focus Blast"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p181m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 51.4,
+      "ability": 0,
+      "item": 100,
+      "sp": 36.5,
+      "moves": {
+        "Dragon Pulse": 82,
+        "ja:パラボラチャージ": 62.5,
+        "ja:10まんボルト": 48.3,
+        "Focus Blast": 29.9
+      }
+    }
+  },
+  "mb:0184:56": {
+    "nature": "adamant",
+    "ability": "Huge Power",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2,
+      "def": 0
+    },
+    "moves": [
+      "Aqua Jet",
+      "Play Rough",
+      "ja:アクアブレイク",
+      "ja:ばかぢから"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p184",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 88.4,
+      "ability": 92,
+      "item": 7.7,
+      "sp": 22.7,
+      "moves": {
+        "Aqua Jet": 92.5,
+        "Play Rough": 91.8,
+        "ja:アクアブレイク": 55.8,
+        "ja:ばかぢから": 33
+      }
+    }
+  },
+  "mb:0186:57": {
+    "nature": "modest",
+    "ability": "ja:あめふらし",
+    "item": "Mystic Water",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:れいとうビーム",
+      "ja:ウェザーボール",
+      "ja:なみのり",
+      "Earth Power"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p186",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 38.6,
+      "ability": 97.3,
+      "item": 5.9,
+      "sp": 18.8,
+      "moves": {
+        "ja:れいとうビーム": 67.6,
+        "ja:ウェザーボール": 58,
+        "ja:なみのり": 28.9,
+        "Earth Power": 26.9
+      }
+    }
+  },
+  "mb:0196:58": {
+    "nature": "timid",
+    "ability": "ja:マジックミラー",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Psychic",
+      "ja:みわくのボイス",
+      "ja:くさむすび",
+      "ja:パワージェム"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p196",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 60.9,
+      "ability": 99.1,
+      "item": 5.4,
+      "sp": 29,
+      "moves": {
+        "Psychic": 72.8,
+        "ja:みわくのボイス": 46.7,
+        "ja:くさむすび": 31.3,
+        "ja:パワージェム": 30.8
+      }
+    }
+  },
+  "mb:0197:59": {
+    "nature": "bold",
+    "ability": "ja:せいしんりょく",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:イカサマ",
+      "ja:バークアウト"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p197",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 51.7,
+      "ability": 63.8,
+      "item": 0,
+      "sp": 44.9,
+      "moves": {
+        "ja:イカサマ": 96.2,
+        "ja:バークアウト": 2
+      }
+    }
+  },
+  "mb:0199:60": {
+    "nature": "calm",
+    "ability": "Regenerator",
+    "item": "Expert Belt",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 32,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:ねっとう",
+      "ja:れいとうビーム",
+      "Psychic",
+      "ja:なみのり"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p199",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 32.1,
+      "ability": 91.3,
+      "item": 4.2,
+      "sp": 15.2,
+      "moves": {
+        "ja:ねっとう": 62.8,
+        "ja:れいとうビーム": 26.3,
+        "Psychic": 24.4,
+        "ja:なみのり": 19.4
+      }
+    }
+  },
+  "mb:0205:61": {
+    "nature": "relaxed",
+    "ability": "ja:がんじょう",
+    "item": "Silk Scarf",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "Body Press",
+      "ja:こうそくスピン",
+      "ja:だいばくはつ",
+      "ja:ボルトチェンジ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p205",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 35.2,
+      "ability": 96.2,
+      "item": 9.7,
+      "sp": 21.2,
+      "moves": {
+        "Body Press": 44.2,
+        "ja:こうそくスピン": 38,
+        "ja:だいばくはつ": 34.6,
+        "ja:ボルトチェンジ": 34.3
+      }
+    }
+  },
+  "mb:0208:62": {
+    "nature": "impish",
+    "ability": "ja:がんじょう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2,
+      "def": 0
+    },
+    "moves": [
+      "Body Press",
+      "Earthquake",
+      "ja:ヘビーボンバー",
+      "ja:ジャイロボール"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p208",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 35.2,
+      "ability": 86.4,
+      "item": 2.1,
+      "sp": 16.1,
+      "moves": {
+        "Body Press": 77.5,
+        "Earthquake": 74.3,
+        "ja:ヘビーボンバー": 52.9,
+        "ja:ジャイロボール": 17
+      }
+    }
+  },
+  "mb:0208:63": {
+    "nature": "impish",
+    "ability": "ja:すなのちから",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2,
+      "def": 0
+    },
+    "moves": [
+      "Body Press",
+      "Earthquake",
+      "ja:ヘビーボンバー",
+      "ja:ジャイロボール"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p208m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 35.2,
+      "ability": 0,
+      "item": 100,
+      "sp": 16.1,
+      "moves": {
+        "Body Press": 77.5,
+        "Earthquake": 74.3,
+        "ja:ヘビーボンバー": 52.9,
+        "ja:ジャイロボール": 17
+      }
+    }
+  },
+  "mb:0211:64": {
+    "nature": "jolly",
+    "ability": "Intimidate",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:どくばりセンボン",
+      "ja:クイックターン",
+      "ja:アクアブレイク",
+      "Aqua Jet"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p211",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 30.6,
+      "ability": 77.1,
+      "item": 8.8,
+      "sp": 13.3,
+      "moves": {
+        "ja:どくばりセンボン": 52.8,
+        "ja:クイックターン": 51.3,
+        "ja:アクアブレイク": 26.4,
+        "Aqua Jet": 16.4
+      }
+    }
+  },
+  "mb:0212:65": {
+    "nature": "adamant",
+    "ability": "ja:テクニシャン",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:バレットパンチ",
+      "U-turn",
+      "Knock Off",
+      "Close Combat"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p212",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 79.1,
+      "ability": 98.3,
+      "item": 16.1,
+      "sp": 16.4,
+      "moves": {
+        "ja:バレットパンチ": 99.8,
+        "U-turn": 46.2,
+        "Knock Off": 45.2,
+        "Close Combat": 41.1
+      }
+    }
+  },
+  "mb:0212:66": {
+    "nature": "adamant",
+    "ability": "ja:テクニシャン",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:バレットパンチ",
+      "U-turn",
+      "Knock Off",
+      "Close Combat"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p212m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 79.1,
+      "ability": 0,
+      "item": 100,
+      "sp": 16.4,
+      "moves": {
+        "ja:バレットパンチ": 99.8,
+        "U-turn": 46.2,
+        "Knock Off": 45.2,
+        "Close Combat": 41.1
+      }
+    }
+  },
+  "mb:0214:67": {
+    "nature": "adamant",
+    "ability": "ja:じしんかじょう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ロックブラスト",
+      "Close Combat",
+      "ja:タネマシンガン",
+      "ja:ミサイルばり"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p214",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 63.1,
+      "ability": 69.5,
+      "item": 0,
+      "sp": 35.1,
+      "moves": {
+        "ja:ロックブラスト": 89.8,
+        "Close Combat": 86,
+        "ja:タネマシンガン": 81.3,
+        "ja:ミサイルばり": 62.9
+      }
+    }
+  },
+  "mb:0214:68": {
+    "nature": "adamant",
+    "ability": "ja:スキルリンク",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ロックブラスト",
+      "Close Combat",
+      "ja:タネマシンガン",
+      "ja:ミサイルばり"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p214m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 63.1,
+      "ability": 0,
+      "item": 100,
+      "sp": 35.1,
+      "moves": {
+        "ja:ロックブラスト": 89.8,
+        "Close Combat": 86,
+        "ja:タネマシンガン": 81.3,
+        "ja:ミサイルばり": 62.9
+      }
+    }
+  },
+  "mb:0227:69": {
+    "nature": "impish",
+    "ability": "ja:がんじょう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "Body Press",
+      "ja:ブレイブバード",
+      "Iron Head",
+      "ja:ドリルライナー"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p227",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 52.5,
+      "ability": 75.2,
+      "item": 0,
+      "sp": 24.3,
+      "moves": {
+        "Body Press": 40.7,
+        "ja:ブレイブバード": 33.4,
+        "Iron Head": 33.2,
+        "ja:ドリルライナー": 24.3
+      }
+    }
+  },
+  "mb:0227:70": {
+    "nature": "impish",
+    "ability": "ja:すじがねいり",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "Body Press",
+      "ja:ブレイブバード",
+      "Iron Head",
+      "ja:ドリルライナー"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p227m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 52.5,
+      "ability": 0,
+      "item": 100,
+      "sp": 24.3,
+      "moves": {
+        "Body Press": 40.7,
+        "ja:ブレイブバード": 33.4,
+        "Iron Head": 33.2,
+        "ja:ドリルライナー": 24.3
+      }
+    }
+  },
+  "mb:0229:71": {
+    "nature": "timid",
+    "ability": "ja:もらいび",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:あくのはどう",
+      "Flamethrower",
+      "ja:ヘドロばくだん",
+      "Sucker Punch"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p229",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 67.8,
+      "ability": 89.4,
+      "item": 0,
+      "sp": 34.2,
+      "moves": {
+        "ja:あくのはどう": 82,
+        "Flamethrower": 60.3,
+        "ja:ヘドロばくだん": 28.4,
+        "Sucker Punch": 23.1
+      }
+    }
+  },
+  "mb:0229:72": {
+    "nature": "timid",
+    "ability": "ja:サンパワー",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:あくのはどう",
+      "Flamethrower",
+      "ja:ヘドロばくだん",
+      "Sucker Punch"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p229m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 67.8,
+      "ability": 0,
+      "item": 100,
+      "sp": 34.2,
+      "moves": {
+        "ja:あくのはどう": 82,
+        "Flamethrower": 60.3,
+        "ja:ヘドロばくだん": 28.4,
+        "Sucker Punch": 23.1
+      }
+    }
+  },
+  "mb:0248:73": {
+    "nature": "careful",
+    "ability": "ja:すなおこし",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 32,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Knock Off",
+      "Earthquake",
+      "Stone Edge",
+      "ja:がんせきふうじ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p248",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 37,
+      "ability": 99.6,
+      "item": 0,
+      "sp": 18.8,
+      "moves": {
+        "Knock Off": 76,
+        "Earthquake": 39.7,
+        "Stone Edge": 39.6,
+        "ja:がんせきふうじ": 25.8
+      }
+    }
+  },
+  "mb:0248:74": {
+    "nature": "careful",
+    "ability": "ja:すなおこし",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 32,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Knock Off",
+      "Earthquake",
+      "Stone Edge",
+      "ja:がんせきふうじ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p248m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 37,
+      "ability": 0,
+      "item": 100,
+      "sp": 18.8,
+      "moves": {
+        "Knock Off": 76,
+        "Earthquake": 39.7,
+        "Stone Edge": 39.6,
+        "ja:がんせきふうじ": 25.8
+      }
+    }
+  },
+  "mb:0254:75": {
+    "nature": "timid",
+    "ability": "ja:しんりょく",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Dragon Pulse",
+      "Earth Power",
+      "ja:リーフストーム",
+      "ja:エナジーボール"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p254",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 81.7,
+      "ability": 80.6,
+      "item": 0,
+      "sp": 68.6,
+      "moves": {
+        "Dragon Pulse": 85.4,
+        "Earth Power": 80.4,
+        "ja:リーフストーム": 75.9,
+        "ja:エナジーボール": 18.3
+      }
+    }
+  },
+  "mb:0254:76": {
+    "nature": "timid",
+    "ability": "ja:ひらいしん",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Dragon Pulse",
+      "Earth Power",
+      "ja:リーフストーム",
+      "ja:エナジーボール"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p254m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 81.7,
+      "ability": 0,
+      "item": 100,
+      "sp": 68.6,
+      "moves": {
+        "Dragon Pulse": 85.4,
+        "Earth Power": 80.4,
+        "ja:リーフストーム": 75.9,
+        "ja:エナジーボール": 18.3
+      }
+    }
+  },
+  "mb:0257:77": {
+    "nature": "adamant",
+    "ability": "ja:かそく",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:フレアドライブ",
+      "Close Combat",
+      "Thunder Punch",
+      "ja:とびひざげり"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p257",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 72,
+      "ability": 98.5,
+      "item": 8.2,
+      "sp": 49,
+      "moves": {
+        "ja:フレアドライブ": 83.5,
+        "Close Combat": 66.9,
+        "Thunder Punch": 45,
+        "ja:とびひざげり": 20.5
+      }
+    }
+  },
+  "mb:0257:78": {
+    "nature": "adamant",
+    "ability": "ja:かそく",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:フレアドライブ",
+      "Close Combat",
+      "Thunder Punch",
+      "ja:とびひざげり"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p257m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 72,
+      "ability": 0,
+      "item": 100,
+      "sp": 49,
+      "moves": {
+        "ja:フレアドライブ": 83.5,
+        "Close Combat": 66.9,
+        "Thunder Punch": 45,
+        "ja:とびひざげり": 20.5
+      }
+    }
+  },
+  "mb:0260:79": {
+    "nature": "adamant",
+    "ability": "ja:げきりゅう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Earthquake",
+      "Wave Crash",
+      "Ice Punch",
+      "ja:クイックターン"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p260",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 57.8,
+      "ability": 78.6,
+      "item": 0,
+      "sp": 39,
+      "moves": {
+        "Earthquake": 91.8,
+        "Wave Crash": 69.9,
+        "Ice Punch": 66.5,
+        "ja:クイックターン": 61.9
+      }
+    }
+  },
+  "mb:0260:80": {
+    "nature": "adamant",
+    "ability": "ja:すいすい",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Earthquake",
+      "Wave Crash",
+      "Ice Punch",
+      "ja:クイックターン"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p260m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 57.8,
+      "ability": 0,
+      "item": 100,
+      "sp": 39,
+      "moves": {
+        "Earthquake": 91.8,
+        "Wave Crash": 69.9,
+        "Ice Punch": 66.5,
+        "ja:クイックターン": 61.9
+      }
+    }
+  },
+  "mb:0279:81": {
+    "nature": "relaxed",
+    "ability": "ja:あめふらし",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:ぼうふう",
+      "U-turn",
+      "ja:れいとうビーム",
+      "ja:なみのり"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p279",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 29.7,
+      "ability": 99.5,
+      "item": 0,
+      "sp": 19.7,
+      "moves": {
+        "ja:ぼうふう": 98.3,
+        "U-turn": 89,
+        "ja:れいとうビーム": 54.4,
+        "ja:なみのり": 49.6
+      }
+    }
+  },
+  "Gardevoir": {
+    "nature": "modest",
+    "ability": "Trace",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:しんくうは",
+      "ja:ハイパーボイス",
+      "Moonblast",
+      "ja:10まんボルト"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p282",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 62.6,
+      "ability": 91.5,
+      "item": 1.9,
+      "sp": 36.4,
+      "moves": {
+        "ja:しんくうは": 64.7,
+        "ja:ハイパーボイス": 57.9,
+        "Moonblast": 39.8,
+        "ja:10まんボルト": 39.4
+      }
+    }
+  },
+  "Mega Gardevoir": {
+    "nature": "modest",
+    "ability": "Pixilate",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:しんくうは",
+      "ja:ハイパーボイス",
+      "Moonblast",
+      "ja:10まんボルト"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p282m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 62.6,
+      "ability": 0,
+      "item": 100,
+      "sp": 36.4,
+      "moves": {
+        "ja:しんくうは": 64.7,
+        "ja:ハイパーボイス": 57.9,
+        "Moonblast": 39.8,
+        "ja:10まんボルト": 39.4
+      }
+    }
+  },
+  "mb:0302:84": {
+    "nature": "bold",
+    "ability": "ja:いたずらごころ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:イカサマ",
+      "ja:メタルバースト"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p302",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 39.5,
+      "ability": 99.4,
+      "item": 0,
+      "sp": 36,
+      "moves": {
+        "ja:イカサマ": 59.1,
+        "ja:メタルバースト": 8.7
+      }
+    }
+  },
+  "mb:0302:85": {
+    "nature": "bold",
+    "ability": "ja:マジックミラー",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:イカサマ",
+      "ja:メタルバースト"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p302m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 39.5,
+      "ability": 0,
+      "item": 100,
+      "sp": 36,
+      "moves": {
+        "ja:イカサマ": 59.1,
+        "ja:メタルバースト": 8.7
+      }
+    }
+  },
+  "Mawile": {
+    "nature": "adamant",
+    "ability": "Intimidate",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Play Rough",
+      "Sucker Punch",
+      "Thunder Punch",
+      "Iron Head"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p303",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 84.7,
+      "ability": 96.8,
+      "item": 0,
+      "sp": 24.7,
+      "moves": {
+        "Play Rough": 98.3,
+        "Sucker Punch": 98,
+        "Thunder Punch": 45.1,
+        "Iron Head": 28.7
+      }
+    }
+  },
+  "Mega Mawile": {
+    "nature": "adamant",
+    "ability": "Huge Power",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Play Rough",
+      "Sucker Punch",
+      "Thunder Punch",
+      "Iron Head"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p303m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 84.7,
+      "ability": 0,
+      "item": 100,
+      "sp": 24.7,
+      "moves": {
+        "Play Rough": 98.3,
+        "Sucker Punch": 98,
+        "Thunder Punch": 45.1,
+        "Iron Head": 28.7
+      }
+    }
+  },
+  "mb:0306:88": {
+    "nature": "impish",
+    "ability": "ja:がんじょう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 32,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Body Press",
+      "ja:ヘビーボンバー",
+      "Earthquake",
+      "ja:メタルバースト"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p306",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 56.1,
+      "ability": 80.8,
+      "item": 0,
+      "sp": 19,
+      "moves": {
+        "Body Press": 81.2,
+        "ja:ヘビーボンバー": 65.9,
+        "Earthquake": 34.8,
+        "ja:メタルバースト": 28.7
+      }
+    }
+  },
+  "mb:0306:89": {
+    "nature": "impish",
+    "ability": "ja:フィルター",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 32,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Body Press",
+      "ja:ヘビーボンバー",
+      "Earthquake",
+      "ja:メタルバースト"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p306m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 56.1,
+      "ability": 0,
+      "item": 100,
+      "sp": 19,
+      "moves": {
+        "Body Press": 81.2,
+        "ja:ヘビーボンバー": 65.9,
+        "Earthquake": 34.8,
+        "ja:メタルバースト": 28.7
+      }
+    }
+  },
+  "mb:0308:90": {
+    "nature": "adamant",
+    "ability": "ja:ヨガパワー",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:バレットパンチ",
+      "Close Combat",
+      "Fake Out",
+      "ja:しねんのずつき"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p308",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 64.4,
+      "ability": 97.3,
+      "item": 2.1,
+      "sp": 47.2,
+      "moves": {
+        "ja:バレットパンチ": 70.8,
+        "Close Combat": 57.2,
+        "Fake Out": 54.8,
+        "ja:しねんのずつき": 52.1
+      }
+    }
+  },
+  "mb:0308:91": {
+    "nature": "adamant",
+    "ability": "ja:ヨガパワー",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:バレットパンチ",
+      "Close Combat",
+      "Fake Out",
+      "ja:しねんのずつき"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p308m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 64.4,
+      "ability": 0,
+      "item": 100,
+      "sp": 47.2,
+      "moves": {
+        "ja:バレットパンチ": 70.8,
+        "Close Combat": 57.2,
+        "Fake Out": 54.8,
+        "ja:しねんのずつき": 52.1
+      }
+    }
+  },
+  "mb:0310:92": {
+    "nature": "timid",
+    "ability": "ja:ひらいしん",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ボルトチェンジ",
+      "ja:10まんボルト",
+      "ja:オーバーヒート",
+      "ja:バークアウト"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p310",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 83.1,
+      "ability": 91.2,
+      "item": 0,
+      "sp": 72.7,
+      "moves": {
+        "ja:ボルトチェンジ": 91.9,
+        "ja:10まんボルト": 87.1,
+        "ja:オーバーヒート": 78.3,
+        "ja:バークアウト": 44
+      }
+    }
+  },
+  "mb:0310:93": {
+    "nature": "timid",
+    "ability": "Intimidate",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ボルトチェンジ",
+      "ja:10まんボルト",
+      "ja:オーバーヒート",
+      "ja:バークアウト"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p310m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 83.1,
+      "ability": 0,
+      "item": 100,
+      "sp": 72.7,
+      "moves": {
+        "ja:ボルトチェンジ": 91.9,
+        "ja:10まんボルト": 87.1,
+        "ja:オーバーヒート": 78.3,
+        "ja:バークアウト": 44
+      }
+    }
+  },
+  "mb:0319:94": {
+    "nature": "adamant",
+    "ability": "ja:かそく",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Crunch",
+      "ja:こおりのキバ",
+      "Close Combat",
+      "ja:アクアブレイク"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p319",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 60.9,
+      "ability": 99.4,
+      "item": 7.5,
+      "sp": 59,
+      "moves": {
+        "Crunch": 77,
+        "ja:こおりのキバ": 35.5,
+        "Close Combat": 31.6,
+        "ja:アクアブレイク": 17.6
+      }
+    }
+  },
+  "mb:0319:95": {
+    "nature": "adamant",
+    "ability": "ja:がんじょうあご",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Crunch",
+      "ja:こおりのキバ",
+      "Close Combat",
+      "ja:アクアブレイク"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p319m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 60.9,
+      "ability": 0,
+      "item": 100,
+      "sp": 59,
+      "moves": {
+        "Crunch": 77,
+        "ja:こおりのキバ": 35.5,
+        "Close Combat": 31.6,
+        "ja:アクアブレイク": 17.6
+      }
+    }
+  },
+  "mb:0323:96": {
+    "nature": "quiet",
+    "ability": "ja:ハードロック",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Earth Power",
+      "ja:げんしのちから",
+      "ja:ふんか",
+      "Flamethrower"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p323",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 76,
+      "ability": 89.1,
+      "item": 0,
+      "sp": 48.7,
+      "moves": {
+        "Earth Power": 96.2,
+        "ja:げんしのちから": 61.4,
+        "ja:ふんか": 55.7,
+        "Flamethrower": 50.4
+      }
+    }
+  },
+  "mb:0323:97": {
+    "nature": "quiet",
+    "ability": "ja:ちからずく",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Earth Power",
+      "ja:げんしのちから",
+      "ja:ふんか",
+      "Flamethrower"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p323m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 76,
+      "ability": 0,
+      "item": 100,
+      "sp": 48.7,
+      "moves": {
+        "Earth Power": 96.2,
+        "ja:げんしのちから": 61.4,
+        "ja:ふんか": 55.7,
+        "Flamethrower": 50.4
+      }
+    }
+  },
+  "mb:0324:98": {
+    "nature": "quiet",
+    "ability": "Drought",
+    "item": "Charcoal",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:ソーラービーム",
+      "ja:ふんか",
+      "ja:オーバーヒート",
+      "Flamethrower"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p324",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 25.4,
+      "ability": 97.2,
+      "item": 13,
+      "sp": 14.6,
+      "moves": {
+        "ja:ソーラービーム": 40,
+        "ja:ふんか": 24.1,
+        "ja:オーバーヒート": 20.9,
+        "Flamethrower": 19.6
+      }
+    }
+  },
+  "mb:0334:99": {
+    "nature": "modest",
+    "ability": "ja:ノーてんき",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 32,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:ハイパーボイス",
+      "Flamethrower",
+      "ja:のしかかり",
+      "ja:ほのおのうず"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p334",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 29.4,
+      "ability": 60.8,
+      "item": 0,
+      "sp": 12.6,
+      "moves": {
+        "ja:ハイパーボイス": 60.1,
+        "Flamethrower": 39.9,
+        "ja:のしかかり": 20.6,
+        "ja:ほのおのうず": 10.8
+      }
+    }
+  },
+  "mb:0334:100": {
+    "nature": "modest",
+    "ability": "Pixilate",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 32,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:ハイパーボイス",
+      "Flamethrower",
+      "ja:のしかかり",
+      "ja:ほのおのうず"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p334m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 29.4,
+      "ability": 0,
+      "item": 100,
+      "sp": 12.6,
+      "moves": {
+        "ja:ハイパーボイス": 60.1,
+        "Flamethrower": 39.9,
+        "ja:のしかかり": 20.6,
+        "ja:ほのおのうず": 10.8
+      }
+    }
+  },
+  "mb:0350:101": {
+    "nature": "bold",
+    "ability": "ja:かちき",
+    "item": "Mystic Water",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:ねっとう",
+      "ja:ミラーコート",
+      "ja:れいとうビーム",
+      "ja:クイックターン"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p350",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 57.9,
+      "ability": 68.1,
+      "item": 1.5,
+      "sp": 26.4,
+      "moves": {
+        "ja:ねっとう": 94.3,
+        "ja:ミラーコート": 65,
+        "ja:れいとうビーム": 63.1,
+        "ja:クイックターン": 6.1
+      }
+    }
+  },
+  "mb:0351:102": {
+    "nature": "modest",
+    "ability": "ja:てんきや",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ウェザーボール",
+      "ja:かみなり",
+      "ja:ぼうふう",
+      "ja:ふぶき"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p351",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 40.9,
+      "ability": 100,
+      "item": 5,
+      "sp": 50.9,
+      "moves": {
+        "ja:ウェザーボール": 63.7,
+        "ja:かみなり": 32.7,
+        "ja:ぼうふう": 19.8,
+        "ja:ふぶき": 17.5
+      }
+    }
+  },
+  "mb:0351:103": {
+    "nature": "modest",
+    "ability": "ja:てんきや",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ウェザーボール",
+      "ja:かみなり",
+      "ja:ぼうふう",
+      "ja:ふぶき"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p351f",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 40.9,
+      "ability": 100,
+      "item": 5,
+      "sp": 50.9,
+      "moves": {
+        "ja:ウェザーボール": 63.7,
+        "ja:かみなり": 32.7,
+        "ja:ぼうふう": 19.8,
+        "ja:ふぶき": 17.5
+      }
+    }
+  },
+  "mb:0351:104": {
+    "nature": "modest",
+    "ability": "ja:てんきや",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ウェザーボール",
+      "ja:かみなり",
+      "ja:ぼうふう",
+      "ja:ふぶき"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p351w",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 40.9,
+      "ability": 100,
+      "item": 5,
+      "sp": 50.9,
+      "moves": {
+        "ja:ウェザーボール": 63.7,
+        "ja:かみなり": 32.7,
+        "ja:ぼうふう": 19.8,
+        "ja:ふぶき": 17.5
+      }
+    }
+  },
+  "mb:0351:105": {
+    "nature": "modest",
+    "ability": "ja:てんきや",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ウェザーボール",
+      "ja:かみなり",
+      "ja:ぼうふう",
+      "ja:ふぶき"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p351i",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 40.9,
+      "ability": 100,
+      "item": 5,
+      "sp": 50.9,
+      "moves": {
+        "ja:ウェザーボール": 63.7,
+        "ja:かみなり": 32.7,
+        "ja:ぼうふう": 19.8,
+        "ja:ふぶき": 17.5
+      }
+    }
+  },
+  "mb:354:106": {
+    "nature": "adamant",
+    "ability": "ja:おみとおし",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:ポルターガイスト",
+      "ja:かげうち",
+      "ja:ダストシュート",
+      "Sucker Punch"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p354",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 75,
+      "ability": 83.9,
+      "item": 0,
+      "sp": 37.6,
+      "moves": {
+        "ja:ポルターガイスト": 96.2,
+        "ja:かげうち": 63.3,
+        "ja:ダストシュート": 11.7,
+        "Sucker Punch": 5.4
+      }
+    }
+  },
+  "mb:354:107": {
+    "nature": "adamant",
+    "ability": "ja:いたずらごころ",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:ポルターガイスト",
+      "ja:かげうち",
+      "ja:ダストシュート",
+      "Sucker Punch"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p354m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 75,
+      "ability": 0,
+      "item": 100,
+      "sp": 37.6,
+      "moves": {
+        "ja:ポルターガイスト": 96.2,
+        "ja:かげうち": 63.3,
+        "ja:ダストシュート": 11.7,
+        "Sucker Punch": 5.4
+      }
+    }
+  },
+  "mb:0358:108": {
+    "nature": "bold",
+    "ability": "ja:ふゆう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:アシストパワー",
+      "ja:ばくおんぱ",
+      "Flash Cannon",
+      "ja:サイコノイズ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p358",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 49.7,
+      "ability": 100,
+      "item": 0,
+      "sp": 18.3,
+      "moves": {
+        "ja:アシストパワー": 47.2,
+        "ja:ばくおんぱ": 31.2,
+        "Flash Cannon": 17.9,
+        "ja:サイコノイズ": 17.2
+      }
+    }
+  },
+  "mb:0358:109": {
+    "nature": "bold",
+    "ability": "ja:ふゆう",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:アシストパワー",
+      "ja:ばくおんぱ",
+      "Flash Cannon",
+      "ja:サイコノイズ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p358m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 49.7,
+      "ability": 0,
+      "item": 100,
+      "sp": 18.3,
+      "moves": {
+        "ja:アシストパワー": 47.2,
+        "ja:ばくおんぱ": 31.2,
+        "Flash Cannon": 17.9,
+        "ja:サイコノイズ": 17.2
+      }
+    }
+  },
+  "mb:0359:110": {
+    "nature": "adamant",
+    "ability": "ja:きょううん",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Sucker Punch",
+      "Close Combat",
+      "Knock Off",
+      "ja:つじぎり"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p359",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 39.1,
+      "ability": 65.4,
+      "item": 1.5,
+      "sp": 42.6,
+      "moves": {
+        "Sucker Punch": 80.5,
+        "Close Combat": 55.5,
+        "Knock Off": 41,
+        "ja:つじぎり": 29.3
+      }
+    }
+  },
+  "mb:0359:111": {
+    "nature": "adamant",
+    "ability": "ja:マジックミラー",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Sucker Punch",
+      "Close Combat",
+      "Knock Off",
+      "ja:つじぎり"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p359m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 39.1,
+      "ability": 0,
+      "item": 100,
+      "sp": 42.6,
+      "moves": {
+        "Sucker Punch": 80.5,
+        "Close Combat": 55.5,
+        "Knock Off": 41,
+        "ja:つじぎり": 29.3
+      }
+    }
+  },
+  "mb:0362:112": {
+    "nature": "timid",
+    "ability": "ja:ムラっけ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 24,
+      "atk": 0,
+      "spa": 0,
+      "spd": 5,
+      "spe": 32,
+      "def": 5
+    },
+    "moves": [
+      "ja:フリーズドライ",
+      "ja:ぜったいれいど",
+      "ja:だいばくはつ",
+      "Earthquake"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p362",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 46.7,
+      "ability": 86.4,
+      "item": 0,
+      "sp": 17.2,
+      "moves": {
+        "ja:フリーズドライ": 65.8,
+        "ja:ぜったいれいど": 64.2,
+        "ja:だいばくはつ": 27.3,
+        "Earthquake": 17.8
+      }
+    }
+  },
+  "mb:0362:113": {
+    "nature": "timid",
+    "ability": "Refrigerate",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 24,
+      "atk": 0,
+      "spa": 0,
+      "spd": 5,
+      "spe": 32,
+      "def": 5
+    },
+    "moves": [
+      "ja:フリーズドライ",
+      "ja:ぜったいれいど",
+      "ja:だいばくはつ",
+      "Earthquake"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p362m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 46.7,
+      "ability": 0,
+      "item": 100,
+      "sp": 17.2,
+      "moves": {
+        "ja:フリーズドライ": 65.8,
+        "ja:ぜったいれいど": 64.2,
+        "ja:だいばくはつ": 27.3,
+        "Earthquake": 17.8
+      }
+    }
+  },
+  "mb:0376:114": {
+    "nature": "adamant",
+    "ability": "ja:クリアボディ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:サイコファング",
+      "ja:バレットパンチ",
+      "Earthquake",
+      "Ice Punch"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p376",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 42.5,
+      "ability": 99.2,
+      "item": 0,
+      "sp": 26.2,
+      "moves": {
+        "ja:サイコファング": 94.3,
+        "ja:バレットパンチ": 92.8,
+        "Earthquake": 45.6,
+        "Ice Punch": 41.9
+      }
+    }
+  },
+  "mb:0376:115": {
+    "nature": "adamant",
+    "ability": "Tough Claws",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:サイコファング",
+      "ja:バレットパンチ",
+      "Earthquake",
+      "Ice Punch"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p376m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 42.5,
+      "ability": 0,
+      "item": 100,
+      "sp": 26.2,
+      "moves": {
+        "ja:サイコファング": 94.3,
+        "ja:バレットパンチ": 92.8,
+        "Earthquake": 45.6,
+        "Ice Punch": 41.9
+      }
+    }
+  },
+  "mb:0389:116": {
+    "nature": "adamant",
+    "ability": "ja:シェルアーマー",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ぶちかまし",
+      "Earthquake",
+      "ja:ウッドハンマー",
+      "ja:タネマシンガン"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p389",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 51.5,
+      "ability": 58.8,
+      "item": 2.7,
+      "sp": 35.9,
+      "moves": {
+        "ja:ぶちかまし": 48.7,
+        "Earthquake": 46.9,
+        "ja:ウッドハンマー": 41.1,
+        "ja:タネマシンガン": 33.1
+      }
+    }
+  },
+  "mb:0392:117": {
+    "nature": "jolly",
+    "ability": "ja:てつのこぶし",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Close Combat",
+      "ja:マッハパンチ",
+      "ja:がんせきふうじ",
+      "Thunder Punch"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p392",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 54.5,
+      "ability": 52.2,
+      "item": 10.2,
+      "sp": 32.2,
+      "moves": {
+        "Close Combat": 36.4,
+        "ja:マッハパンチ": 30.7,
+        "ja:がんせきふうじ": 27.6,
+        "Thunder Punch": 24.7
+      }
+    }
+  },
+  "mb:0395:118": {
+    "nature": "modest",
+    "ability": "ja:かちき",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 32,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:なみのり",
+      "ja:れいとうビーム",
+      "ja:しんくうは",
+      "Flash Cannon"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p395",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 52.3,
+      "ability": 79,
+      "item": 2,
+      "sp": 14.3,
+      "moves": {
+        "ja:なみのり": 74.7,
+        "ja:れいとうビーム": 65.7,
+        "ja:しんくうは": 49.5,
+        "Flash Cannon": 34.7
+      }
+    }
+  },
+  "mb:0398:119": {
+    "nature": "jolly",
+    "ability": "Intimidate",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Close Combat",
+      "ja:ブレイブバード",
+      "ja:ブレイズキック",
+      "U-turn"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p398",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 75.9,
+      "ability": 91.8,
+      "item": 0,
+      "sp": 29.9,
+      "moves": {
+        "Close Combat": 95.7,
+        "ja:ブレイブバード": 92.5,
+        "ja:ブレイズキック": 39,
+        "U-turn": 24.5
+      }
+    }
+  },
+  "mb:0398:120": {
+    "nature": "jolly",
+    "ability": "ja:あまのじゃく",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Close Combat",
+      "ja:ブレイブバード",
+      "ja:ブレイズキック",
+      "U-turn"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p398m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 75.9,
+      "ability": 0,
+      "item": 100,
+      "sp": 29.9,
+      "moves": {
+        "Close Combat": 95.7,
+        "ja:ブレイブバード": 92.5,
+        "ja:ブレイズキック": 39,
+        "U-turn": 24.5
+      }
+    }
+  },
+  "mb:0405:121": {
+    "nature": "adamant",
+    "ability": "Intimidate",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:こおりのキバ",
+      "ja:サンダーダイブ",
+      "ja:ボルトチェンジ",
+      "ja:サイコファング"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p405",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 49.9,
+      "ability": 90.6,
+      "item": 9.6,
+      "sp": 11.2,
+      "moves": {
+        "ja:こおりのキバ": 74.2,
+        "ja:サンダーダイブ": 70.8,
+        "ja:ボルトチェンジ": 42.2,
+        "ja:サイコファング": 35.6
+      }
+    }
+  },
+  "mb:0407:122": {
+    "nature": "timid",
+    "ability": "ja:しぜんかいふく",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ヘドロばくだん",
+      "Shadow Ball",
+      "ja:マジカルシャイン",
+      "Giga Drain"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p407",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 39.4,
+      "ability": 54.8,
+      "item": 8.4,
+      "sp": 38.3,
+      "moves": {
+        "ja:ヘドロばくだん": 82.8,
+        "Shadow Ball": 50.1,
+        "ja:マジカルシャイン": 47.7,
+        "Giga Drain": 39.8
+      }
+    }
+  },
+  "mb:0409:123": {
+    "nature": "adamant",
+    "ability": "ja:かたやぶり",
+    "item": "Life Orb",
+    "opponent_item": "Life Orb",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:もろはのずつき",
+      "Earthquake",
+      "ja:サンダーダイブ",
+      "Iron Head"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p409",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 40.4,
+      "ability": 50.5,
+      "item": 41.1,
+      "sp": 24.9,
+      "moves": {
+        "ja:もろはのずつき": 80.5,
+        "Earthquake": 73.8,
+        "ja:サンダーダイブ": 47.4,
+        "Iron Head": 40.6
+      }
+    }
+  },
+  "mb:0411:124": {
+    "nature": "impish",
+    "ability": "ja:がんじょう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "Body Press",
+      "ja:メタルバースト",
+      "ja:じわれ",
+      "ja:イカサマ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p411",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 37.9,
+      "ability": 71.9,
+      "item": 0,
+      "sp": 35,
+      "moves": {
+        "Body Press": 65.5,
+        "ja:メタルバースト": 62.7,
+        "ja:じわれ": 51.2,
+        "ja:イカサマ": 23.8
+      }
+    }
+  },
+  "mb:0428:125": {
+    "nature": "jolly",
+    "ability": "ja:じゅうなん",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 1,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 1
+    },
+    "moves": [
+      "Fake Out",
+      "ja:トリプルアクセル",
+      "Close Combat",
+      "ja:マッハパンチ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p428",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 62.6,
+      "ability": 74.4,
+      "item": 0,
+      "sp": 35.3,
+      "moves": {
+        "Fake Out": 69.9,
+        "ja:トリプルアクセル": 62.5,
+        "Close Combat": 57.8,
+        "ja:マッハパンチ": 45.8
+      }
+    }
+  },
+  "mb:0428:126": {
+    "nature": "jolly",
+    "ability": "ja:きもったま",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 1,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 1
+    },
+    "moves": [
+      "Fake Out",
+      "ja:トリプルアクセル",
+      "Close Combat",
+      "ja:マッハパンチ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p428m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 62.6,
+      "ability": 0,
+      "item": 100,
+      "sp": 35.3,
+      "moves": {
+        "Fake Out": 69.9,
+        "ja:トリプルアクセル": 62.5,
+        "Close Combat": 57.8,
+        "ja:マッハパンチ": 45.8
+      }
+    }
+  },
+  "mb:0442:127": {
+    "nature": "relaxed",
+    "ability": "ja:すりぬけ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "ja:イカサマ",
+      "Sucker Punch",
+      "ja:ポルターガイスト",
+      "ja:かげうち"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p442",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 35.7,
+      "ability": 70.7,
+      "item": 2.1,
+      "sp": 27.1,
+      "moves": {
+        "ja:イカサマ": 54.2,
+        "Sucker Punch": 19.4,
+        "ja:ポルターガイスト": 15.1,
+        "ja:かげうち": 13.2
+      }
+    }
+  },
+  "mb:0445:128": {
+    "nature": "jolly",
+    "ability": "ja:さめはだ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Earthquake",
+      "ja:スケイルショット",
+      "ja:げきりん",
+      "ja:がんせきふうじ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p445",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 51.3,
+      "ability": 99.3,
+      "item": 4.1,
+      "sp": 50.5,
+      "moves": {
+        "Earthquake": 99.4,
+        "ja:スケイルショット": 40.3,
+        "ja:げきりん": 34.5,
+        "ja:がんせきふうじ": 29.4
+      }
+    }
+  },
+  "mb:0445:129": {
+    "nature": "jolly",
+    "ability": "ja:すなのちから",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Earthquake",
+      "ja:スケイルショット",
+      "ja:げきりん",
+      "ja:がんせきふうじ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p445m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 51.3,
+      "ability": 0,
+      "item": 100,
+      "sp": 50.5,
+      "moves": {
+        "Earthquake": 99.4,
+        "ja:スケイルショット": 40.3,
+        "ja:げきりん": 34.5,
+        "ja:がんせきふうじ": 29.4
+      }
+    }
+  },
+  "mb:0448:130": {
+    "nature": "timid",
+    "ability": "ja:せいしんりょく",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Close Combat",
+      "ja:しんくうは",
+      "Flash Cannon",
+      "ja:コメットパンチ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p448",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 34.3,
+      "ability": 82.4,
+      "item": 0,
+      "sp": 41.7,
+      "moves": {
+        "Close Combat": 51.8,
+        "ja:しんくうは": 43.8,
+        "Flash Cannon": 40.3,
+        "ja:コメットパンチ": 37
+      }
+    }
+  },
+  "mb:0448:131": {
+    "nature": "timid",
+    "ability": "ja:てきおうりょく",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Close Combat",
+      "ja:しんくうは",
+      "Flash Cannon",
+      "ja:コメットパンチ"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p448m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 34.3,
+      "ability": 0,
+      "item": 100,
+      "sp": 41.7,
+      "moves": {
+        "Close Combat": 51.8,
+        "ja:しんくうは": 43.8,
+        "Flash Cannon": 40.3,
+        "ja:コメットパンチ": 37
+      }
+    }
+  },
+  "mb:0450:132": {
+    "nature": "impish",
+    "ability": "ja:すなおこし",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0,
+      "def": 32
+    },
+    "moves": [
+      "Earthquake"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p450",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 71.9,
+      "ability": 99.8,
+      "item": 0,
+      "sp": 21.6,
+      "moves": {
+        "Earthquake": 98.3
+      }
+    }
+  },
+  "mb:0454:133": {
+    "nature": "adamant",
+    "ability": "ja:かんそうはだ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Close Combat",
+      "Sucker Punch",
+      "ja:ダストシュート",
+      "ja:どくづき"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p454",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 63.5,
+      "ability": 81.5,
+      "item": 11.2,
+      "sp": 41.5,
+      "moves": {
+        "Close Combat": 71.5,
+        "Sucker Punch": 64.9,
+        "ja:ダストシュート": 52.5,
+        "ja:どくづき": 30.5
+      }
+    }
+  },
+  "mb:0460:134": {
+    "nature": "quiet",
+    "ability": "ja:ゆきふらし",
+    "item": "Never-Melt Ice",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:ふぶき",
+      "ja:こおりのつぶて",
+      "Giga Drain",
+      "Earth Power"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p460",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 44.7,
+      "ability": 96.5,
+      "item": 1.5,
+      "sp": 26.5,
+      "moves": {
+        "ja:ふぶき": 93.3,
+        "ja:こおりのつぶて": 61.2,
+        "Giga Drain": 58.9,
+        "Earth Power": 58.5
+      }
+    }
+  },
+  "mb:0460:135": {
+    "nature": "quiet",
+    "ability": "ja:ゆきふらし",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 32,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:ふぶき",
+      "ja:こおりのつぶて",
+      "Giga Drain",
+      "Earth Power"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p460m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 44.7,
+      "ability": 0,
+      "item": 100,
+      "sp": 26.5,
+      "moves": {
+        "ja:ふぶき": 93.3,
+        "ja:こおりのつぶて": 61.2,
+        "Giga Drain": 58.9,
+        "Earth Power": 58.5
+      }
+    }
+  },
+  "mb:0461:136": {
+    "nature": "jolly",
+    "ability": "ja:プレッシャー",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Knock Off",
+      "ja:トリプルアクセル",
+      "ja:こおりのつぶて",
+      "Fake Out"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p461",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 71.8,
+      "ability": 58.4,
+      "item": 17,
+      "sp": 61.9,
+      "moves": {
+        "Knock Off": 75.5,
+        "ja:トリプルアクセル": 74.4,
+        "ja:こおりのつぶて": 61.4,
+        "Fake Out": 34.5
+      }
+    }
+  },
+  "mb:0464:137": {
+    "nature": "adamant",
+    "ability": "ja:ハードロック",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "Earthquake",
+      "Ice Punch",
+      "ja:ロックブラスト",
+      "Stone Edge"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p464",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 56.5,
+      "ability": 90.5,
+      "item": 13,
+      "sp": 16.7,
+      "moves": {
+        "Earthquake": 94.6,
+        "Ice Punch": 47.6,
+        "ja:ロックブラスト": 33.2,
+        "Stone Edge": 27.1
+      }
+    }
+  },
+  "mb:0470:138": {
+    "nature": "adamant",
+    "ability": "ja:ようりょくそ",
+    "item": "Life Orb",
+    "opponent_item": "Life Orb",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:リーフブレード",
+      "Knock Off",
+      "ja:ソーラーブレード"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p470",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 39,
+      "ability": 84,
+      "item": 25.1,
+      "sp": 9.9,
+      "moves": {
+        "ja:リーフブレード": 62.4,
+        "Knock Off": 47.6,
+        "ja:ソーラーブレード": 32.6
+      }
+    }
+  },
+  "mb:0471:139": {
+    "nature": "modest",
+    "ability": "ja:ゆきがくれ",
+    "item": "Never-Melt Ice",
+    "opponent_item": "",
+    "sp": {
+      "hp": 1,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 1
+    },
+    "moves": [
+      "ja:フリーズドライ",
+      "ja:こおりのつぶて",
+      "ja:ミラーコート",
+      "ja:マッドショット"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p471",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 70.6,
+      "ability": 77.6,
+      "item": 20.8,
+      "sp": 14.6,
+      "moves": {
+        "ja:フリーズドライ": 95.5,
+        "ja:こおりのつぶて": 61.2,
+        "ja:ミラーコート": 48.3,
+        "ja:マッドショット": 30.2
+      }
+    }
+  },
+  "mb:0472:140": {
+    "nature": "adamant",
+    "ability": "ja:ポイズンヒール",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Earthquake",
+      "U-turn",
+      "Knock Off",
+      "ja:ダブルウイング"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p472",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 32.4,
+      "ability": 54.2,
+      "item": 4.3,
+      "sp": 14.1,
+      "moves": {
+        "Earthquake": 91.1,
+        "U-turn": 24.1,
+        "Knock Off": 17.9,
+        "ja:ダブルウイング": 17.6
+      }
+    }
+  },
+  "mb:0473:141": {
+    "nature": "adamant",
+    "ability": "ja:あついしぼう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Earthquake",
+      "ja:こおりのつぶて",
+      "ja:つららばり",
+      "ja:つららおとし"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p473",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 74.9,
+      "ability": 58.9,
+      "item": 4,
+      "sp": 46.4,
+      "moves": {
+        "Earthquake": 99.3,
+        "ja:こおりのつぶて": 95.6,
+        "ja:つららばり": 49.2,
+        "ja:つららおとし": 35.3
+      }
+    }
+  },
+  "mb:0475:142": {
+    "nature": "adamant",
+    "ability": "ja:きれあじ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Sacred Sword",
+      "ja:サイコカッター",
+      "ja:リーフブレード",
+      "ja:かげうち"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p475",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 53.3,
+      "ability": 94.2,
+      "item": 5.6,
+      "sp": 49.5,
+      "moves": {
+        "Sacred Sword": 93.4,
+        "ja:サイコカッター": 80.1,
+        "ja:リーフブレード": 73.9,
+        "ja:かげうち": 48.5
+      }
+    }
+  },
+  "mb:0475:143": {
+    "nature": "adamant",
+    "ability": "ja:せいしんりょく",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "Sacred Sword",
+      "ja:サイコカッター",
+      "ja:リーフブレード",
+      "ja:かげうち"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p475m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 53.3,
+      "ability": 0,
+      "item": 100,
+      "sp": 49.5,
+      "moves": {
+        "Sacred Sword": 93.4,
+        "ja:サイコカッター": 80.1,
+        "ja:リーフブレード": 73.9,
+        "ja:かげうち": 48.5
+      }
+    }
+  },
+  "mb:0478:144": {
+    "nature": "timid",
+    "ability": "ja:のろわれボディ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ふぶき",
+      "Shadow Ball",
+      "ja:10まんボルト",
+      "ja:こおりのつぶて"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p478",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 76.9,
+      "ability": 75.1,
+      "item": 0,
+      "sp": 44.9,
+      "moves": {
+        "ja:ふぶき": 94.5,
+        "Shadow Ball": 82.4,
+        "ja:10まんボルト": 49.6,
+        "ja:こおりのつぶて": 8.9
+      }
+    }
+  },
+  "mb:0478:145": {
+    "nature": "timid",
+    "ability": "ja:ゆきふらし",
+    "item": "Mega Stone",
+    "opponent_item": "Mega Stone",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ふぶき",
+      "Shadow Ball",
+      "ja:10まんボルト",
+      "ja:こおりのつぶて"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p478m",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 76.9,
+      "ability": 0,
+      "item": 100,
+      "sp": 44.9,
+      "moves": {
+        "ja:ふぶき": 94.5,
+        "Shadow Ball": 82.4,
+        "ja:10まんボルト": 49.6,
+        "ja:こおりのつぶて": 8.9
+      }
+    }
+  },
+  "mb:0479:146": {
+    "nature": "timid",
+    "ability": "ja:ふゆう",
+    "item": "Wise Glasses",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ボルトチェンジ",
+      "ja:10まんボルト",
+      "ja:たたりめ",
+      "Shadow Ball"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p479",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 52.8,
+      "ability": 100,
+      "item": 1.6,
+      "sp": 20.9,
+      "moves": {
+        "ja:ボルトチェンジ": 48.8,
+        "ja:10まんボルト": 43.6,
+        "ja:たたりめ": 42.7,
+        "Shadow Ball": 40.1
+      }
+    }
+  },
+  "mb:0479:147": {
+    "nature": "modest",
+    "ability": "ja:ふゆう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ボルトチェンジ",
+      "ja:10まんボルト",
+      "ja:ほうでん",
+      "Shadow Ball"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p479h",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 47.4,
+      "ability": 100,
+      "item": 0,
+      "sp": 29,
+      "moves": {
+        "ja:ボルトチェンジ": 87.9,
+        "ja:10まんボルト": 50.4,
+        "ja:ほうでん": 6.5,
+        "Shadow Ball": 5.2
+      }
+    }
+  },
+  "mb:0479:148": {
+    "nature": "bold",
+    "ability": "ja:ふゆう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ボルトチェンジ",
+      "ja:10まんボルト",
+      "ja:ほうでん"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p479w",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 49.4,
+      "ability": 100,
+      "item": 0,
+      "sp": 14.5,
+      "moves": {
+        "ja:ボルトチェンジ": 90.5,
+        "ja:10まんボルト": 54.3,
+        "ja:ほうでん": 4.7
+      }
+    }
+  },
+  "mb:0479:149": {
+    "nature": "modest",
+    "ability": "ja:ふゆう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ボルトチェンジ",
+      "ja:10まんボルト",
+      "Shadow Ball",
+      "ja:あくのはどう"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p479f",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 33.7,
+      "ability": 100,
+      "item": 3.1,
+      "sp": 33.2,
+      "moves": {
+        "ja:ボルトチェンジ": 71.5,
+        "ja:10まんボルト": 54.4,
+        "Shadow Ball": 14,
+        "ja:あくのはどう": 12.7
+      }
+    }
+  },
+  "mb:0479:150": {
+    "nature": "modest",
+    "ability": "ja:ふゆう",
+    "item": "Magnet",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ボルトチェンジ",
+      "ja:10まんボルト",
+      "Shadow Ball",
+      "ja:あくのはどう"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p479s",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 44.3,
+      "ability": 100,
+      "item": 5.5,
+      "sp": 15.6,
+      "moves": {
+        "ja:ボルトチェンジ": 61.5,
+        "ja:10まんボルト": 60.1,
+        "Shadow Ball": 11.1,
+        "ja:あくのはどう": 7
+      }
+    }
+  },
+  "mb:0479:151": {
+    "nature": "modest",
+    "ability": "ja:ふゆう",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:ボルトチェンジ",
+      "ja:10まんボルト",
+      "Shadow Ball",
+      "ja:ほうでん"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p479c",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 43.7,
+      "ability": 100,
+      "item": 1.8,
+      "sp": 28,
+      "moves": {
+        "ja:ボルトチェンジ": 85.5,
+        "ja:10まんボルト": 61.1,
+        "Shadow Ball": 8.1,
+        "ja:ほうでん": 6.7
+      }
+    }
+  },
+  "mb:0497:152": {
+    "nature": "timid",
+    "ability": "ja:あまのじゃく",
+    "item": "Miracle Seed",
+    "opponent_item": "",
+    "sp": {
+      "hp": 2,
+      "atk": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32,
+      "def": 0
+    },
+    "moves": [
+      "ja:リーフストーム",
+      "Dragon Pulse",
+      "Giga Drain",
+      "ja:ミラーコート"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p497",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 74.7,
+      "ability": 99.6,
+      "item": 4.5,
+      "sp": 27.3,
+      "moves": {
+        "ja:リーフストーム": 99.6,
+        "Dragon Pulse": 50.4,
+        "Giga Drain": 16.5,
+        "ja:ミラーコート": 14.5
+      }
+    }
+  },
+  "mb:0500:153": {
+    "nature": "adamant",
+    "ability": "ja:すてみ",
+    "item": "Life Orb",
+    "opponent_item": "",
+    "sp": {
+      "hp": 32,
+      "atk": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0,
+      "def": 2
+    },
+    "moves": [
+      "ja:フレアドライブ",
+      "Sucker Punch",
+      "Close Combat",
+      "Earthquake"
+    ],
+    "source_url": "https://yakkun.com/ch/theory/p500",
+    "season": "シーズンM-4",
+    "data_date": "2026/07/16",
+    "rates": {
+      "nature": 66.8,
+      "ability": 69.5,
+      "item": 3.5,
+      "sp": 15.3,
+      "moves": {
+        "ja:フレアドライブ": 89.3,
+        "Sucker Punch": 55,
+        "Close Combat": 41.9,
+        "Earthquake": 41.3
+      }
+    }
+  }
+}

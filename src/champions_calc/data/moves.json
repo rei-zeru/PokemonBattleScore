@@ -1,0 +1,4169 @@
+[
+  {
+    "name": "Play Rough",
+    "move_type": "Fairy",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "Iron Head",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "Sucker Punch",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "Swords Dance",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "Extreme Speed",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "Earthquake",
+    "move_type": "Ground",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "Ice Spinner",
+    "move_type": "Ice",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "Dragon Claw",
+    "move_type": "Dragon",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "Surging Strikes",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 25,
+    "hits": 3,
+    "critical": true
+  },
+  {
+    "name": "Close Combat",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "Aqua Jet",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "U-turn",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "Volt Tackle",
+    "move_type": "Electric",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "Wild Charge",
+    "move_type": "Electric",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "Fake Out",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "Fickle Beam",
+    "move_type": "Dragon",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "Giga Drain",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 75
+  },
+  {
+    "name": "Earth Power",
+    "move_type": "Ground",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "Recover",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "Moonblast",
+    "move_type": "Fairy",
+    "category": "special",
+    "power": 95
+  },
+  {
+    "name": "Psychic",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "Shadow Ball",
+    "move_type": "Ghost",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "Aura Sphere",
+    "move_type": "Fighting",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "Flamethrower",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "Air Slash",
+    "move_type": "Flying",
+    "category": "special",
+    "power": 75
+  },
+  {
+    "name": "Dragon Pulse",
+    "move_type": "Dragon",
+    "category": "special",
+    "power": 85
+  },
+  {
+    "name": "Focus Blast",
+    "move_type": "Fighting",
+    "category": "special",
+    "power": 120
+  },
+  {
+    "name": "Flash Cannon",
+    "move_type": "Steel",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "King's Shield",
+    "move_type": "Steel",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "Sacred Sword",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "Wave Crash",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "Body Press",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 80,
+    "attack_stat": "def"
+  },
+  {
+    "name": "Rest",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "Crunch",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "Knock Off",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "Ice Punch",
+    "move_type": "Ice",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "Stone Edge",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "Draco Meteor",
+    "move_type": "Dragon",
+    "category": "special",
+    "power": 130
+  },
+  {
+    "name": "Brick Break",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "Thunder Punch",
+    "move_type": "Electric",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "ja:ウェザーボール",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 50
+  },
+  {
+    "name": "ja:まもる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:リーフストーム",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 130
+  },
+  {
+    "name": "ja:ソーラービーム",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 120
+  },
+  {
+    "name": "ja:エナジーボール",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:こうごうせい",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ねむりごな",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:やどりぎのタネ",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ヘドロウェーブ",
+    "move_type": "Poison",
+    "category": "special",
+    "power": 95
+  },
+  {
+    "name": "ja:ヘドロばくだん",
+    "move_type": "Poison",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:アシッドボム",
+    "move_type": "Poison",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:どくどく",
+    "move_type": "Poison",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ギガインパクト",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 150
+  },
+  {
+    "name": "ja:すてみタックル",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:のしかかり",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 85
+  },
+  {
+    "name": "ja:からげんき",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:はかいこうせん",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 150
+  },
+  {
+    "name": "ja:りんしょう",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:だいちのはどう",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 50
+  },
+  {
+    "name": "ja:いびき",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 50
+  },
+  {
+    "name": "ja:てだすけ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:あまいかおり",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ねごと",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:こらえる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:こわいかお",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:みがわり",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ほえる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:パワーウィップ",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:はなふぶき",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:タネばくだん",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:グラススライダー",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 55
+  },
+  {
+    "name": "ja:くさわけ",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:タネマシンガン",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 25
+  },
+  {
+    "name": "ja:ハードプラント",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 150
+  },
+  {
+    "name": "ja:はなびらのまい",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 120
+  },
+  {
+    "name": "ja:くさむすび",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:グラスフィールド",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:なやみのタネ",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ねをはる",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:せいちょう",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:にほんばれ",
+    "move_type": "Fire",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:どくづき",
+    "move_type": "Poison",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:ベノムショック",
+    "move_type": "Poison",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:どくのこな",
+    "move_type": "Poison",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:じだんだ",
+    "move_type": "Ground",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "ja:じならし",
+    "move_type": "Ground",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:ドわすれ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ひかりのかべ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:のろい",
+    "move_type": "Ghost",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:げきりん",
+    "move_type": "Dragon",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:あまえる",
+    "move_type": "Fairy",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:つるのムチ",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 45
+  },
+  {
+    "name": "ja:たいあたり",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:とっしん",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:なきごえ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:はっぱカッター",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 55
+  },
+  {
+    "name": "ja:マジカルリーフ",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:いあいぎり",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:ずつき",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:かいりき",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:メガドレイン",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:いかり",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 20
+  },
+  {
+    "name": "ja:ものまね",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:かげぶんしん",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:まるくなる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:リフレクター",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:がまん",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:フラッシュ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:どろかけ",
+    "move_type": "Ground",
+    "category": "special",
+    "power": 20
+  },
+  {
+    "name": "ja:みねうち",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:いばる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:れんぞくぎり",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:メロメロ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:おんがえし",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:やつあたり",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:しんぴのまもり",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:めざめるパワー",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:いわくだき",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:しぜんのちから",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ひみつのちから",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:しぜんのめぐみ",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:ゆうわく",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:エコーボイス",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:くさのちかい",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:ふるいたてる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ないしょばなし",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:テラバースト",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:ロッククライム",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:かまいたち",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:ヘドロこうげき",
+    "move_type": "Poison",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:ロケットずつき",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 130
+  },
+  {
+    "name": "ja:くさぶえ",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:しめつける",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 15
+  },
+  {
+    "name": "ja:いとをはく",
+    "move_type": "Bug",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:とおせんぼう",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:フレアドライブ",
+    "move_type": "Fire",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:ニトロチャージ",
+    "move_type": "Fire",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:オーバーヒート",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 130
+  },
+  {
+    "name": "ja:はねやすめ",
+    "move_type": "Flying",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:りゅうのまい",
+    "move_type": "Dragon",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:メガトンキック",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:はらだいこ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:やけっぱち",
+    "move_type": "Fire",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "ja:ほのおのパンチ",
+    "move_type": "Fire",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "ja:ほのおのキバ",
+    "move_type": "Fire",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "ja:ヒートスタンプ",
+    "move_type": "Fire",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:ブラストバーン",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 150
+  },
+  {
+    "name": "ja:だいもんじ",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 110
+  },
+  {
+    "name": "ja:れんごく",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 100
+  },
+  {
+    "name": "ja:ねっぷう",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 95
+  },
+  {
+    "name": "ja:ほのおのうず",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 35
+  },
+  {
+    "name": "ja:おにび",
+    "move_type": "Fire",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:そらをとぶ",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:つばめがえし",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:アクロバット",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 55
+  },
+  {
+    "name": "ja:ぼうふう",
+    "move_type": "Flying",
+    "category": "special",
+    "power": 110
+  },
+  {
+    "name": "ja:エアカッター",
+    "move_type": "Flying",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:いわなだれ",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "ja:がんせきふうじ",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:げんしのちから",
+    "move_type": "Rock",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:すなあらし",
+    "move_type": "Rock",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:あなをほる",
+    "move_type": "Ground",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:ねっさのだいち",
+    "move_type": "Ground",
+    "category": "special",
+    "power": 70
+  },
+  {
+    "name": "ja:きあいパンチ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 150
+  },
+  {
+    "name": "ja:カウンター",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:シャドークロー",
+    "move_type": "Ghost",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:ドラゴンダイブ",
+    "move_type": "Dragon",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "ja:ワイドブレイカー",
+    "move_type": "Dragon",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:ドラゴンテール",
+    "move_type": "Dragon",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:スケイルショット",
+    "move_type": "Dragon",
+    "category": "physical",
+    "power": 25
+  },
+  {
+    "name": "ja:ドラゴンエール",
+    "move_type": "Dragon",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ぶんまわす",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:かみつく",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:なげつける",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:ふくろだたき",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:アイアンテール",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "ja:はがねのつばさ",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:ひっかく",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:にらみつける",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ひのこ",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:りゅうのいかり",
+    "move_type": "Dragon",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:えんまく",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:みだれひっかき",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 18
+  },
+  {
+    "name": "ja:きりさく",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:りゅうのいぶき",
+    "move_type": "Dragon",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:メタルクロー",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:はじけるほのお",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 70
+  },
+  {
+    "name": "ja:つばさでうつ",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:メガトンパンチ",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:じごくぐるま",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:ちきゅうなげ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:スピードスター",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:ばくれつパンチ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "ja:つめとぎ",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:やきつくす",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:ほのおのちかい",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:グロウパンチ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:じわれ",
+    "move_type": "Ground",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:ブレイズキック",
+    "move_type": "Fire",
+    "category": "physical",
+    "power": 85
+  },
+  {
+    "name": "ja:あやしいかぜ",
+    "move_type": "Ghost",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:フリーフォール",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:マジカルフレイム",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 75
+  },
+  {
+    "name": "ja:ダブルウイング",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:たつまき",
+    "move_type": "Dragon",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:おいかぜ",
+    "move_type": "Flying",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:きりばらい",
+    "move_type": "Flying",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:こうそくスピン",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:からをやぶる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:しおふき",
+    "move_type": "Water",
+    "category": "special",
+    "power": 150
+  },
+  {
+    "name": "ja:ハイドロポンプ",
+    "move_type": "Water",
+    "category": "special",
+    "power": 110
+  },
+  {
+    "name": "ja:なみのり",
+    "move_type": "Water",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:みずのはどう",
+    "move_type": "Water",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:れいとうビーム",
+    "move_type": "Ice",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:ミラーコート",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:あくのはどう",
+    "move_type": "Dark",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:じたばた",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:あくび",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:アクアテール",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:アクアブレイク",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 85
+  },
+  {
+    "name": "ja:ダイビング",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:たきのぼり",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:クイックターン",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:ハイドロカノン",
+    "move_type": "Water",
+    "category": "special",
+    "power": 150
+  },
+  {
+    "name": "ja:だくりゅう",
+    "move_type": "Water",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:ひやみず",
+    "move_type": "Water",
+    "category": "special",
+    "power": 50
+  },
+  {
+    "name": "ja:うずしお",
+    "move_type": "Water",
+    "category": "special",
+    "power": 35
+  },
+  {
+    "name": "ja:いのちのしずく",
+    "move_type": "Water",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:アクアリング",
+    "move_type": "Water",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:あまごい",
+    "move_type": "Water",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:うちおとす",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:マッドショット",
+    "move_type": "Ground",
+    "category": "special",
+    "power": 55
+  },
+  {
+    "name": "ja:ゆきなだれ",
+    "move_type": "Ice",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:ふぶき",
+    "move_type": "Ice",
+    "category": "special",
+    "power": 110
+  },
+  {
+    "name": "ja:こごえるかぜ",
+    "move_type": "Ice",
+    "category": "special",
+    "power": 55
+  },
+  {
+    "name": "ja:くろいきり",
+    "move_type": "Ice",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:しねんのずつき",
+    "move_type": "Psychic",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:ジャイロボール",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:てっぺき",
+    "move_type": "Steel",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:しっぽをふる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:みずでっぽう",
+    "move_type": "Water",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:バブルこうせん",
+    "move_type": "Water",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:からにこもる",
+    "move_type": "Water",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:あわ",
+    "move_type": "Water",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:ころがる",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 30
+  },
+  {
+    "name": "ja:あられ",
+    "move_type": "Ice",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:しおみず",
+    "move_type": "Water",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:ねっとう",
+    "move_type": "Water",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:みずのちかい",
+    "move_type": "Water",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:しろいきり",
+    "move_type": "Ice",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ねんりき",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 50
+  },
+  {
+    "name": "ja:みやぶる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:リフレッシュ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:どろあそび",
+    "move_type": "Ground",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:シグナルビーム",
+    "move_type": "Bug",
+    "category": "special",
+    "power": 75
+  },
+  {
+    "name": "ja:とびかかる",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:シザークロス",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:とどめばり",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:ミサイルばり",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 25
+  },
+  {
+    "name": "ja:クロスポイズン",
+    "move_type": "Poison",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:ドリルライナー",
+    "move_type": "Ground",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:じごくづき",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:ダブルアタック",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 35
+  },
+  {
+    "name": "ja:がむしゃら",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:バトンタッチ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:きあいだめ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:いやなおと",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:エレキネット",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 55
+  },
+  {
+    "name": "ja:はいよるいちげき",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:むしくい",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:とびつく",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:かふんだんご",
+    "move_type": "Bug",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:むしのさざめき",
+    "move_type": "Bug",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:どくびし",
+    "move_type": "Poison",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:こうそくいどう",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ダメおし",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:どろぼう",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:しっぺがえし",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:どくばり",
+    "move_type": "Poison",
+    "category": "physical",
+    "power": 15
+  },
+  {
+    "name": "ja:かたくなる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:みだれづき",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 15
+  },
+  {
+    "name": "ja:ダブルニードル",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 25
+  },
+  {
+    "name": "ja:つつく",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 35
+  },
+  {
+    "name": "ja:おいうち",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:とぎすます",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ぎんいろのかぜ",
+    "move_type": "Bug",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:むしのていこう",
+    "move_type": "Bug",
+    "category": "special",
+    "power": 50
+  },
+  {
+    "name": "ja:まとわりつく",
+    "move_type": "Bug",
+    "category": "special",
+    "power": 20
+  },
+  {
+    "name": "ja:でんこうせっか",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:さわぐ",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:ふきとばし",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:フェザーダンス",
+    "move_type": "Flying",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ゴッドバード",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 140
+  },
+  {
+    "name": "ja:ブレイブバード",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:かぜおこし",
+    "move_type": "Flying",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:すなかけ",
+    "move_type": "Ground",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:オウムがえし",
+    "move_type": "Flying",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:みきり",
+    "move_type": "Fighting",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ついばむ",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:だましうち",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:いたみわけ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:へびにらみ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:きゅうけつ",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:ダストシュート",
+    "move_type": "Poison",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:どくどくのキバ",
+    "move_type": "Poison",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:とぐろをまく",
+    "move_type": "Poison",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:こおりのキバ",
+    "move_type": "Ice",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "ja:サイコファング",
+    "move_type": "Psychic",
+    "category": "physical",
+    "power": 85
+  },
+  {
+    "name": "ja:すりかえ",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:まきつく",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 15
+  },
+  {
+    "name": "ja:はきだす",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:のみこむ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:たくわえる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:かみなりのキバ",
+    "move_type": "Electric",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "ja:ゲップ",
+    "move_type": "Poison",
+    "category": "special",
+    "power": 120
+  },
+  {
+    "name": "ja:いえき",
+    "move_type": "Poison",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:うらみ",
+    "move_type": "Ghost",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:うっぷんばらし",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "ja:バークアウト",
+    "move_type": "Dark",
+    "category": "special",
+    "power": 55
+  },
+  {
+    "name": "ja:たたきつける",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:ようかいえき",
+    "move_type": "Poison",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:どろばくだん",
+    "move_type": "Ground",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:いちゃもん",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:よこどり",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ポイズンテール",
+    "move_type": "Poison",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:かなしばり",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:フェイント",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 30
+  },
+  {
+    "name": "ja:アンコール",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ほっぺすりすり",
+    "move_type": "Electric",
+    "category": "physical",
+    "power": 20
+  },
+  {
+    "name": "ja:かみなり",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 110
+  },
+  {
+    "name": "ja:10まんボルト",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:ボルトチェンジ",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 70
+  },
+  {
+    "name": "ja:みわくのボイス",
+    "move_type": "Fairy",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:くすぐる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ねがいごと",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:でんじほう",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 120
+  },
+  {
+    "name": "ja:ほうでん",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:ライジングボルト",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 70
+  },
+  {
+    "name": "ja:チャージビーム",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 50
+  },
+  {
+    "name": "ja:エレキボール",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:エレキフィールド",
+    "move_type": "Electric",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:かいでんぱ",
+    "move_type": "Electric",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:じゅうでん",
+    "move_type": "Electric",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:でんじは",
+    "move_type": "Electric",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:はやてがえし",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "ja:きしかいせい",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:わるだくみ",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:うそなき",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ドレインキッス",
+    "move_type": "Fairy",
+    "category": "special",
+    "power": 50
+  },
+  {
+    "name": "ja:てんしのキッス",
+    "move_type": "Fairy",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:にどげり",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 30
+  },
+  {
+    "name": "ja:でんきショック",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:スパーク",
+    "move_type": "Electric",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "ja:なかよくする",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ネコにこばん",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:めいそう",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:でんげきは",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:チャームボイス",
+    "move_type": "Fairy",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:おうふくビンタ",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 15
+  },
+  {
+    "name": "ja:プレゼント",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:おまじない",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ギフトパス",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ほしがる",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:でんじふゆう",
+    "move_type": "Electric",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:つぶらなひとみ",
+    "move_type": "Fairy",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ひっさつのピカチュート",
+    "move_type": "Electric",
+    "category": "physical",
+    "power": 210
+  },
+  {
+    "name": "ja:1000まんボルト",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 195
+  },
+  {
+    "name": "ja:マジカルシャイン",
+    "move_type": "Fairy",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:ドレインパンチ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "ja:マグネットボム",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:スピードスワップ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ステルスロック",
+    "move_type": "Rock",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:サイコショック",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:アシストパワー",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 20
+  },
+  {
+    "name": "ja:コスモパワー",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:つきのひかり",
+    "move_type": "Fairy",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ハイパーボイス",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:トライアタック",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:おさきにどうぞ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:まねっこ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:このゆびとまれ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:じこあんじ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:うたう",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:とびはねる",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 85
+  },
+  {
+    "name": "ja:メテオビーム",
+    "move_type": "Rock",
+    "category": "special",
+    "power": 120
+  },
+  {
+    "name": "ja:みらいよち",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 120
+  },
+  {
+    "name": "ja:いやしのはどう",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ワンダールーム",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:いやしのねがい",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:じゅうりょく",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ふういん",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:スキルスワップ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:トリック",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ナイトヘッド",
+    "move_type": "Ghost",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:コメットパンチ",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:ミストバースト",
+    "move_type": "Fairy",
+    "category": "special",
+    "power": 100
+  },
+  {
+    "name": "ja:ミストフィールド",
+    "move_type": "Fairy",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:はたく",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:ちいさくなる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ゆびをふる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:はねる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:めざましビンタ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:ようせいのかぜ",
+    "move_type": "Fairy",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:スポットライト",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:サイケこうせん",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:テレポート",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ゆめくい",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 100
+  },
+  {
+    "name": "ja:サイコウェーブ",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:あくむ",
+    "move_type": "Ghost",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:リサイクル",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:かいふくふうじ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:テレキネシス",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:サイドチェンジ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:かたきうち",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:アロマセラピー",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:タマゴうみ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:いやしのすず",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:なりきり",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:マジックコート",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:とっておき",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 140
+  },
+  {
+    "name": "ja:パワースワップ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:イカサマ",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 95
+  },
+  {
+    "name": "ja:おきみやげ",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:スイープビンタ",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 25
+  },
+  {
+    "name": "ja:とおぼえ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:しっとのほのお",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 70
+  },
+  {
+    "name": "ja:じんつうりき",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:さいみんじゅつ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:たたりめ",
+    "move_type": "Ghost",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:あやしいひかり",
+    "move_type": "Ghost",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:かえんぐるま",
+    "move_type": "Fire",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:おんねん",
+    "move_type": "Ghost",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ちからをすいとる",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:フラフラダンス",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ソーラーブレード",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 125
+  },
+  {
+    "name": "ja:しびれごな",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ふしょくガス",
+    "move_type": "Poison",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:すいとる",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 20
+  },
+  {
+    "name": "ja:あさのひざし",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:もえつきる",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 130
+  },
+  {
+    "name": "ja:あばれる",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:だいふんげき",
+    "move_type": "Fire",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:かぎわける",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ばかぢから",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:ワイドフォース",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:サイコフィールド",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ちょうはつ",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:サイコカッター",
+    "move_type": "Psychic",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:マジックルーム",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ガードシェア",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:トリックルーム",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ガードスワップ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:スプーンまげ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ミラクルアイ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:バリアー",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:さしおさえ",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:サイコシフト",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:パワートリック",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:クロスチョップ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "ja:やまあらし",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:ビルドアップ",
+    "move_type": "Fighting",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:DDラリアット",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 85
+  },
+  {
+    "name": "ja:バレットパンチ",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:ロックブラスト",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 25
+  },
+  {
+    "name": "ja:ワイドガード",
+    "move_type": "Rock",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:10まんばりき",
+    "move_type": "Ground",
+    "category": "physical",
+    "power": 95
+  },
+  {
+    "name": "ja:ローキック",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "ja:けたぐり",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:コーチング",
+    "move_type": "Fighting",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ファストガード",
+    "move_type": "Fighting",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ヘビーボンバー",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:からてチョップ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:マッハパンチ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:あてみなげ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:リベンジ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:ダブルチョップ",
+    "move_type": "Dragon",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:れんぞくパンチ",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 18
+  },
+  {
+    "name": "ja:まわしげり",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:ヨガのポーズ",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:きつけ",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:しんくうは",
+    "move_type": "Fighting",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:リーフブレード",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:クリアスモッグ",
+    "move_type": "Poison",
+    "category": "special",
+    "power": 50
+  },
+  {
+    "name": "ja:しぼりとる",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:グラスミキサー",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:なまける",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:サイコノイズ",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 75
+  },
+  {
+    "name": "ja:シェルブレード",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "ja:ゆきげしき",
+    "move_type": "Ice",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ふみつけ",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "ja:パワージェム",
+    "move_type": "Rock",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:さきどり",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ほろびのうた",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:みちづれ",
+    "move_type": "Ghost",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:じばく",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 200
+  },
+  {
+    "name": "ja:ミラータイプ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:くろいまなざし",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ポルターガイスト",
+    "move_type": "Ghost",
+    "category": "physical",
+    "power": 110
+  },
+  {
+    "name": "ja:ゴーストダイブ",
+    "move_type": "Ghost",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:シャドーパンチ",
+    "move_type": "Ghost",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:したでなめる",
+    "move_type": "Ghost",
+    "category": "physical",
+    "power": 30
+  },
+  {
+    "name": "ja:スモッグ",
+    "move_type": "Poison",
+    "category": "special",
+    "power": 30
+  },
+  {
+    "name": "ja:どくガス",
+    "move_type": "Poison",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:おどろかす",
+    "move_type": "Ghost",
+    "category": "physical",
+    "power": 30
+  },
+  {
+    "name": "ja:かげうち",
+    "move_type": "Ghost",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:だいばくはつ",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 250
+  },
+  {
+    "name": "ja:パワーシフト",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:アームハンマー",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "ja:ともえなげ",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:ピヨピヨパンチ",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:なしくずし",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:ブレイククロー",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "ja:きりふだ",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:ほごしょく",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:トリプルアクセル",
+    "move_type": "Ice",
+    "category": "physical",
+    "power": 20
+  },
+  {
+    "name": "ja:ちょうおんぱ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:オーロラビーム",
+    "move_type": "Ice",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:ハサミギロチン",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:ハードプレス",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:はさむ",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 55
+  },
+  {
+    "name": "ja:レイジングブル",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:メガホーン",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:スマートホーン",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:つのでつく",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "ja:つのドリル",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:へんしん",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:とける",
+    "move_type": "Poison",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:シンクロノイズ",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 120
+  },
+  {
+    "name": "ja:ナインエボルブースト",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:きんぞくおん",
+    "move_type": "Steel",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ふんえん",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:いわおとし",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:ロックカット",
+    "move_type": "Rock",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:サンダーダイブ",
+    "move_type": "Electric",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "ja:アイスボール",
+    "move_type": "Ice",
+    "category": "physical",
+    "power": 30
+  },
+  {
+    "name": "ja:アイアンローラー",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 130
+  },
+  {
+    "name": "ja:ほんきをだす こうげき",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 210
+  },
+  {
+    "name": "ja:このは",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:ふんか",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 150
+  },
+  {
+    "name": "ja:おだてる",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:つららばり",
+    "move_type": "Ice",
+    "category": "physical",
+    "power": 25
+  },
+  {
+    "name": "ja:みずあそび",
+    "move_type": "Water",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:であいがしら",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "ja:ねばねばネット",
+    "move_type": "Bug",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:どくのいと",
+    "move_type": "Poison",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:いかりのこな",
+    "move_type": "Bug",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:つじぎり",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:からみつく",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 10
+  },
+  {
+    "name": "ja:クモのす",
+    "move_type": "Bug",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ベノムトラップ",
+    "move_type": "Poison",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ソニックブーム",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:コットンガード",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:パラボラチャージ",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:わたほうし",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:じばそうさ",
+    "move_type": "Electric",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:プラズマシャワー",
+    "move_type": "Electric",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:みずびたし",
+    "move_type": "Water",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:こころのめ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:さむいギャグ",
+    "move_type": "Ice",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:さきおくり",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:まきびし",
+    "move_type": "Ground",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:すなじごく",
+    "move_type": "Ground",
+    "category": "physical",
+    "power": 35
+  },
+  {
+    "name": "ja:てっていこうせん",
+    "move_type": "Steel",
+    "category": "special",
+    "power": 140
+  },
+  {
+    "name": "ja:ボディパージ",
+    "move_type": "Steel",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ミラーショット",
+    "move_type": "Steel",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:もろはのずつき",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 150
+  },
+  {
+    "name": "ja:たがやす",
+    "move_type": "Ground",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:どくばりセンボン",
+    "move_type": "Poison",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:つぼをつく",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:つっぱり",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 15
+  },
+  {
+    "name": "ja:ドリルくちばし",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:ほうふく",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:いかりのまえば",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:おしおき",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:しっぽきり",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:とびひざげり",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 130
+  },
+  {
+    "name": "ja:スカイアッパー",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 85
+  },
+  {
+    "name": "ja:メタルバースト",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:すてゼリフ",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:かかとおとし",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:はっけい",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:マグニチュード",
+    "move_type": "Ground",
+    "category": "physical",
+    "power": 0
+  },
+  {
+    "name": "ja:こなゆき",
+    "move_type": "Ice",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:ばくおんぱ",
+    "move_type": "Normal",
+    "category": "special",
+    "power": 140
+  },
+  {
+    "name": "ja:なかまづくり",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:トリックガード",
+    "move_type": "Fairy",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:こおりのつぶて",
+    "move_type": "Ice",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:フリーズドライ",
+    "move_type": "Ice",
+    "category": "special",
+    "power": 70
+  },
+  {
+    "name": "ja:こおりのいぶき",
+    "move_type": "Ice",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:ぜったいれいど",
+    "move_type": "Ice",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:つららおとし",
+    "move_type": "Ice",
+    "category": "physical",
+    "power": 85
+  },
+  {
+    "name": "ja:ウッドハンマー",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:ぶちかまし",
+    "move_type": "Ground",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:ねこのて",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:つけあがる",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 20
+  },
+  {
+    "name": "ja:いのちがけ",
+    "move_type": "Fighting",
+    "category": "special",
+    "power": 0
+  },
+  {
+    "name": "ja:キラースピン",
+    "move_type": "Poison",
+    "category": "physical",
+    "power": 30
+  },
+  {
+    "name": "ja:とびげり",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "ja:ボーンラッシュ",
+    "move_type": "Ground",
+    "category": "physical",
+    "power": 30
+  },
+  {
+    "name": "ja:オーロラベール",
+    "move_type": "Ice",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:アイスハンマー",
+    "move_type": "Ice",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "ja:がんせきほう",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 150
+  },
+  {
+    "name": "ja:クラブハンマー",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "ja:アクアカッター",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:ひっさつまえば",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:なみだめ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ほおばる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ニードルガード",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:シンプルビーム",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ハードローラー",
+    "move_type": "Bug",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "ja:パワーシェア",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ナイトバースト",
+    "move_type": "Dark",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:ほのおのまい",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:ちょうのまい",
+    "move_type": "Bug",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ニードルアーム",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:みずしゅりけん",
+    "move_type": "Water",
+    "category": "special",
+    "power": 15
+  },
+  {
+    "name": "ja:たたみがえし",
+    "move_type": "Fighting",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ふんじん",
+    "move_type": "Bug",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:おたけび",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:フラワーガード",
+    "move_type": "Fairy",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:アロマミスト",
+    "move_type": "Fairy",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ひっくりかえす",
+    "move_type": "Dark",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:たこがため",
+    "move_type": "Fighting",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:からではさむ",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 35
+  },
+  {
+    "name": "ja:そうでん",
+    "move_type": "Electric",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:フライングプレス",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 100
+  },
+  {
+    "name": "ja:たてこもる",
+    "move_type": "Steel",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:フェアリーロック",
+    "move_type": "Fairy",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ロックオン",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ウッドホーン",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "ja:もりののろい",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:えだづき",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:ハロウィン",
+    "move_type": "Ghost",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:かくばる",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ライトニングサーフライド",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 175
+  },
+  {
+    "name": "ja:かげぬい",
+    "move_type": "Ghost",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:シャドーアローズストライク",
+    "move_type": "Ghost",
+    "category": "physical",
+    "power": 180
+  },
+  {
+    "name": "ja:ハイパーダーククラッシャー",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 180
+  },
+  {
+    "name": "ja:うたかたのアリア",
+    "move_type": "Water",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:わだつみのシンフォニア",
+    "move_type": "Water",
+    "category": "special",
+    "power": 195
+  },
+  {
+    "name": "ja:くちばしキャノン",
+    "move_type": "Flying",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:アクセルロック",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:ラジアルエッジストーム",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 190
+  },
+  {
+    "name": "ja:トーチカ",
+    "move_type": "Poison",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:とげキャノン",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 20
+  },
+  {
+    "name": "ja:ほのおのムチ",
+    "move_type": "Fire",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:トロピカルキック",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 85
+  },
+  {
+    "name": "ja:さいはい",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ぽかぼかフレンドタイム",
+    "move_type": "Fairy",
+    "category": "physical",
+    "power": 190
+  },
+  {
+    "name": "ja:スケイルノイズ",
+    "move_type": "Dragon",
+    "category": "special",
+    "power": 110
+  },
+  {
+    "name": "ja:ソウルビート",
+    "move_type": "Dragon",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ブレイジングソウルビート",
+    "move_type": "Dragon",
+    "category": "special",
+    "power": 185
+  },
+  {
+    "name": "ja:シェルアームズ",
+    "move_type": "Poison",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:ぶきみなじゅもん",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:トラバサミ",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 35
+  },
+  {
+    "name": "ja:Gのちから",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:りんごさん",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 90
+  },
+  {
+    "name": "ja:おちゃかい",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:まほうのこな",
+    "move_type": "Psychic",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ソウルクラッシュ",
+    "move_type": "Fairy",
+    "category": "physical",
+    "power": 75
+  },
+  {
+    "name": "ja:どげざつき",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:デコレーション",
+    "move_type": "Fairy",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:はいすいのじん",
+    "move_type": "Fighting",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:オーラぐるま",
+    "move_type": "Electric",
+    "category": "physical",
+    "power": 110
+  },
+  {
+    "name": "ja:ドラゴンアロー",
+    "move_type": "Dragon",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:ひゃっきやこう",
+    "move_type": "Ghost",
+    "category": "special",
+    "power": 65
+  },
+  {
+    "name": "ja:ひけん・ちえなみ",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "ja:うらみつらみ",
+    "move_type": "Ghost",
+    "category": "special",
+    "power": 75
+  },
+  {
+    "name": "ja:ひょうざんおろし",
+    "move_type": "Ice",
+    "category": "physical",
+    "power": 120
+  },
+  {
+    "name": "ja:3ぼんのや",
+    "move_type": "Fighting",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:バリアーラッシュ",
+    "move_type": "Psychic",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:がんせきアックス",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 65
+  },
+  {
+    "name": "ja:おはかまいり",
+    "move_type": "Ghost",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:フェイタルクロー",
+    "move_type": "Poison",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:トリックフラワー",
+    "move_type": "Grass",
+    "category": "physical",
+    "power": 70
+  },
+  {
+    "name": "ja:フレアソング",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:アクアステップ",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 80
+  },
+  {
+    "name": "ja:ネズミざん",
+    "move_type": "Normal",
+    "category": "physical",
+    "power": 20
+  },
+  {
+    "name": "ja:おかたづけ",
+    "move_type": "Normal",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:しおづけ",
+    "move_type": "Rock",
+    "category": "physical",
+    "power": 40
+  },
+  {
+    "name": "ja:アーマーキャノン",
+    "move_type": "Fire",
+    "category": "special",
+    "power": 120
+  },
+  {
+    "name": "ja:むねんのつるぎ",
+    "move_type": "Fire",
+    "category": "physical",
+    "power": 90
+  },
+  {
+    "name": "ja:ハバネロエキス",
+    "move_type": "Grass",
+    "category": "status",
+    "power": 0
+  },
+  {
+    "name": "ja:ルミナコリジョン",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:デカハンマー",
+    "move_type": "Steel",
+    "category": "physical",
+    "power": 160
+  },
+  {
+    "name": "ja:ジェットパンチ",
+    "move_type": "Water",
+    "category": "physical",
+    "power": 60
+  },
+  {
+    "name": "ja:ふんどのこぶし",
+    "move_type": "Ghost",
+    "category": "physical",
+    "power": 50
+  },
+  {
+    "name": "ja:ツインビーム",
+    "move_type": "Psychic",
+    "category": "special",
+    "power": 40
+  },
+  {
+    "name": "ja:ドゲザン",
+    "move_type": "Dark",
+    "category": "physical",
+    "power": 85
+  },
+  {
+    "name": "ja:ゴールドラッシュ",
+    "move_type": "Steel",
+    "category": "special",
+    "power": 120
+  },
+  {
+    "name": "ja:シャカシャカほう",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 80
+  },
+  {
+    "name": "ja:エレクトロビーム",
+    "move_type": "Electric",
+    "category": "special",
+    "power": 130
+  },
+  {
+    "name": "ja:みずあめボム",
+    "move_type": "Grass",
+    "category": "special",
+    "power": 60
+  },
+  {
+    "name": "ja:はめつのひかり",
+    "move_type": "Fairy",
+    "category": "special",
+    "power": 140
+  },
+  {
+    "name": "ja:いっちょうあがり",
+    "move_type": "Dragon",
+    "category": "physical",
+    "power": 80
+  }
+]

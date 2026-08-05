@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "dataset": "Pokemon Champions species and forms",
+  "source": {
+    "name": "Serebii.net Pokemon Champions Pokedex",
+    "url": "https://www.serebii.net/pokedex-champions/",
+    "retrieved_at": "2026-07-19"
+  },
+  "notes": "Derived factual data only. Each form is a separate record and calculations use base_stats from this file.",
+  "pokemon": [
+    {"id":"mawile","national_dex":303,"name":"Mawile","name_ja":"クチート","form":"base","types":["Steel","Fairy"],"base_stats":{"hp":50,"atk":85,"def":85,"spa":55,"spd":55,"spe":50},"source":"https://www.serebii.net/pokedex-champions/mawile/","verified_at":"2026-07-19"},
+    {"id":"mawile-mega","national_dex":303,"name":"Mega Mawile","name_ja":"メガクチート","form":"mega","types":["Steel","Fairy"],"base_stats":{"hp":50,"atk":105,"def":125,"spa":55,"spd":95,"spe":50},"source":"https://www.serebii.net/pokedex-champions/mawile/","verified_at":"2026-07-19"},
+    {"id":"dragonite","national_dex":149,"name":"Dragonite","name_ja":"カイリュー","form":"base","types":["Dragon","Flying"],"base_stats":{"hp":91,"atk":134,"def":95,"spa":100,"spd":100,"spe":80},"source":"https://www.serebii.net/pokedex-champions/dragonite/","verified_at":"2026-07-19"},
+    {"id":"dragonite-mega","national_dex":149,"name":"Mega Dragonite","name_ja":"メガカイリュー","form":"mega","types":["Dragon","Flying"],"base_stats":{"hp":91,"atk":124,"def":115,"spa":145,"spd":125,"spe":100},"source":"https://www.serebii.net/pokedex-champions/dragonite/","verified_at":"2026-07-19"},
+    {"id":"urshifu-rapid-strike","national_dex":892,"name":"Urshifu-Rapid-Strike","name_ja":"ウーラオス（れんげきのかた）","form":"rapid-strike","types":["Fighting","Water"],"base_stats":{"hp":100,"atk":130,"def":100,"spa":63,"spd":60,"spe":97},"source":"https://www.serebii.net/pokedex-champions/urshifu/","verified_at":"2026-07-19"},
+    {"id":"raichu-mega-x","national_dex":26,"name":"Mega Raichu X","name_ja":"メガライチュウX","form":"mega-x","types":["Electric"],"base_stats":{"hp":60,"atk":135,"def":95,"spa":90,"spd":95,"spe":110},"source":"https://www.serebii.net/pokedex-champions/raichu/","verified_at":"2026-07-19"},
+    {"id":"raichu","national_dex":26,"name":"Raichu","name_ja":"ライチュウ","form":"base","types":["Electric"],"base_stats":{"hp":60,"atk":90,"def":55,"spa":90,"spd":80,"spe":110},"source":"https://www.serebii.net/pokedex-champions/raichu/","verified_at":"2026-07-19"},
+    {"id":"raichu-mega-y","national_dex":26,"name":"Mega Raichu Y","name_ja":"メガライチュウY","form":"mega-y","types":["Electric"],"base_stats":{"hp":60,"atk":100,"def":55,"spa":160,"spd":80,"spe":130},"source":"https://www.serebii.net/pokedex-champions/raichu/","verified_at":"2026-07-19"},
+    {"id":"hydrapple","national_dex":1019,"name":"Hydrapple","name_ja":"カミツオロチ","form":"base","types":["Grass","Dragon"],"base_stats":{"hp":106,"atk":80,"def":110,"spa":120,"spd":80,"spe":44},"source":"https://www.serebii.net/pokedex-champions/hydrapple/","verified_at":"2026-07-19"},
+    {"id":"gardevoir","national_dex":282,"name":"Gardevoir","name_ja":"サーナイト","form":"base","types":["Psychic","Fairy"],"base_stats":{"hp":68,"atk":65,"def":65,"spa":125,"spd":115,"spe":80},"source":"https://www.serebii.net/pokedex-champions/gardevoir/","verified_at":"2026-07-19"},
+    {"id":"gardevoir-mega","national_dex":282,"name":"Mega Gardevoir","name_ja":"メガサーナイト","form":"mega","types":["Psychic","Fairy"],"base_stats":{"hp":68,"atk":85,"def":65,"spa":165,"spd":135,"spe":100},"source":"https://www.serebii.net/pokedex-champions/gardevoir/","verified_at":"2026-07-19"},
+    {"id":"charizard","national_dex":6,"name":"Charizard","name_ja":"リザードン","form":"base","types":["Fire","Flying"],"base_stats":{"hp":78,"atk":84,"def":78,"spa":109,"spd":85,"spe":100},"source":"https://www.serebii.net/pokedex-champions/charizard/","verified_at":"2026-07-19"},
+    {"id":"charizard-mega-x","national_dex":6,"name":"Mega Charizard X","name_ja":"メガリザードンX","form":"mega-x","types":["Fire","Dragon"],"base_stats":{"hp":78,"atk":130,"def":111,"spa":130,"spd":85,"spe":100},"source":"https://www.serebii.net/pokedex-champions/charizard/","verified_at":"2026-07-19"},
+    {"id":"charizard-mega-y","national_dex":6,"name":"Mega Charizard Y","name_ja":"メガリザードンY","form":"mega-y","types":["Fire","Flying"],"base_stats":{"hp":78,"atk":104,"def":78,"spa":159,"spd":115,"spe":100},"source":"https://www.serebii.net/pokedex-champions/charizard/","verified_at":"2026-07-19"},
+    {"id":"aegislash-shield","national_dex":681,"name":"Aegislash","name_ja":"ギルガルド（シールドフォルム）","form":"shield","types":["Steel","Ghost"],"base_stats":{"hp":60,"atk":50,"def":140,"spa":50,"spd":140,"spe":60},"source":"https://www.serebii.net/pokedex-champions/aegislash/","verified_at":"2026-07-19"},
+    {"id":"aegislash-blade","national_dex":681,"name":"Aegislash-Blade","name_ja":"ギルガルド（ブレードフォルム）","form":"blade","types":["Steel","Ghost"],"base_stats":{"hp":60,"atk":140,"def":50,"spa":140,"spd":50,"spe":60},"source":"https://www.serebii.net/pokedex-champions/aegislash/","verified_at":"2026-07-19"},
+    {"id":"dondozo","national_dex":977,"name":"Dondozo","name_ja":"ヘイラッシャ","form":"base","types":["Water"],"base_stats":{"hp":150,"atk":100,"def":115,"spa":65,"spd":65,"spe":35},"source":"https://www.serebii.net/pokedex-champions/dondozo/","verified_at":"2026-07-19"}
+  ]
+}

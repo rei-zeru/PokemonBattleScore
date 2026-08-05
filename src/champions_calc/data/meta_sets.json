@@ -1,0 +1,11 @@
+{
+  "Mega Mawile":{"nature":"adamant","sp":{"hp":32,"atk":32,"spd":2},"item":"Mawilite","ability":"Huge Power","moves":["Play Rough","Iron Head","Sucker Punch","Swords Dance"]},
+  "Dragonite":{"nature":"adamant","sp":{"hp":2,"atk":32,"spe":32},"item":"Choice Band","ability":"Multiscale","moves":["Extreme Speed","Earthquake","Ice Spinner","Dragon Claw"]},
+  "Urshifu-Rapid-Strike":{"nature":"jolly","sp":{"atk":32,"spd":2,"spe":32},"item":"Choice Scarf","ability":"Unseen Fist","moves":["Surging Strikes","Close Combat","Aqua Jet","U-turn"]},
+  "Mega Raichu X":{"nature":"jolly","sp":{"atk":32,"spd":2,"spe":32},"item":"Raichunite X","ability":"Electric Surge","moves":["Volt Tackle","Wild Charge","Play Rough","Fake Out"]},
+  "Hydrapple":{"nature":"modest","sp":{"hp":32,"spa":32,"spd":2},"item":"Assault Vest","ability":"Regenerator","moves":["Fickle Beam","Giga Drain","Earth Power","Recover"]},
+  "Gardevoir":{"nature":"timid","sp":{"spa":32,"spd":2,"spe":32},"item":"Choice Scarf","ability":"Trace","moves":["Moonblast","Psychic","Shadow Ball","Aura Sphere"]},
+  "Charizard":{"nature":"timid","sp":{"spa":32,"spd":2,"spe":32},"item":"Heavy-Duty Boots","ability":"Blaze","moves":["Flamethrower","Air Slash","Dragon Pulse","Focus Blast"]},
+  "Aegislash":{"nature":"modest","sp":{"hp":32,"spa":32,"spd":2},"item":"Leftovers","ability":"Stance Change","moves":["Shadow Ball","Flash Cannon","King's Shield","Sacred Sword"]},
+  "Dondozo":{"nature":"impish","sp":{"hp":32,"def":32,"spd":2},"item":"Leftovers","ability":"Unaware","moves":["Wave Crash","Body Press","Earthquake","Rest"]}
+}

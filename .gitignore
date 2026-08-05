@@ -1,0 +1,12 @@
+__pycache__/
+data/user_parties.json
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+config.local.json
+captures/
+logs/

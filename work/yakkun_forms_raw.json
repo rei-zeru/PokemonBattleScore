@@ -1,0 +1,5049 @@
+[
+  {
+    "name": "ポワルン(太陽)",
+    "dex": "351",
+    "url": "https://yakkun.com/ch/zukan/n351f",
+    "baseUrl": "https://yakkun.com/ch/zukan/n351",
+    "ability": "てんきや",
+    "image": "https://img.yakkun.com/sprites/home/n351.png",
+    "moves": [
+      {
+        "category": "物理",
+        "name": "のしかかり人気New",
+        "power": "85",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "からげんき人気",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "りんしょう人気",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ウェザーボール人気",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "いびき",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ねごと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "メロメロ人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こらえる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まもるダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "みがわり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ソーラービーム人気",
+        "power": "120",
+        "type": "くさ"
+      },
+      {
+        "category": "特殊",
+        "name": "エナジーボール人気",
+        "power": "90",
+        "type": "くさ"
+      },
+      {
+        "category": "特殊",
+        "name": "だいもんじ人気",
+        "power": "110",
+        "type": "ほのお"
+      },
+      {
+        "category": "特殊",
+        "name": "かえんほうしゃ人気",
+        "power": "90",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "にほんばれ人気",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "特殊",
+        "name": "ハイドロポンプ",
+        "power": "110",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "ねっとう人気",
+        "power": "80",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "ひやみず人気New",
+        "power": "50",
+        "type": "みず"
+      },
+      {
+        "category": "変化",
+        "name": "あまごい人気",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "かみなり人気",
+        "power": "110",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "10まんボルト人気",
+        "power": "90",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "でんじは人気",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ぼうふう人気",
+        "power": "110",
+        "type": "ひこう"
+      },
+      {
+        "category": "変化",
+        "name": "すなあらし人気",
+        "power": "-",
+        "type": "いわ"
+      },
+      {
+        "category": "物理",
+        "name": "ゆきなだれ人気",
+        "power": "60",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "ふぶき人気",
+        "power": "110",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "れいとうビーム人気",
+        "power": "90",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "こごえるかぜ人気",
+        "power": "55",
+        "type": "こおり"
+      },
+      {
+        "category": "変化",
+        "name": "ゆきげしきNew",
+        "power": "-",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "みらいよち人気",
+        "power": "120",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ガードスワップ人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "コスモパワー人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねむる人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ドわすれ人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "シャドーボール人気",
+        "power": "80",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "たたりめ",
+        "power": "65",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "どろぼう人気",
+        "power": "60",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "ずつき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "たいあたり",
+        "power": "40",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ひのこ",
+        "power": "40",
+        "type": "ほのお"
+      },
+      {
+        "category": "特殊",
+        "name": "みずでっぽう",
+        "power": "40",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "こなゆき",
+        "power": "40",
+        "type": "こおり"
+      },
+      {
+        "category": "変化",
+        "name": "あられ",
+        "power": "-",
+        "type": "こおり"
+      },
+      {
+        "category": "変化",
+        "name": "どくどく",
+        "power": "-",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "かげぶんしん",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "フラッシュ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いばる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "おんがえし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "やつあたり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "めざめるパワー",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "じこあんじ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "ひみつのちから",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "でんげきは",
+        "power": "60",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "みずのはどう",
+        "power": "60",
+        "type": "みず"
+      },
+      {
+        "category": "物理",
+        "name": "しぜんのめぐみ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ゆうわく",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "やきつくす",
+        "power": "60",
+        "type": "ほのお"
+      },
+      {
+        "category": "物理",
+        "name": "かたきうち",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ふるいたてる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ないしょばなし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "かなしばり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "おまじない",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "あやしいかぜ",
+        "power": "60",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "クリアスモッグ",
+        "power": "50",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "ミラータイプ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "すてみタックル",
+        "power": "120",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ものまね",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まるくなる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "スピードスター",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "おいかぜ",
+        "power": "-",
+        "type": "ひこう"
+      },
+      {
+        "category": "物理",
+        "name": "とっておき",
+        "power": "140",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "きりばらい",
+        "power": "-",
+        "type": "ひこう"
+      }
+    ],
+    "title": "ポワルンの弱点・技・種族値・入手方法｜ポケモンチャンピオンズ - ポケモン徹底攻略"
+  },
+  {
+    "name": "ポワルン(雨水)",
+    "dex": "351",
+    "url": "https://yakkun.com/ch/zukan/n351w",
+    "baseUrl": "https://yakkun.com/ch/zukan/n351",
+    "ability": "てんきや",
+    "image": "https://img.yakkun.com/sprites/home/n351.png",
+    "moves": [
+      {
+        "category": "物理",
+        "name": "のしかかり人気New",
+        "power": "85",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "からげんき人気",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "りんしょう人気",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ウェザーボール人気",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "いびき",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ねごと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "メロメロ人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こらえる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まもるダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "みがわり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ソーラービーム人気",
+        "power": "120",
+        "type": "くさ"
+      },
+      {
+        "category": "特殊",
+        "name": "エナジーボール人気",
+        "power": "90",
+        "type": "くさ"
+      },
+      {
+        "category": "特殊",
+        "name": "だいもんじ人気",
+        "power": "110",
+        "type": "ほのお"
+      },
+      {
+        "category": "特殊",
+        "name": "かえんほうしゃ人気",
+        "power": "90",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "にほんばれ人気",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "特殊",
+        "name": "ハイドロポンプ",
+        "power": "110",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "ねっとう人気",
+        "power": "80",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "ひやみず人気New",
+        "power": "50",
+        "type": "みず"
+      },
+      {
+        "category": "変化",
+        "name": "あまごい人気",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "かみなり人気",
+        "power": "110",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "10まんボルト人気",
+        "power": "90",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "でんじは人気",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ぼうふう人気",
+        "power": "110",
+        "type": "ひこう"
+      },
+      {
+        "category": "変化",
+        "name": "すなあらし人気",
+        "power": "-",
+        "type": "いわ"
+      },
+      {
+        "category": "物理",
+        "name": "ゆきなだれ人気",
+        "power": "60",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "ふぶき人気",
+        "power": "110",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "れいとうビーム人気",
+        "power": "90",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "こごえるかぜ人気",
+        "power": "55",
+        "type": "こおり"
+      },
+      {
+        "category": "変化",
+        "name": "ゆきげしきNew",
+        "power": "-",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "みらいよち人気",
+        "power": "120",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ガードスワップ人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "コスモパワー人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねむる人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ドわすれ人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "シャドーボール人気",
+        "power": "80",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "たたりめ",
+        "power": "65",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "どろぼう人気",
+        "power": "60",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "ずつき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "たいあたり",
+        "power": "40",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ひのこ",
+        "power": "40",
+        "type": "ほのお"
+      },
+      {
+        "category": "特殊",
+        "name": "みずでっぽう",
+        "power": "40",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "こなゆき",
+        "power": "40",
+        "type": "こおり"
+      },
+      {
+        "category": "変化",
+        "name": "あられ",
+        "power": "-",
+        "type": "こおり"
+      },
+      {
+        "category": "変化",
+        "name": "どくどく",
+        "power": "-",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "かげぶんしん",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "フラッシュ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いばる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "おんがえし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "やつあたり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "めざめるパワー",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "じこあんじ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "ひみつのちから",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "でんげきは",
+        "power": "60",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "みずのはどう",
+        "power": "60",
+        "type": "みず"
+      },
+      {
+        "category": "物理",
+        "name": "しぜんのめぐみ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ゆうわく",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "やきつくす",
+        "power": "60",
+        "type": "ほのお"
+      },
+      {
+        "category": "物理",
+        "name": "かたきうち",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ふるいたてる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ないしょばなし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "かなしばり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "おまじない",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "あやしいかぜ",
+        "power": "60",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "クリアスモッグ",
+        "power": "50",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "ミラータイプ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "すてみタックル",
+        "power": "120",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ものまね",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まるくなる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "スピードスター",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "おいかぜ",
+        "power": "-",
+        "type": "ひこう"
+      },
+      {
+        "category": "物理",
+        "name": "とっておき",
+        "power": "140",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "きりばらい",
+        "power": "-",
+        "type": "ひこう"
+      }
+    ],
+    "title": "ポワルンの弱点・技・種族値・入手方法｜ポケモンチャンピオンズ - ポケモン徹底攻略"
+  },
+  {
+    "name": "ポワルン(雪雲)",
+    "dex": "351",
+    "url": "https://yakkun.com/ch/zukan/n351i",
+    "baseUrl": "https://yakkun.com/ch/zukan/n351",
+    "ability": "てんきや",
+    "image": "https://img.yakkun.com/sprites/home/n351.png",
+    "moves": [
+      {
+        "category": "物理",
+        "name": "のしかかり人気New",
+        "power": "85",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "からげんき人気",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "りんしょう人気",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ウェザーボール人気",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "いびき",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ねごと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "メロメロ人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こらえる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まもるダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "みがわり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ソーラービーム人気",
+        "power": "120",
+        "type": "くさ"
+      },
+      {
+        "category": "特殊",
+        "name": "エナジーボール人気",
+        "power": "90",
+        "type": "くさ"
+      },
+      {
+        "category": "特殊",
+        "name": "だいもんじ人気",
+        "power": "110",
+        "type": "ほのお"
+      },
+      {
+        "category": "特殊",
+        "name": "かえんほうしゃ人気",
+        "power": "90",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "にほんばれ人気",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "特殊",
+        "name": "ハイドロポンプ",
+        "power": "110",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "ねっとう人気",
+        "power": "80",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "ひやみず人気New",
+        "power": "50",
+        "type": "みず"
+      },
+      {
+        "category": "変化",
+        "name": "あまごい人気",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "かみなり人気",
+        "power": "110",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "10まんボルト人気",
+        "power": "90",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "でんじは人気",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ぼうふう人気",
+        "power": "110",
+        "type": "ひこう"
+      },
+      {
+        "category": "変化",
+        "name": "すなあらし人気",
+        "power": "-",
+        "type": "いわ"
+      },
+      {
+        "category": "物理",
+        "name": "ゆきなだれ人気",
+        "power": "60",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "ふぶき人気",
+        "power": "110",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "れいとうビーム人気",
+        "power": "90",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "こごえるかぜ人気",
+        "power": "55",
+        "type": "こおり"
+      },
+      {
+        "category": "変化",
+        "name": "ゆきげしきNew",
+        "power": "-",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "みらいよち人気",
+        "power": "120",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ガードスワップ人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "コスモパワー人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねむる人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ドわすれ人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "シャドーボール人気",
+        "power": "80",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "たたりめ",
+        "power": "65",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "どろぼう人気",
+        "power": "60",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "ずつき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "たいあたり",
+        "power": "40",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ひのこ",
+        "power": "40",
+        "type": "ほのお"
+      },
+      {
+        "category": "特殊",
+        "name": "みずでっぽう",
+        "power": "40",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "こなゆき",
+        "power": "40",
+        "type": "こおり"
+      },
+      {
+        "category": "変化",
+        "name": "あられ",
+        "power": "-",
+        "type": "こおり"
+      },
+      {
+        "category": "変化",
+        "name": "どくどく",
+        "power": "-",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "かげぶんしん",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "フラッシュ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いばる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "おんがえし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "やつあたり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "めざめるパワー",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "じこあんじ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "ひみつのちから",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "でんげきは",
+        "power": "60",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "みずのはどう",
+        "power": "60",
+        "type": "みず"
+      },
+      {
+        "category": "物理",
+        "name": "しぜんのめぐみ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ゆうわく",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "やきつくす",
+        "power": "60",
+        "type": "ほのお"
+      },
+      {
+        "category": "物理",
+        "name": "かたきうち",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ふるいたてる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ないしょばなし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "かなしばり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "おまじない",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "あやしいかぜ",
+        "power": "60",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "クリアスモッグ",
+        "power": "50",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "ミラータイプ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "すてみタックル",
+        "power": "120",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ものまね",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まるくなる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "スピードスター",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "おいかぜ",
+        "power": "-",
+        "type": "ひこう"
+      },
+      {
+        "category": "物理",
+        "name": "とっておき",
+        "power": "140",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "きりばらい",
+        "power": "-",
+        "type": "ひこう"
+      }
+    ],
+    "title": "ポワルンの弱点・技・種族値・入手方法｜ポケモンチャンピオンズ - ポケモン徹底攻略"
+  },
+  {
+    "name": "ヒートロトム",
+    "dex": "479",
+    "url": "https://yakkun.com/ch/zukan/n479h",
+    "baseUrl": "https://yakkun.com/ch/zukan/n479",
+    "ability": "ふゆう",
+    "image": "https://img.yakkun.com/sprites/home/n479h.png",
+    "moves": [
+      {
+        "category": "物理",
+        "name": "からげんき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ハイパーボイス",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "さわぐ",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "りんしょう",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "いびき",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "てだすけダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いたみわけ人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ねごと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こらえる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まもるダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "みがわり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "かげぶんしん",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "オーバーヒート人気",
+        "power": "130",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "おにび人気",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "にほんばれ",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "あまごい",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "かみなりダブル",
+        "power": "110",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "10まんボルト人気",
+        "power": "90",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ほうでん人気",
+        "power": "80",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ライジングボルト",
+        "power": "70",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ボルトチェンジ人気",
+        "power": "70",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "エレキネットダブル",
+        "power": "55",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "チャージビーム",
+        "power": "50",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "エレキボール",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "エレキフィールド",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "かいでんぱダブル",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "じゅうでん",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "でんじは人気",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "アシストパワー",
+        "power": "20",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "トリック人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねむる",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "リフレクター",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ひかりのかべ人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "物理",
+        "name": "ポルターガイスト",
+        "power": "110",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "シャドーボール人気",
+        "power": "80",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "たたりめ人気",
+        "power": "65",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "ナイトヘッド",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "うらみ",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "あやしいひかり",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "イカサマ人気",
+        "power": "95",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "どろぼう",
+        "power": "60",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "あくのはどう人気",
+        "power": "80",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "わるだくみ人気",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "サイケこうせん",
+        "power": "65",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "でんきショック",
+        "power": "40",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "ちょうはつ",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "おどろかす",
+        "power": "30",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "でんげきは",
+        "power": "60",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "あやしいかぜ",
+        "power": "60",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "パラボラチャージ",
+        "power": "65",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "すてゼリフ",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "はかいこうせん",
+        "power": "150",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "どくどく",
+        "power": "-",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "こうそくいどう",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "スピードスター",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ゆめくい",
+        "power": "100",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "フラッシュ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "のろい",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "いばる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "おんがえし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "やつあたり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "めざめるパワー",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "じこあんじ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "よこどり",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "ひみつのちから",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "しぜんのめぐみ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "マグネットボム",
+        "power": "60",
+        "type": "はがね"
+      },
+      {
+        "category": "変化",
+        "name": "テレキネシス",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "サイドチェンジ",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ないしょばなし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "テラバースト",
+        "power": "80",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "どろかけ",
+        "power": "20",
+        "type": "じめん"
+      },
+      {
+        "category": "特殊",
+        "name": "シグナルビーム",
+        "power": "75",
+        "type": "むし"
+      },
+      {
+        "category": "物理",
+        "name": "ふいうち",
+        "power": "70",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "きりばらい",
+        "power": "-",
+        "type": "ひこう"
+      }
+    ],
+    "title": "ロトム (ヒートロトム)の弱点・技・種族値・入手方法｜ポケモンチャンピオンズ - ポケモン徹底攻略"
+  },
+  {
+    "name": "ウォッシュロトム",
+    "dex": "479",
+    "url": "https://yakkun.com/ch/zukan/n479w",
+    "baseUrl": "https://yakkun.com/ch/zukan/n479",
+    "ability": "ふゆう",
+    "image": "https://img.yakkun.com/sprites/home/n479w.png",
+    "moves": [
+      {
+        "category": "物理",
+        "name": "からげんき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ハイパーボイス",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "さわぐ",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "りんしょう",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "いびき",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "てだすけダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いたみわけ人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ねごと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こらえる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まもるダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "みがわり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "かげぶんしん",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "おにび人気",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "にほんばれ",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "特殊",
+        "name": "ハイドロポンプ人気",
+        "power": "110",
+        "type": "みず"
+      },
+      {
+        "category": "変化",
+        "name": "あまごい",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "かみなりダブル",
+        "power": "110",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "10まんボルト人気",
+        "power": "90",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ほうでん人気",
+        "power": "80",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ライジングボルト",
+        "power": "70",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ボルトチェンジ人気",
+        "power": "70",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "エレキネットダブル",
+        "power": "55",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "チャージビーム",
+        "power": "50",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "エレキボール",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "エレキフィールド",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "かいでんぱダブル",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "じゅうでん",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "でんじは人気",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "アシストパワー",
+        "power": "20",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "トリック人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねむる人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "リフレクター",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ひかりのかべ人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "物理",
+        "name": "ポルターガイスト",
+        "power": "110",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "シャドーボール人気",
+        "power": "80",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "たたりめ",
+        "power": "65",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "ナイトヘッド",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "うらみ",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "あやしいひかり",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "イカサマ人気",
+        "power": "95",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "どろぼう",
+        "power": "60",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "あくのはどう",
+        "power": "80",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "わるだくみ人気",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "サイケこうせん",
+        "power": "65",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "でんきショック",
+        "power": "40",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "ちょうはつ",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "おどろかす",
+        "power": "30",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "でんげきは",
+        "power": "60",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "あやしいかぜ",
+        "power": "60",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "パラボラチャージ",
+        "power": "65",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "すてゼリフ",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "はかいこうせん",
+        "power": "150",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "どくどく",
+        "power": "-",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "こうそくいどう",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "スピードスター",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ゆめくい",
+        "power": "100",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "フラッシュ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "のろい",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "いばる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "おんがえし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "やつあたり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "めざめるパワー",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "じこあんじ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "よこどり",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "ひみつのちから",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "しぜんのめぐみ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "マグネットボム",
+        "power": "60",
+        "type": "はがね"
+      },
+      {
+        "category": "変化",
+        "name": "テレキネシス",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "サイドチェンジ",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ないしょばなし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "テラバースト",
+        "power": "80",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "どろかけ",
+        "power": "20",
+        "type": "じめん"
+      },
+      {
+        "category": "特殊",
+        "name": "シグナルビーム",
+        "power": "75",
+        "type": "むし"
+      },
+      {
+        "category": "物理",
+        "name": "ふいうち",
+        "power": "70",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "きりばらい",
+        "power": "-",
+        "type": "ひこう"
+      }
+    ],
+    "title": "ロトム (ウォッシュロトム)の弱点・技・種族値・入手方法｜ポケモンチャンピオンズ - ポケモン徹底攻略"
+  },
+  {
+    "name": "フロストロトム",
+    "dex": "479",
+    "url": "https://yakkun.com/ch/zukan/n479f",
+    "baseUrl": "https://yakkun.com/ch/zukan/n479",
+    "ability": "ふゆう",
+    "image": "https://img.yakkun.com/sprites/home/n479f.png",
+    "moves": [
+      {
+        "category": "物理",
+        "name": "からげんき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ハイパーボイス",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "さわぐ",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "りんしょう",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "いびき",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "てだすけダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いたみわけ人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ねごと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こらえる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まもる人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "みがわり人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "かげぶんしん",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "おにび人気",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "にほんばれ",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "あまごい",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "かみなり人気",
+        "power": "110",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "10まんボルト人気",
+        "power": "90",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ほうでん人気",
+        "power": "80",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ライジングボルト",
+        "power": "70",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ボルトチェンジ人気",
+        "power": "70",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "エレキネットダブル",
+        "power": "55",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "チャージビーム",
+        "power": "50",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "エレキボール",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "エレキフィールド",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "かいでんぱ",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "じゅうでん人気",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "でんじは人気",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ふぶき人気",
+        "power": "110",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "アシストパワー",
+        "power": "20",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "トリック人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねむる",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "リフレクター",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ひかりのかべ人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "物理",
+        "name": "ポルターガイスト",
+        "power": "110",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "シャドーボール人気",
+        "power": "80",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "たたりめ人気",
+        "power": "65",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "ナイトヘッド",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "うらみ",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "あやしいひかり",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "イカサマ人気",
+        "power": "95",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "どろぼう",
+        "power": "60",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "あくのはどう人気",
+        "power": "80",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "わるだくみ人気",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "サイケこうせん",
+        "power": "65",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "でんきショック",
+        "power": "40",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "ちょうはつ",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "おどろかす",
+        "power": "30",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "でんげきは",
+        "power": "60",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "あやしいかぜ",
+        "power": "60",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "パラボラチャージ",
+        "power": "65",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "すてゼリフ",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "はかいこうせん",
+        "power": "150",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "どくどく",
+        "power": "-",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "こうそくいどう",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "スピードスター",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ゆめくい",
+        "power": "100",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "フラッシュ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "のろい",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "いばる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "おんがえし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "やつあたり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "めざめるパワー",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "じこあんじ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "よこどり",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "ひみつのちから",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "しぜんのめぐみ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "マグネットボム",
+        "power": "60",
+        "type": "はがね"
+      },
+      {
+        "category": "変化",
+        "name": "テレキネシス",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "サイドチェンジ",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ないしょばなし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "テラバースト",
+        "power": "80",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "どろかけ",
+        "power": "20",
+        "type": "じめん"
+      },
+      {
+        "category": "特殊",
+        "name": "シグナルビーム",
+        "power": "75",
+        "type": "むし"
+      },
+      {
+        "category": "物理",
+        "name": "ふいうち",
+        "power": "70",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "きりばらい",
+        "power": "-",
+        "type": "ひこう"
+      }
+    ],
+    "title": "ロトム (フロストロトム)の弱点・技・種族値・入手方法｜ポケモンチャンピオンズ - ポケモン徹底攻略"
+  },
+  {
+    "name": "スピンロトム",
+    "dex": "479",
+    "url": "https://yakkun.com/ch/zukan/n479s",
+    "baseUrl": "https://yakkun.com/ch/zukan/n479",
+    "ability": "ふゆう",
+    "image": "https://img.yakkun.com/sprites/home/n479s.png",
+    "moves": [
+      {
+        "category": "物理",
+        "name": "からげんき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ハイパーボイスダブル",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "さわぐ",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "りんしょう",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "いびき",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "てだすけ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いたみわけ人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ねごと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こらえる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まもる人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "みがわり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "かげぶんしん",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "おにび人気",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "にほんばれ",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "あまごい",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "かみなり人気",
+        "power": "110",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "10まんボルト人気",
+        "power": "90",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ほうでん人気",
+        "power": "80",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ライジングボルトダブル",
+        "power": "70",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ボルトチェンジ人気",
+        "power": "70",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "エレキネットダブル",
+        "power": "55",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "チャージビーム",
+        "power": "50",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "エレキボール",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "エレキフィールド",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "かいでんぱ",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "じゅうでん",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "でんじは人気",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "エアスラッシュ人気",
+        "power": "75",
+        "type": "ひこう"
+      },
+      {
+        "category": "特殊",
+        "name": "アシストパワー",
+        "power": "20",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "トリック人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねむる",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "リフレクターダブル",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ひかりのかべダブル",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "物理",
+        "name": "ポルターガイスト",
+        "power": "110",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "シャドーボール人気",
+        "power": "80",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "たたりめ人気",
+        "power": "65",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "ナイトヘッド人気",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "うらみ人気",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "あやしいひかり",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "イカサマ人気",
+        "power": "95",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "どろぼう",
+        "power": "60",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "あくのはどう人気",
+        "power": "80",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "わるだくみ人気",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "サイケこうせん",
+        "power": "65",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "でんきショック",
+        "power": "40",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "ちょうはつ",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "おどろかす",
+        "power": "30",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "でんげきは",
+        "power": "60",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "あやしいかぜ",
+        "power": "60",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "パラボラチャージ",
+        "power": "65",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "すてゼリフ",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "はかいこうせん",
+        "power": "150",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "どくどく",
+        "power": "-",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "こうそくいどう",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "スピードスター",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ゆめくい",
+        "power": "100",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "フラッシュ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "のろい",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "いばる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "おんがえし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "やつあたり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "めざめるパワー",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "じこあんじ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "よこどり",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "ひみつのちから",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "しぜんのめぐみ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "マグネットボム",
+        "power": "60",
+        "type": "はがね"
+      },
+      {
+        "category": "変化",
+        "name": "テレキネシス",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "サイドチェンジ",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ないしょばなし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "テラバースト",
+        "power": "80",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "どろかけ",
+        "power": "20",
+        "type": "じめん"
+      },
+      {
+        "category": "特殊",
+        "name": "シグナルビーム",
+        "power": "75",
+        "type": "むし"
+      },
+      {
+        "category": "物理",
+        "name": "ふいうち",
+        "power": "70",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "きりばらい",
+        "power": "-",
+        "type": "ひこう"
+      }
+    ],
+    "title": "ロトム (スピンロトム)の弱点・技・種族値・入手方法｜ポケモンチャンピオンズ - ポケモン徹底攻略"
+  },
+  {
+    "name": "カットロトム",
+    "dex": "479",
+    "url": "https://yakkun.com/ch/zukan/n479c",
+    "baseUrl": "https://yakkun.com/ch/zukan/n479",
+    "ability": "ふゆう",
+    "image": "https://img.yakkun.com/sprites/home/n479c.png",
+    "moves": [
+      {
+        "category": "物理",
+        "name": "からげんき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ハイパーボイス",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "さわぐ",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "りんしょう",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "いびき",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "てだすけダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いたみわけ人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ねごと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こらえる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まもるダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "みがわり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "かげぶんしん",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "リーフストーム人気",
+        "power": "130",
+        "type": "くさ"
+      },
+      {
+        "category": "変化",
+        "name": "おにび人気",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "にほんばれ人気",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "あまごい",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "かみなり人気",
+        "power": "110",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "10まんボルト人気",
+        "power": "90",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ほうでん人気",
+        "power": "80",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ライジングボルト",
+        "power": "70",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "ボルトチェンジ人気",
+        "power": "70",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "エレキネットダブル",
+        "power": "55",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "チャージビーム",
+        "power": "50",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "エレキボール",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "エレキフィールド",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "かいでんぱダブル",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "じゅうでん",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "でんじは人気",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "アシストパワー",
+        "power": "20",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "トリック人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねむる",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "リフレクター",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ひかりのかべダブル",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "物理",
+        "name": "ポルターガイストダブル",
+        "power": "110",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "シャドーボール人気",
+        "power": "80",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "たたりめ人気",
+        "power": "65",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "ナイトヘッド",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "うらみ",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "あやしいひかり",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "イカサマ人気",
+        "power": "95",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "どろぼう",
+        "power": "60",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "あくのはどう人気",
+        "power": "80",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "わるだくみ人気",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "サイケこうせん",
+        "power": "65",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "でんきショック",
+        "power": "40",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "ちょうはつ",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "おどろかす",
+        "power": "30",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "でんげきは",
+        "power": "60",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "あやしいかぜ",
+        "power": "60",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "パラボラチャージ",
+        "power": "65",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "すてゼリフ",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "はかいこうせん",
+        "power": "150",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "どくどく",
+        "power": "-",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "こうそくいどう",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "スピードスター",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ゆめくい",
+        "power": "100",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "フラッシュ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "のろい",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "いばる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "おんがえし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "やつあたり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "めざめるパワー",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "じこあんじ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "よこどり",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "ひみつのちから",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "しぜんのめぐみ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "マグネットボム",
+        "power": "60",
+        "type": "はがね"
+      },
+      {
+        "category": "変化",
+        "name": "テレキネシス",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "サイドチェンジ",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ないしょばなし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "テラバースト",
+        "power": "80",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "どろかけ",
+        "power": "20",
+        "type": "じめん"
+      },
+      {
+        "category": "特殊",
+        "name": "シグナルビーム",
+        "power": "75",
+        "type": "むし"
+      },
+      {
+        "category": "物理",
+        "name": "ふいうち",
+        "power": "70",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "きりばらい",
+        "power": "-",
+        "type": "ひこう"
+      }
+    ],
+    "title": "ロトム (カットロトム)の弱点・技・種族値・入手方法｜ポケモンチャンピオンズ - ポケモン徹底攻略"
+  },
+  {
+    "name": "ニャオニクス♀",
+    "dex": "678",
+    "url": "https://yakkun.com/ch/zukan/n678f",
+    "baseUrl": "https://yakkun.com/ch/zukan/n678",
+    "ability": "するどいめ",
+    "image": "https://img.yakkun.com/sprites/home/n678f.png",
+    "moves": [
+      {
+        "category": "物理",
+        "name": "ギガインパクト",
+        "power": "150",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "からげんき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "ほしがる",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "ねこだまし人気",
+        "power": "40",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "スイープビンタ",
+        "power": "25",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "はかいこうせん",
+        "power": "150",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "りんしょう",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "いびき",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "くすぐる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "あくび人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "てだすけダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "じこあんじダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "バトンタッチ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "しんぴのまもり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ねごと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こらえる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まもる人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "みがわり人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "くさわけ",
+        "power": "50",
+        "type": "くさ"
+      },
+      {
+        "category": "特殊",
+        "name": "エナジーボール人気",
+        "power": "90",
+        "type": "くさ"
+      },
+      {
+        "category": "変化",
+        "name": "にほんばれ",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "あまごい",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "10まんボルト人気",
+        "power": "90",
+        "type": "でんき"
+      },
+      {
+        "category": "特殊",
+        "name": "チャージビーム人気",
+        "power": "50",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "でんじは",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "物理",
+        "name": "あなをほる",
+        "power": "80",
+        "type": "じめん"
+      },
+      {
+        "category": "物理",
+        "name": "しねんのずつき",
+        "power": "80",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "みらいよち",
+        "power": "120",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "サイコキネシス人気",
+        "power": "90",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "ワイドフォース人気",
+        "power": "80",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "サイコショック人気",
+        "power": "80",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "じんつうりき",
+        "power": "80",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "サイコノイズ人気",
+        "power": "75",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "アシストパワー人気",
+        "power": "20",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "サイコフィールド人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "マジックルーム",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ワンダールーム",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "トリックルームダブル",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "じゅうりょく",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "めいそう人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "スキルスワップダブル",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "なりきり",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "トリックダブル",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねむる",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "リフレクター人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ひかりのかべダブル",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "シャドーボール人気",
+        "power": "80",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "ふいうち",
+        "power": "70",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "しっぺがえし",
+        "power": "50",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "あくのはどう人気",
+        "power": "80",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "わるだくみ人気",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "うそなき",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "アイアンテール",
+        "power": "100",
+        "type": "はがね"
+      },
+      {
+        "category": "物理",
+        "name": "じゃれつく",
+        "power": "90",
+        "type": "フェアリー"
+      },
+      {
+        "category": "特殊",
+        "name": "みわくのボイス人気",
+        "power": "80",
+        "type": "フェアリー"
+      },
+      {
+        "category": "変化",
+        "name": "あまえる",
+        "power": "-",
+        "type": "フェアリー"
+      },
+      {
+        "category": "物理",
+        "name": "ひっかく",
+        "power": "40",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "たいあたり",
+        "power": "40",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "にらみつける",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "サイケこうせん",
+        "power": "65",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "ねんりき",
+        "power": "50",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "テレポート",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "スピードスター",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "チャームボイス",
+        "power": "40",
+        "type": "フェアリー"
+      },
+      {
+        "category": "特殊",
+        "name": "シグナルビーム",
+        "power": "75",
+        "type": "むし"
+      },
+      {
+        "category": "特殊",
+        "name": "マジカルリーフ",
+        "power": "60",
+        "type": "くさ"
+      },
+      {
+        "category": "変化",
+        "name": "さきどり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ムーンフォース",
+        "power": "95",
+        "type": "フェアリー"
+      },
+      {
+        "category": "物理",
+        "name": "ネコにこばん",
+        "power": "40",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "いあいぎり",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "どくどく",
+        "power": "-",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "かげぶんしん",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "ゆめくい",
+        "power": "100",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "フラッシュ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いばる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "メロメロ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "おんがえし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "やつあたり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "めざめるパワー",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いちゃもん",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "ひみつのちから",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "エコーボイス",
+        "power": "40",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "サイドチェンジ",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ふるいたてる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ないしょばなし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "テラバースト",
+        "power": "80",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "トライアタック",
+        "power": "80",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "みずのはどう",
+        "power": "60",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "だいちのちから",
+        "power": "90",
+        "type": "じめん"
+      },
+      {
+        "category": "特殊",
+        "name": "あやしいかぜ",
+        "power": "60",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "グロウパンチ",
+        "power": "40",
+        "type": "かくとう"
+      },
+      {
+        "category": "変化",
+        "name": "バリアー",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねこのて",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いやしのすず",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "マジックコート",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "リサイクル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "よこどり",
+        "power": "-",
+        "type": "あく"
+      },
+      {
+        "category": "特殊",
+        "name": "でんげきは",
+        "power": "60",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "テレキネシス",
+        "power": "-",
+        "type": "エスパー"
+      }
+    ],
+    "title": "ニャオニクス (メスの姿)の弱点・技・種族値・入手方法｜ポケモンチャンピオンズ - ポケモン徹底攻略"
+  },
+  {
+    "name": "ギルガルド(ブレード)",
+    "dex": "681",
+    "url": "https://yakkun.com/ch/zukan/n681b",
+    "baseUrl": "https://yakkun.com/ch/zukan/n681",
+    "ability": "バトルスイッチ",
+    "image": "https://img.yakkun.com/sprites/home/n681b.png",
+    "moves": [
+      {
+        "category": "物理",
+        "name": "ギガインパクト",
+        "power": "150",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "からげんき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "ダブルアタック",
+        "power": "35",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "はかいこうせん",
+        "power": "150",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "りんしょう",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "いびき",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "とおせんぼう",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ねごと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "メロメロ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こらえる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まもる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "みがわり人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いやなおと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "つるぎのまい人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "ソーラーブレード",
+        "power": "125",
+        "type": "くさ"
+      },
+      {
+        "category": "変化",
+        "name": "にほんばれ",
+        "power": "-",
+        "type": "ほのお"
+      },
+      {
+        "category": "変化",
+        "name": "あまごい",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "物理",
+        "name": "つばめがえし",
+        "power": "60",
+        "type": "ひこう"
+      },
+      {
+        "category": "特殊",
+        "name": "エアスラッシュ",
+        "power": "75",
+        "type": "ひこう"
+      },
+      {
+        "category": "物理",
+        "name": "もろはのずつき",
+        "power": "150",
+        "type": "いわ"
+      },
+      {
+        "category": "物理",
+        "name": "いわなだれ",
+        "power": "75",
+        "type": "いわ"
+      },
+      {
+        "category": "変化",
+        "name": "ワイドガードダブル",
+        "power": "-",
+        "type": "いわ"
+      },
+      {
+        "category": "物理",
+        "name": "インファイト人気",
+        "power": "120",
+        "type": "かくとう"
+      },
+      {
+        "category": "物理",
+        "name": "せいなるつるぎ人気",
+        "power": "90",
+        "type": "かくとう"
+      },
+      {
+        "category": "物理",
+        "name": "かわらわり人気",
+        "power": "75",
+        "type": "かくとう"
+      },
+      {
+        "category": "物理",
+        "name": "きしかいせい",
+        "power": "-",
+        "type": "かくとう"
+      },
+      {
+        "category": "物理",
+        "name": "しねんのずつき",
+        "power": "80",
+        "type": "エスパー"
+      },
+      {
+        "category": "物理",
+        "name": "サイコカッター人気",
+        "power": "70",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "パワートリック",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねむる",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "リフレクター",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "物理",
+        "name": "ポルターガイスト人気New",
+        "power": "110",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "シャドークロー人気",
+        "power": "70",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "かげうち人気",
+        "power": "40",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "シャドーボール人気",
+        "power": "80",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "みちづれ",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "つじぎり",
+        "power": "70",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "ぶんまわす",
+        "power": "60",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "アイアンヘッド人気",
+        "power": "80",
+        "type": "はがね"
+      },
+      {
+        "category": "物理",
+        "name": "ジャイロボール",
+        "power": "-",
+        "type": "はがね"
+      },
+      {
+        "category": "特殊",
+        "name": "てっていこうせん人気",
+        "power": "140",
+        "type": "はがね"
+      },
+      {
+        "category": "特殊",
+        "name": "ラスターカノン人気",
+        "power": "80",
+        "type": "はがね"
+      },
+      {
+        "category": "変化",
+        "name": "キングシールド人気",
+        "power": "-",
+        "type": "はがね"
+      },
+      {
+        "category": "変化",
+        "name": "てっぺき",
+        "power": "-",
+        "type": "はがね"
+      },
+      {
+        "category": "変化",
+        "name": "きんぞくおん",
+        "power": "-",
+        "type": "はがね"
+      },
+      {
+        "category": "物理",
+        "name": "たいあたり",
+        "power": "40",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "きりさく",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "れんぞくぎり",
+        "power": "40",
+        "type": "むし"
+      },
+      {
+        "category": "物理",
+        "name": "おいうち",
+        "power": "40",
+        "type": "あく"
+      },
+      {
+        "category": "変化",
+        "name": "ボディパージ",
+        "power": "-",
+        "type": "はがね"
+      },
+      {
+        "category": "物理",
+        "name": "かたきうち",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "いあいぎり",
+        "power": "50",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "ずつき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "どくどく",
+        "power": "-",
+        "type": "どく"
+      },
+      {
+        "category": "変化",
+        "name": "かげぶんしん",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "みねうち",
+        "power": "40",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いばる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "おんがえし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "やつあたり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "めざめるパワー",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "いわくだき",
+        "power": "40",
+        "type": "かくとう"
+      },
+      {
+        "category": "物理",
+        "name": "ひみつのちから",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ないしょばなし",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "かまいたち",
+        "power": "80",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "ダブルチョップ",
+        "power": "40",
+        "type": "ドラゴン"
+      },
+      {
+        "category": "特殊",
+        "name": "あやしいかぜ",
+        "power": "60",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "うらみ",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "でんげきは",
+        "power": "60",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "でんじふゆう",
+        "power": "-",
+        "type": "でんき"
+      },
+      {
+        "category": "変化",
+        "name": "おさきにどうぞ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "とぎすます",
+        "power": "-",
+        "type": "ノーマル"
+      }
+    ],
+    "title": "ギルガルド (ブレードフォルム)の弱点・技・種族値・入手方法｜ポケモンチャンピオンズ - ポケモン徹底攻略"
+  },
+  {
+    "name": "イダイトウ♀",
+    "dex": "902",
+    "url": "https://yakkun.com/ch/zukan/n902f",
+    "baseUrl": "https://yakkun.com/ch/zukan/n902",
+    "ability": "すいすい",
+    "image": "https://img.yakkun.com/sprites/home/n902f.png",
+    "moves": [
+      {
+        "category": "物理",
+        "name": "ギガインパクト",
+        "power": "150",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "すてみタックル",
+        "power": "120",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "あばれる",
+        "power": "120",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "からげんき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "がむしゃら人気",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "じたばた",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "はかいこうせん",
+        "power": "150",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "さわぐ",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "いたみわけ",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "ねごと",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こらえる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "こわいかお",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "まもるダブル",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "みがわり",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "ウェーブタックル人気",
+        "power": "120",
+        "type": "みず"
+      },
+      {
+        "category": "物理",
+        "name": "アクアブレイクダブル",
+        "power": "85",
+        "type": "みず"
+      },
+      {
+        "category": "物理",
+        "name": "たきのぼり",
+        "power": "80",
+        "type": "みず"
+      },
+      {
+        "category": "物理",
+        "name": "クイックターン人気",
+        "power": "60",
+        "type": "みず"
+      },
+      {
+        "category": "物理",
+        "name": "アクアジェット人気",
+        "power": "40",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "ハイドロポンプ人気",
+        "power": "110",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "だくりゅう人気",
+        "power": "90",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "なみのり人気",
+        "power": "90",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "みずのはどうダブル",
+        "power": "60",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "ひやみず",
+        "power": "50",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "うずしお",
+        "power": "35",
+        "type": "みず"
+      },
+      {
+        "category": "変化",
+        "name": "みずびたしダブル",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "変化",
+        "name": "あまごい",
+        "power": "-",
+        "type": "みず"
+      },
+      {
+        "category": "物理",
+        "name": "もろはのずつき人気",
+        "power": "150",
+        "type": "いわ"
+      },
+      {
+        "category": "特殊",
+        "name": "マッドショット",
+        "power": "55",
+        "type": "じめん"
+      },
+      {
+        "category": "物理",
+        "name": "こおりのキバ人気",
+        "power": "65",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "ふぶき人気",
+        "power": "110",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "れいとうビーム人気",
+        "power": "90",
+        "type": "こおり"
+      },
+      {
+        "category": "特殊",
+        "name": "こごえるかぜ人気",
+        "power": "55",
+        "type": "こおり"
+      },
+      {
+        "category": "変化",
+        "name": "ゆきげしき",
+        "power": "-",
+        "type": "こおり"
+      },
+      {
+        "category": "物理",
+        "name": "サイコファング人気",
+        "power": "85",
+        "type": "エスパー"
+      },
+      {
+        "category": "物理",
+        "name": "しねんのずつき",
+        "power": "80",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "ねむる",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "こうそくいどう人気",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "物理",
+        "name": "ゴーストダイブ",
+        "power": "90",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "おはかまいり人気",
+        "power": "50",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "シャドーボール人気",
+        "power": "80",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "たたりめ",
+        "power": "65",
+        "type": "ゴースト"
+      },
+      {
+        "category": "特殊",
+        "name": "ナイトヘッド",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "うらみ",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "変化",
+        "name": "あやしいひかり",
+        "power": "-",
+        "type": "ゴースト"
+      },
+      {
+        "category": "物理",
+        "name": "げきりん",
+        "power": "120",
+        "type": "ドラゴン"
+      },
+      {
+        "category": "物理",
+        "name": "スケイルショット",
+        "power": "25",
+        "type": "ドラゴン"
+      },
+      {
+        "category": "物理",
+        "name": "かみくだく",
+        "power": "80",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "かみつく",
+        "power": "60",
+        "type": "あく"
+      },
+      {
+        "category": "物理",
+        "name": "ずつき",
+        "power": "70",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "たいあたり",
+        "power": "40",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "とっしん",
+        "power": "90",
+        "type": "ノーマル"
+      },
+      {
+        "category": "変化",
+        "name": "しっぽをふる",
+        "power": "-",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "みずでっぽう",
+        "power": "40",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "スピードスター",
+        "power": "60",
+        "type": "ノーマル"
+      },
+      {
+        "category": "特殊",
+        "name": "テラバースト",
+        "power": "80",
+        "type": "ノーマル"
+      },
+      {
+        "category": "物理",
+        "name": "アクアテール",
+        "power": "90",
+        "type": "みず"
+      },
+      {
+        "category": "特殊",
+        "name": "サイコキネシス",
+        "power": "90",
+        "type": "エスパー"
+      },
+      {
+        "category": "変化",
+        "name": "めいそう",
+        "power": "-",
+        "type": "エスパー"
+      },
+      {
+        "category": "特殊",
+        "name": "あやしいかぜ",
+        "power": "60",
+        "type": "ゴースト"
+      }
+    ],
+    "title": "イダイトウ (メスのすがた)の弱点・技・種族値・入手方法｜ポケモンチャンピオンズ - ポケモン徹底攻略"
+  }
+]

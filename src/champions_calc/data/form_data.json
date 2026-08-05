@@ -1,0 +1,5762 @@
+{
+  "mb:0003:0": {
+    "name_ja": "フシギバナ",
+    "ability": "ja:しんりょく",
+    "ability_ja": "しんりょく",
+    "abilities": [
+      {
+        "key": "ja:しんりょく",
+        "name_ja": "しんりょく"
+      },
+      {
+        "key": "ja:ようりょくそ",
+        "name_ja": "ようりょくそ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n3.png",
+    "source_url": "https://yakkun.com/ch/zukan/n3",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0003:1": {
+    "name_ja": "メガフシギバナ",
+    "ability": "ja:あついしぼう",
+    "ability_ja": "あついしぼう",
+    "abilities": [
+      {
+        "key": "ja:あついしぼう",
+        "name_ja": "あついしぼう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n3m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n3m",
+    "retrieved_at": "2026-07-19"
+  },
+  "Charizard": {
+    "name_ja": "リザードン",
+    "ability": "Blaze",
+    "ability_ja": "もうか",
+    "abilities": [
+      {
+        "key": "Blaze",
+        "name_ja": "もうか"
+      },
+      {
+        "key": "ja:サンパワー",
+        "name_ja": "サンパワー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n6.png",
+    "source_url": "https://yakkun.com/ch/zukan/n6",
+    "retrieved_at": "2026-07-19"
+  },
+  "Mega Charizard X": {
+    "name_ja": "メガリザードンX",
+    "ability": "Tough Claws",
+    "ability_ja": "かたいツメ",
+    "abilities": [
+      {
+        "key": "Tough Claws",
+        "name_ja": "かたいツメ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n6x.png",
+    "source_url": "https://yakkun.com/ch/zukan/n6x",
+    "retrieved_at": "2026-07-19"
+  },
+  "Mega Charizard Y": {
+    "name_ja": "メガリザードンY",
+    "ability": "Drought",
+    "ability_ja": "ひでり",
+    "abilities": [
+      {
+        "key": "Drought",
+        "name_ja": "ひでり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n6y.png",
+    "source_url": "https://yakkun.com/ch/zukan/n6y",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0009:5": {
+    "name_ja": "カメックス",
+    "ability": "ja:げきりゅう",
+    "ability_ja": "げきりゅう",
+    "abilities": [
+      {
+        "key": "ja:げきりゅう",
+        "name_ja": "げきりゅう"
+      },
+      {
+        "key": "ja:あめうけざら",
+        "name_ja": "あめうけざら"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n9.png",
+    "source_url": "https://yakkun.com/ch/zukan/n9",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0009:6": {
+    "name_ja": "メガカメックス",
+    "ability": "ja:メガランチャー",
+    "ability_ja": "メガランチャー",
+    "abilities": [
+      {
+        "key": "ja:メガランチャー",
+        "name_ja": "メガランチャー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n9m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n9m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0015:7": {
+    "name_ja": "スピアー",
+    "ability": "ja:むしのしらせ",
+    "ability_ja": "むしのしらせ",
+    "abilities": [
+      {
+        "key": "ja:むしのしらせ",
+        "name_ja": "むしのしらせ"
+      },
+      {
+        "key": "ja:スナイパー",
+        "name_ja": "スナイパー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n15.png",
+    "source_url": "https://yakkun.com/ch/zukan/n15",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0015:8": {
+    "name_ja": "メガスピアー",
+    "ability": "ja:てきおうりょく",
+    "ability_ja": "てきおうりょく",
+    "abilities": [
+      {
+        "key": "ja:てきおうりょく",
+        "name_ja": "てきおうりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n15m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n15m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0018:9": {
+    "name_ja": "ピジョット",
+    "ability": "ja:するどいめ",
+    "ability_ja": "するどいめ",
+    "abilities": [
+      {
+        "key": "ja:するどいめ",
+        "name_ja": "するどいめ"
+      },
+      {
+        "key": "ja:ちどりあし",
+        "name_ja": "ちどりあし"
+      },
+      {
+        "key": "ja:はとむね",
+        "name_ja": "はとむね"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n18.png",
+    "source_url": "https://yakkun.com/ch/zukan/n18",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0018:10": {
+    "name_ja": "メガピジョット",
+    "ability": "No Guard",
+    "ability_ja": "ノーガード",
+    "abilities": [
+      {
+        "key": "No Guard",
+        "name_ja": "ノーガード"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n18m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n18m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0024:11": {
+    "name_ja": "アーボック",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:だっぴ",
+        "name_ja": "だっぴ"
+      },
+      {
+        "key": "ja:きんちょうかん",
+        "name_ja": "きんちょうかん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n24.png",
+    "source_url": "https://yakkun.com/ch/zukan/n24",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0025:12": {
+    "name_ja": "ピカチュウ",
+    "ability": "Static",
+    "ability_ja": "せいでんき",
+    "abilities": [
+      {
+        "key": "Static",
+        "name_ja": "せいでんき"
+      },
+      {
+        "key": "ja:ひらいしん",
+        "name_ja": "ひらいしん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n25.png",
+    "source_url": "https://yakkun.com/ch/zukan/n25",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0026:13": {
+    "name_ja": "ライチュウ（RFあり）",
+    "ability": "Static",
+    "ability_ja": "せいでんき",
+    "abilities": [
+      {
+        "key": "Static",
+        "name_ja": "せいでんき"
+      },
+      {
+        "key": "ja:ひらいしん",
+        "name_ja": "ひらいしん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n26.png",
+    "source_url": "https://yakkun.com/ch/zukan/n26",
+    "retrieved_at": "2026-07-19"
+  },
+  "Mega Raichu X": {
+    "name_ja": "メガライチュウX",
+    "ability": "Electric Surge",
+    "ability_ja": "エレキメイカー",
+    "abilities": [
+      {
+        "key": "Electric Surge",
+        "name_ja": "エレキメイカー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n26x.png",
+    "source_url": "https://yakkun.com/ch/zukan/n26x",
+    "retrieved_at": "2026-07-19"
+  },
+  "Mega Raichu Y": {
+    "name_ja": "メガライチュウY",
+    "ability": "No Guard",
+    "ability_ja": "ノーガード",
+    "abilities": [
+      {
+        "key": "No Guard",
+        "name_ja": "ノーガード"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n26y.png",
+    "source_url": "https://yakkun.com/ch/zukan/n26y",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0036:16": {
+    "name_ja": "ピクシー",
+    "ability": "ja:メロメロボディ",
+    "ability_ja": "メロメロボディ",
+    "abilities": [
+      {
+        "key": "ja:メロメロボディ",
+        "name_ja": "メロメロボディ"
+      },
+      {
+        "key": "ja:マジックガード",
+        "name_ja": "マジックガード"
+      },
+      {
+        "key": "Unaware",
+        "name_ja": "てんねん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n36.png",
+    "source_url": "https://yakkun.com/ch/zukan/n36",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0036:17": {
+    "name_ja": "メガピクシー",
+    "ability": "ja:マジックミラー",
+    "ability_ja": "マジックミラー",
+    "abilities": [
+      {
+        "key": "ja:マジックミラー",
+        "name_ja": "マジックミラー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n36m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n36m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0038:18": {
+    "name_ja": "キュウコン（RFあり）",
+    "ability": "ja:もらいび",
+    "ability_ja": "もらいび",
+    "abilities": [
+      {
+        "key": "ja:もらいび",
+        "name_ja": "もらいび"
+      },
+      {
+        "key": "Drought",
+        "name_ja": "ひでり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n38.png",
+    "source_url": "https://yakkun.com/ch/zukan/n38",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0045:19": {
+    "name_ja": "ラフレシア",
+    "ability": "ja:ようりょくそ",
+    "ability_ja": "ようりょくそ",
+    "abilities": [
+      {
+        "key": "ja:ようりょくそ",
+        "name_ja": "ようりょくそ"
+      },
+      {
+        "key": "ja:ほうし",
+        "name_ja": "ほうし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n45.png",
+    "source_url": "https://yakkun.com/ch/zukan/n45",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0059:20": {
+    "name_ja": "ウインディ（RFあり）",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:もらいび",
+        "name_ja": "もらいび"
+      },
+      {
+        "key": "ja:せいぎのこころ",
+        "name_ja": "せいぎのこころ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n59.png",
+    "source_url": "https://yakkun.com/ch/zukan/n59",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0065:21": {
+    "name_ja": "フーディン",
+    "ability": "ja:シンクロ",
+    "ability_ja": "シンクロ",
+    "abilities": [
+      {
+        "key": "ja:シンクロ",
+        "name_ja": "シンクロ"
+      },
+      {
+        "key": "ja:せいしんりょく",
+        "name_ja": "せいしんりょく"
+      },
+      {
+        "key": "ja:マジックガード",
+        "name_ja": "マジックガード"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n65.png",
+    "source_url": "https://yakkun.com/ch/zukan/n65",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0065:22": {
+    "name_ja": "メガフーディン",
+    "ability": "Trace",
+    "ability_ja": "トレース",
+    "abilities": [
+      {
+        "key": "Trace",
+        "name_ja": "トレース"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n65m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n65m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0068:23": {
+    "name_ja": "カイリキー",
+    "ability": "ja:こんじょう",
+    "ability_ja": "こんじょう",
+    "abilities": [
+      {
+        "key": "ja:こんじょう",
+        "name_ja": "こんじょう"
+      },
+      {
+        "key": "No Guard",
+        "name_ja": "ノーガード"
+      },
+      {
+        "key": "ja:ふくつのこころ",
+        "name_ja": "ふくつのこころ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n68.png",
+    "source_url": "https://yakkun.com/ch/zukan/n68",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0071:24": {
+    "name_ja": "ウツボット",
+    "ability": "ja:ようりょくそ",
+    "ability_ja": "ようりょくそ",
+    "abilities": [
+      {
+        "key": "ja:ようりょくそ",
+        "name_ja": "ようりょくそ"
+      },
+      {
+        "key": "ja:くいしんぼう",
+        "name_ja": "くいしんぼう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n71.png",
+    "source_url": "https://yakkun.com/ch/zukan/n71",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0071:25": {
+    "name_ja": "メガウツボット",
+    "ability": "ja:とびだすなかみ",
+    "ability_ja": "とびだすなかみ",
+    "abilities": [
+      {
+        "key": "ja:とびだすなかみ",
+        "name_ja": "とびだすなかみ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n71m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n71m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0080:26": {
+    "name_ja": "ヤドラン（RFあり）",
+    "ability": "ja:どんかん",
+    "ability_ja": "どんかん",
+    "abilities": [
+      {
+        "key": "ja:どんかん",
+        "name_ja": "どんかん"
+      },
+      {
+        "key": "ja:マイペース",
+        "name_ja": "マイペース"
+      },
+      {
+        "key": "Regenerator",
+        "name_ja": "さいせいりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n80.png",
+    "source_url": "https://yakkun.com/ch/zukan/n80",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0080:27": {
+    "name_ja": "メガヤドラン",
+    "ability": "ja:シェルアーマー",
+    "ability_ja": "シェルアーマー",
+    "abilities": [
+      {
+        "key": "ja:シェルアーマー",
+        "name_ja": "シェルアーマー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n80m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n80m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0094:28": {
+    "name_ja": "ゲンガー",
+    "ability": "ja:のろわれボディ",
+    "ability_ja": "のろわれボディ",
+    "abilities": [
+      {
+        "key": "ja:のろわれボディ",
+        "name_ja": "のろわれボディ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n94.png",
+    "source_url": "https://yakkun.com/ch/zukan/n94",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0094:29": {
+    "name_ja": "メガゲンガー",
+    "ability": "ja:かげふみ",
+    "ability_ja": "かげふみ",
+    "abilities": [
+      {
+        "key": "ja:かげふみ",
+        "name_ja": "かげふみ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n94m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n94m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0115:30": {
+    "name_ja": "ガルーラ",
+    "ability": "ja:はやおき",
+    "ability_ja": "はやおき",
+    "abilities": [
+      {
+        "key": "ja:はやおき",
+        "name_ja": "はやおき"
+      },
+      {
+        "key": "ja:きもったま",
+        "name_ja": "きもったま"
+      },
+      {
+        "key": "ja:せいしんりょく",
+        "name_ja": "せいしんりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n115.png",
+    "source_url": "https://yakkun.com/ch/zukan/n115",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0115:31": {
+    "name_ja": "メガガルーラ",
+    "ability": "ja:おやこあい",
+    "ability_ja": "おやこあい",
+    "abilities": [
+      {
+        "key": "ja:おやこあい",
+        "name_ja": "おやこあい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n115m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n115m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0121:32": {
+    "name_ja": "スターミー",
+    "ability": "ja:はっこう",
+    "ability_ja": "はっこう",
+    "abilities": [
+      {
+        "key": "ja:はっこう",
+        "name_ja": "はっこう"
+      },
+      {
+        "key": "ja:しぜんかいふく",
+        "name_ja": "しぜんかいふく"
+      },
+      {
+        "key": "ja:アナライズ",
+        "name_ja": "アナライズ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n121.png",
+    "source_url": "https://yakkun.com/ch/zukan/n121",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0121:33": {
+    "name_ja": "メガスターミー",
+    "ability": "Huge Power",
+    "ability_ja": "ちからもち",
+    "abilities": [
+      {
+        "key": "Huge Power",
+        "name_ja": "ちからもち"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n121m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n121m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0127:34": {
+    "name_ja": "カイロス",
+    "ability": "ja:かいりきバサミ",
+    "ability_ja": "かいりきバサミ",
+    "abilities": [
+      {
+        "key": "ja:かいりきバサミ",
+        "name_ja": "かいりきバサミ"
+      },
+      {
+        "key": "ja:かたやぶり",
+        "name_ja": "かたやぶり"
+      },
+      {
+        "key": "ja:じしんかじょう",
+        "name_ja": "じしんかじょう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n127.png",
+    "source_url": "https://yakkun.com/ch/zukan/n127",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0127:35": {
+    "name_ja": "メガカイロス",
+    "ability": "Aerilate",
+    "ability_ja": "スカイスキン",
+    "abilities": [
+      {
+        "key": "Aerilate",
+        "name_ja": "スカイスキン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n127m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n127m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0128:36": {
+    "name_ja": "ケンタロス（RFあり）",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:いかりのつぼ",
+        "name_ja": "いかりのつぼ"
+      },
+      {
+        "key": "ja:ちからずく",
+        "name_ja": "ちからずく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n128.png",
+    "source_url": "https://yakkun.com/ch/zukan/n128",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0130:37": {
+    "name_ja": "ギャラドス",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:じしんかじょう",
+        "name_ja": "じしんかじょう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n130.png",
+    "source_url": "https://yakkun.com/ch/zukan/n130",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0130:38": {
+    "name_ja": "メガギャラドス",
+    "ability": "ja:かたやぶり",
+    "ability_ja": "かたやぶり",
+    "abilities": [
+      {
+        "key": "ja:かたやぶり",
+        "name_ja": "かたやぶり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n130m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n130m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0132:39": {
+    "name_ja": "メタモン",
+    "ability": "ja:じゅうなん",
+    "ability_ja": "じゅうなん",
+    "abilities": [
+      {
+        "key": "ja:じゅうなん",
+        "name_ja": "じゅうなん"
+      },
+      {
+        "key": "ja:かわりもの",
+        "name_ja": "かわりもの"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n132.png",
+    "source_url": "https://yakkun.com/ch/zukan/n132",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0134:40": {
+    "name_ja": "シャワーズ",
+    "ability": "ja:ちょすい",
+    "ability_ja": "ちょすい",
+    "abilities": [
+      {
+        "key": "ja:ちょすい",
+        "name_ja": "ちょすい"
+      },
+      {
+        "key": "ja:うるおいボディ",
+        "name_ja": "うるおいボディ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n134.png",
+    "source_url": "https://yakkun.com/ch/zukan/n134",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0135:41": {
+    "name_ja": "サンダース",
+    "ability": "ja:ちくでん",
+    "ability_ja": "ちくでん",
+    "abilities": [
+      {
+        "key": "ja:ちくでん",
+        "name_ja": "ちくでん"
+      },
+      {
+        "key": "ja:はやあし",
+        "name_ja": "はやあし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n135.png",
+    "source_url": "https://yakkun.com/ch/zukan/n135",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0136:42": {
+    "name_ja": "ブースター",
+    "ability": "ja:もらいび",
+    "ability_ja": "もらいび",
+    "abilities": [
+      {
+        "key": "ja:もらいび",
+        "name_ja": "もらいび"
+      },
+      {
+        "key": "ja:こんじょう",
+        "name_ja": "こんじょう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n136.png",
+    "source_url": "https://yakkun.com/ch/zukan/n136",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0142:43": {
+    "name_ja": "プテラ",
+    "ability": "ja:いしあたま",
+    "ability_ja": "いしあたま",
+    "abilities": [
+      {
+        "key": "ja:いしあたま",
+        "name_ja": "いしあたま"
+      },
+      {
+        "key": "ja:プレッシャー",
+        "name_ja": "プレッシャー"
+      },
+      {
+        "key": "ja:きんちょうかん",
+        "name_ja": "きんちょうかん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n142.png",
+    "source_url": "https://yakkun.com/ch/zukan/n142",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0142:44": {
+    "name_ja": "メガプテラ",
+    "ability": "Tough Claws",
+    "ability_ja": "かたいツメ",
+    "abilities": [
+      {
+        "key": "Tough Claws",
+        "name_ja": "かたいツメ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n142m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n142m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0143:45": {
+    "name_ja": "カビゴン",
+    "ability": "ja:めんえき",
+    "ability_ja": "めんえき",
+    "abilities": [
+      {
+        "key": "ja:めんえき",
+        "name_ja": "めんえき"
+      },
+      {
+        "key": "ja:あついしぼう",
+        "name_ja": "あついしぼう"
+      },
+      {
+        "key": "ja:くいしんぼう",
+        "name_ja": "くいしんぼう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n143.png",
+    "source_url": "https://yakkun.com/ch/zukan/n143",
+    "retrieved_at": "2026-07-19"
+  },
+  "Dragonite": {
+    "name_ja": "カイリュー",
+    "ability": "ja:せいしんりょく",
+    "ability_ja": "せいしんりょく",
+    "abilities": [
+      {
+        "key": "ja:せいしんりょく",
+        "name_ja": "せいしんりょく"
+      },
+      {
+        "key": "Multiscale",
+        "name_ja": "マルチスケイル"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n149.png",
+    "source_url": "https://yakkun.com/ch/zukan/n149",
+    "retrieved_at": "2026-07-19"
+  },
+  "Mega Dragonite": {
+    "name_ja": "メガカイリュー",
+    "ability": "Multiscale",
+    "ability_ja": "マルチスケイル",
+    "abilities": [
+      {
+        "key": "Multiscale",
+        "name_ja": "マルチスケイル"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n149m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n149m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0154:48": {
+    "name_ja": "メガニウム",
+    "ability": "ja:しんりょく",
+    "ability_ja": "しんりょく",
+    "abilities": [
+      {
+        "key": "ja:しんりょく",
+        "name_ja": "しんりょく"
+      },
+      {
+        "key": "ja:リーフガード",
+        "name_ja": "リーフガード"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n154.png",
+    "source_url": "https://yakkun.com/ch/zukan/n154",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0154:49": {
+    "name_ja": "メガメガニウム",
+    "ability": "ja:メガソーラー",
+    "ability_ja": "メガソーラー",
+    "abilities": [
+      {
+        "key": "ja:メガソーラー",
+        "name_ja": "メガソーラー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n154m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n154m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0157:50": {
+    "name_ja": "バクフーン（RFあり）",
+    "ability": "Blaze",
+    "ability_ja": "もうか",
+    "abilities": [
+      {
+        "key": "Blaze",
+        "name_ja": "もうか"
+      },
+      {
+        "key": "ja:もらいび",
+        "name_ja": "もらいび"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n157.png",
+    "source_url": "https://yakkun.com/ch/zukan/n157",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0160:51": {
+    "name_ja": "オーダイル",
+    "ability": "ja:げきりゅう",
+    "ability_ja": "げきりゅう",
+    "abilities": [
+      {
+        "key": "ja:げきりゅう",
+        "name_ja": "げきりゅう"
+      },
+      {
+        "key": "ja:ちからずく",
+        "name_ja": "ちからずく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n160.png",
+    "source_url": "https://yakkun.com/ch/zukan/n160",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0160:52": {
+    "name_ja": "メガオーダイル",
+    "ability": "Dragonize",
+    "ability_ja": "ドラゴンスキン",
+    "abilities": [
+      {
+        "key": "Dragonize",
+        "name_ja": "ドラゴンスキン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n160m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n160m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0168:53": {
+    "name_ja": "アリアドス",
+    "ability": "ja:むしのしらせ",
+    "ability_ja": "むしのしらせ",
+    "abilities": [
+      {
+        "key": "ja:むしのしらせ",
+        "name_ja": "むしのしらせ"
+      },
+      {
+        "key": "ja:ふみん",
+        "name_ja": "ふみん"
+      },
+      {
+        "key": "ja:スナイパー",
+        "name_ja": "スナイパー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n168.png",
+    "source_url": "https://yakkun.com/ch/zukan/n168",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0181:54": {
+    "name_ja": "デンリュウ",
+    "ability": "Static",
+    "ability_ja": "せいでんき",
+    "abilities": [
+      {
+        "key": "Static",
+        "name_ja": "せいでんき"
+      },
+      {
+        "key": "ja:プラス",
+        "name_ja": "プラス"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n181.png",
+    "source_url": "https://yakkun.com/ch/zukan/n181",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0181:55": {
+    "name_ja": "メガデンリュウ",
+    "ability": "ja:かたやぶり",
+    "ability_ja": "かたやぶり",
+    "abilities": [
+      {
+        "key": "ja:かたやぶり",
+        "name_ja": "かたやぶり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n181m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n181m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0184:56": {
+    "name_ja": "マリルリ",
+    "ability": "ja:あついしぼう",
+    "ability_ja": "あついしぼう",
+    "abilities": [
+      {
+        "key": "ja:あついしぼう",
+        "name_ja": "あついしぼう"
+      },
+      {
+        "key": "Huge Power",
+        "name_ja": "ちからもち"
+      },
+      {
+        "key": "ja:そうしょく",
+        "name_ja": "そうしょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n184.png",
+    "source_url": "https://yakkun.com/ch/zukan/n184",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0186:57": {
+    "name_ja": "ニョロトノ",
+    "ability": "ja:ちょすい",
+    "ability_ja": "ちょすい",
+    "abilities": [
+      {
+        "key": "ja:ちょすい",
+        "name_ja": "ちょすい"
+      },
+      {
+        "key": "ja:しめりけ",
+        "name_ja": "しめりけ"
+      },
+      {
+        "key": "ja:あめふらし",
+        "name_ja": "あめふらし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n186.png",
+    "source_url": "https://yakkun.com/ch/zukan/n186",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0196:58": {
+    "name_ja": "エーフィ",
+    "ability": "ja:シンクロ",
+    "ability_ja": "シンクロ",
+    "abilities": [
+      {
+        "key": "ja:シンクロ",
+        "name_ja": "シンクロ"
+      },
+      {
+        "key": "ja:マジックミラー",
+        "name_ja": "マジックミラー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n196.png",
+    "source_url": "https://yakkun.com/ch/zukan/n196",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0197:59": {
+    "name_ja": "ブラッキー",
+    "ability": "ja:シンクロ",
+    "ability_ja": "シンクロ",
+    "abilities": [
+      {
+        "key": "ja:シンクロ",
+        "name_ja": "シンクロ"
+      },
+      {
+        "key": "ja:せいしんりょく",
+        "name_ja": "せいしんりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n197.png",
+    "source_url": "https://yakkun.com/ch/zukan/n197",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0199:60": {
+    "name_ja": "ヤドキング（RFあり）",
+    "ability": "ja:どんかん",
+    "ability_ja": "どんかん",
+    "abilities": [
+      {
+        "key": "ja:どんかん",
+        "name_ja": "どんかん"
+      },
+      {
+        "key": "ja:マイペース",
+        "name_ja": "マイペース"
+      },
+      {
+        "key": "Regenerator",
+        "name_ja": "さいせいりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n199.png",
+    "source_url": "https://yakkun.com/ch/zukan/n199",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0205:61": {
+    "name_ja": "フォレトス",
+    "ability": "ja:がんじょう",
+    "ability_ja": "がんじょう",
+    "abilities": [
+      {
+        "key": "ja:がんじょう",
+        "name_ja": "がんじょう"
+      },
+      {
+        "key": "ja:ぼうじん",
+        "name_ja": "ぼうじん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n205.png",
+    "source_url": "https://yakkun.com/ch/zukan/n205",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0208:62": {
+    "name_ja": "ハガネール",
+    "ability": "ja:いしあたま",
+    "ability_ja": "いしあたま",
+    "abilities": [
+      {
+        "key": "ja:いしあたま",
+        "name_ja": "いしあたま"
+      },
+      {
+        "key": "ja:がんじょう",
+        "name_ja": "がんじょう"
+      },
+      {
+        "key": "ja:ちからずく",
+        "name_ja": "ちからずく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n208.png",
+    "source_url": "https://yakkun.com/ch/zukan/n208",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0208:63": {
+    "name_ja": "メガハガネール",
+    "ability": "ja:すなのちから",
+    "ability_ja": "すなのちから",
+    "abilities": [
+      {
+        "key": "ja:すなのちから",
+        "name_ja": "すなのちから"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n208m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n208m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0211:64": {
+    "name_ja": "ハリーセン（RFあり →ハリーマン）",
+    "ability": "ja:どくのトゲ",
+    "ability_ja": "どくのトゲ",
+    "abilities": [
+      {
+        "key": "ja:どくのトゲ",
+        "name_ja": "どくのトゲ"
+      },
+      {
+        "key": "ja:すいすい",
+        "name_ja": "すいすい"
+      },
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n211.png",
+    "source_url": "https://yakkun.com/ch/zukan/n211",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0212:65": {
+    "name_ja": "ハッサム",
+    "ability": "ja:むしのしらせ",
+    "ability_ja": "むしのしらせ",
+    "abilities": [
+      {
+        "key": "ja:むしのしらせ",
+        "name_ja": "むしのしらせ"
+      },
+      {
+        "key": "ja:テクニシャン",
+        "name_ja": "テクニシャン"
+      },
+      {
+        "key": "ja:ライトメタル",
+        "name_ja": "ライトメタル"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n212.png",
+    "source_url": "https://yakkun.com/ch/zukan/n212",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0212:66": {
+    "name_ja": "メガハッサム",
+    "ability": "ja:テクニシャン",
+    "ability_ja": "テクニシャン",
+    "abilities": [
+      {
+        "key": "ja:テクニシャン",
+        "name_ja": "テクニシャン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n212m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n212m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0214:67": {
+    "name_ja": "ヘラクロス",
+    "ability": "ja:むしのしらせ",
+    "ability_ja": "むしのしらせ",
+    "abilities": [
+      {
+        "key": "ja:むしのしらせ",
+        "name_ja": "むしのしらせ"
+      },
+      {
+        "key": "ja:こんじょう",
+        "name_ja": "こんじょう"
+      },
+      {
+        "key": "ja:じしんかじょう",
+        "name_ja": "じしんかじょう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n214.png",
+    "source_url": "https://yakkun.com/ch/zukan/n214",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0214:68": {
+    "name_ja": "メガヘラクロス",
+    "ability": "ja:スキルリンク",
+    "ability_ja": "スキルリンク",
+    "abilities": [
+      {
+        "key": "ja:スキルリンク",
+        "name_ja": "スキルリンク"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n214m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n214m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0227:69": {
+    "name_ja": "エアームド",
+    "ability": "ja:するどいめ",
+    "ability_ja": "するどいめ",
+    "abilities": [
+      {
+        "key": "ja:するどいめ",
+        "name_ja": "するどいめ"
+      },
+      {
+        "key": "ja:がんじょう",
+        "name_ja": "がんじょう"
+      },
+      {
+        "key": "ja:くだけるよろい",
+        "name_ja": "くだけるよろい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n227.png",
+    "source_url": "https://yakkun.com/ch/zukan/n227",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0227:70": {
+    "name_ja": "メガエアームド",
+    "ability": "ja:すじがねいり",
+    "ability_ja": "すじがねいり",
+    "abilities": [
+      {
+        "key": "ja:すじがねいり",
+        "name_ja": "すじがねいり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n227m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n227m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0229:71": {
+    "name_ja": "ヘルガー",
+    "ability": "ja:はやおき",
+    "ability_ja": "はやおき",
+    "abilities": [
+      {
+        "key": "ja:はやおき",
+        "name_ja": "はやおき"
+      },
+      {
+        "key": "ja:もらいび",
+        "name_ja": "もらいび"
+      },
+      {
+        "key": "ja:きんちょうかん",
+        "name_ja": "きんちょうかん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n229.png",
+    "source_url": "https://yakkun.com/ch/zukan/n229",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0229:72": {
+    "name_ja": "メガヘルガー",
+    "ability": "ja:サンパワー",
+    "ability_ja": "サンパワー",
+    "abilities": [
+      {
+        "key": "ja:サンパワー",
+        "name_ja": "サンパワー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n229m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n229m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0248:73": {
+    "name_ja": "バンギラス",
+    "ability": "ja:すなおこし",
+    "ability_ja": "すなおこし",
+    "abilities": [
+      {
+        "key": "ja:すなおこし",
+        "name_ja": "すなおこし"
+      },
+      {
+        "key": "ja:きんちょうかん",
+        "name_ja": "きんちょうかん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n248.png",
+    "source_url": "https://yakkun.com/ch/zukan/n248",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0248:74": {
+    "name_ja": "メガバンギラス",
+    "ability": "ja:すなおこし",
+    "ability_ja": "すなおこし",
+    "abilities": [
+      {
+        "key": "ja:すなおこし",
+        "name_ja": "すなおこし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n248m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n248m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0254:75": {
+    "name_ja": "ジュカイン",
+    "ability": "ja:しんりょく",
+    "ability_ja": "しんりょく",
+    "abilities": [
+      {
+        "key": "ja:しんりょく",
+        "name_ja": "しんりょく"
+      },
+      {
+        "key": "ja:かるわざ",
+        "name_ja": "かるわざ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n254.png",
+    "source_url": "https://yakkun.com/ch/zukan/n254",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0254:76": {
+    "name_ja": "メガジュカイン",
+    "ability": "ja:ひらいしん",
+    "ability_ja": "ひらいしん",
+    "abilities": [
+      {
+        "key": "ja:ひらいしん",
+        "name_ja": "ひらいしん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n254m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n254m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0257:77": {
+    "name_ja": "バシャーモ",
+    "ability": "Blaze",
+    "ability_ja": "もうか",
+    "abilities": [
+      {
+        "key": "Blaze",
+        "name_ja": "もうか"
+      },
+      {
+        "key": "ja:かそく",
+        "name_ja": "かそく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n257.png",
+    "source_url": "https://yakkun.com/ch/zukan/n257",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0257:78": {
+    "name_ja": "メガバシャーモ",
+    "ability": "ja:かそく",
+    "ability_ja": "かそく",
+    "abilities": [
+      {
+        "key": "ja:かそく",
+        "name_ja": "かそく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n257m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n257m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0260:79": {
+    "name_ja": "ラグラージ",
+    "ability": "ja:げきりゅう",
+    "ability_ja": "げきりゅう",
+    "abilities": [
+      {
+        "key": "ja:げきりゅう",
+        "name_ja": "げきりゅう"
+      },
+      {
+        "key": "ja:しめりけ",
+        "name_ja": "しめりけ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n260.png",
+    "source_url": "https://yakkun.com/ch/zukan/n260",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0260:80": {
+    "name_ja": "メガラグラージ",
+    "ability": "ja:すいすい",
+    "ability_ja": "すいすい",
+    "abilities": [
+      {
+        "key": "ja:すいすい",
+        "name_ja": "すいすい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n260m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n260m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0279:81": {
+    "name_ja": "ペリッパー",
+    "ability": "ja:するどいめ",
+    "ability_ja": "するどいめ",
+    "abilities": [
+      {
+        "key": "ja:するどいめ",
+        "name_ja": "するどいめ"
+      },
+      {
+        "key": "ja:あめふらし",
+        "name_ja": "あめふらし"
+      },
+      {
+        "key": "ja:あめうけざら",
+        "name_ja": "あめうけざら"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n279.png",
+    "source_url": "https://yakkun.com/ch/zukan/n279",
+    "retrieved_at": "2026-07-19"
+  },
+  "Gardevoir": {
+    "name_ja": "サーナイト",
+    "ability": "ja:シンクロ",
+    "ability_ja": "シンクロ",
+    "abilities": [
+      {
+        "key": "ja:シンクロ",
+        "name_ja": "シンクロ"
+      },
+      {
+        "key": "Trace",
+        "name_ja": "トレース"
+      },
+      {
+        "key": "ja:テレパシー",
+        "name_ja": "テレパシー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n282.png",
+    "source_url": "https://yakkun.com/ch/zukan/n282",
+    "retrieved_at": "2026-07-19"
+  },
+  "Mega Gardevoir": {
+    "name_ja": "メガサーナイト",
+    "ability": "Pixilate",
+    "ability_ja": "フェアリースキン",
+    "abilities": [
+      {
+        "key": "Pixilate",
+        "name_ja": "フェアリースキン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n282m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n282m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0302:84": {
+    "name_ja": "ヤミラミ",
+    "ability": "ja:するどいめ",
+    "ability_ja": "するどいめ",
+    "abilities": [
+      {
+        "key": "ja:するどいめ",
+        "name_ja": "するどいめ"
+      },
+      {
+        "key": "ja:あとだし",
+        "name_ja": "あとだし"
+      },
+      {
+        "key": "ja:いたずらごころ",
+        "name_ja": "いたずらごころ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n302.png",
+    "source_url": "https://yakkun.com/ch/zukan/n302",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0302:85": {
+    "name_ja": "メガヤミラミ",
+    "ability": "ja:マジックミラー",
+    "ability_ja": "マジックミラー",
+    "abilities": [
+      {
+        "key": "ja:マジックミラー",
+        "name_ja": "マジックミラー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n302m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n302m",
+    "retrieved_at": "2026-07-19"
+  },
+  "Mawile": {
+    "name_ja": "クチート",
+    "ability": "ja:かいりきバサミ",
+    "ability_ja": "かいりきバサミ",
+    "abilities": [
+      {
+        "key": "ja:かいりきバサミ",
+        "name_ja": "かいりきバサミ"
+      },
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:ちからずく",
+        "name_ja": "ちからずく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n303.png",
+    "source_url": "https://yakkun.com/ch/zukan/n303",
+    "retrieved_at": "2026-07-19"
+  },
+  "Mega Mawile": {
+    "name_ja": "メガクチート",
+    "ability": "Huge Power",
+    "ability_ja": "ちからもち",
+    "abilities": [
+      {
+        "key": "Huge Power",
+        "name_ja": "ちからもち"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n303m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n303m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0306:88": {
+    "name_ja": "ボスゴドラ",
+    "ability": "ja:がんじょう",
+    "ability_ja": "がんじょう",
+    "abilities": [
+      {
+        "key": "ja:がんじょう",
+        "name_ja": "がんじょう"
+      },
+      {
+        "key": "ja:いしあたま",
+        "name_ja": "いしあたま"
+      },
+      {
+        "key": "ja:ヘヴィメタル",
+        "name_ja": "ヘヴィメタル"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n306.png",
+    "source_url": "https://yakkun.com/ch/zukan/n306",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0306:89": {
+    "name_ja": "メガボスゴドラ",
+    "ability": "ja:フィルター",
+    "ability_ja": "フィルター",
+    "abilities": [
+      {
+        "key": "ja:フィルター",
+        "name_ja": "フィルター"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n306m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n306m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0308:90": {
+    "name_ja": "チャーレム",
+    "ability": "ja:ヨガパワー",
+    "ability_ja": "ヨガパワー",
+    "abilities": [
+      {
+        "key": "ja:ヨガパワー",
+        "name_ja": "ヨガパワー"
+      },
+      {
+        "key": "ja:テレパシー",
+        "name_ja": "テレパシー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n308.png",
+    "source_url": "https://yakkun.com/ch/zukan/n308",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0308:91": {
+    "name_ja": "メガチャーレム",
+    "ability": "ja:ヨガパワー",
+    "ability_ja": "ヨガパワー",
+    "abilities": [
+      {
+        "key": "ja:ヨガパワー",
+        "name_ja": "ヨガパワー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n308m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n308m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0310:92": {
+    "name_ja": "ライボルト",
+    "ability": "Static",
+    "ability_ja": "せいでんき",
+    "abilities": [
+      {
+        "key": "Static",
+        "name_ja": "せいでんき"
+      },
+      {
+        "key": "ja:ひらいしん",
+        "name_ja": "ひらいしん"
+      },
+      {
+        "key": "ja:マイナス",
+        "name_ja": "マイナス"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n310.png",
+    "source_url": "https://yakkun.com/ch/zukan/n310",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0310:93": {
+    "name_ja": "メガライボルト",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n310m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n310m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0319:94": {
+    "name_ja": "サメハダー",
+    "ability": "ja:さめはだ",
+    "ability_ja": "さめはだ",
+    "abilities": [
+      {
+        "key": "ja:さめはだ",
+        "name_ja": "さめはだ"
+      },
+      {
+        "key": "ja:かそく",
+        "name_ja": "かそく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n319.png",
+    "source_url": "https://yakkun.com/ch/zukan/n319",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0319:95": {
+    "name_ja": "メガサメハダー",
+    "ability": "ja:がんじょうあご",
+    "ability_ja": "がんじょうあご",
+    "abilities": [
+      {
+        "key": "ja:がんじょうあご",
+        "name_ja": "がんじょうあご"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n319m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n319m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0323:96": {
+    "name_ja": "バクーダ",
+    "ability": "ja:マグマのよろい",
+    "ability_ja": "マグマのよろい",
+    "abilities": [
+      {
+        "key": "ja:マグマのよろい",
+        "name_ja": "マグマのよろい"
+      },
+      {
+        "key": "ja:ハードロック",
+        "name_ja": "ハードロック"
+      },
+      {
+        "key": "ja:いかりのつぼ",
+        "name_ja": "いかりのつぼ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n323.png",
+    "source_url": "https://yakkun.com/ch/zukan/n323",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0323:97": {
+    "name_ja": "メガバクーダ",
+    "ability": "ja:ちからずく",
+    "ability_ja": "ちからずく",
+    "abilities": [
+      {
+        "key": "ja:ちからずく",
+        "name_ja": "ちからずく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n323m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n323m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0324:98": {
+    "name_ja": "コータス",
+    "ability": "ja:しろいけむり",
+    "ability_ja": "しろいけむり",
+    "abilities": [
+      {
+        "key": "ja:しろいけむり",
+        "name_ja": "しろいけむり"
+      },
+      {
+        "key": "Drought",
+        "name_ja": "ひでり"
+      },
+      {
+        "key": "ja:シェルアーマー",
+        "name_ja": "シェルアーマー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n324.png",
+    "source_url": "https://yakkun.com/ch/zukan/n324",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0334:99": {
+    "name_ja": "チルタリス",
+    "ability": "ja:しぜんかいふく",
+    "ability_ja": "しぜんかいふく",
+    "abilities": [
+      {
+        "key": "ja:しぜんかいふく",
+        "name_ja": "しぜんかいふく"
+      },
+      {
+        "key": "ja:ノーてんき",
+        "name_ja": "ノーてんき"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n334.png",
+    "source_url": "https://yakkun.com/ch/zukan/n334",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0334:100": {
+    "name_ja": "メガチルタリス",
+    "ability": "Pixilate",
+    "ability_ja": "フェアリースキン",
+    "abilities": [
+      {
+        "key": "Pixilate",
+        "name_ja": "フェアリースキン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n334m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n334m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0350:101": {
+    "name_ja": "ミロカロス",
+    "ability": "ja:ふしぎなうろこ",
+    "ability_ja": "ふしぎなうろこ",
+    "abilities": [
+      {
+        "key": "ja:ふしぎなうろこ",
+        "name_ja": "ふしぎなうろこ"
+      },
+      {
+        "key": "ja:かちき",
+        "name_ja": "かちき"
+      },
+      {
+        "key": "ja:メロメロボディ",
+        "name_ja": "メロメロボディ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n350.png",
+    "source_url": "https://yakkun.com/ch/zukan/n350",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0351:102": {
+    "name_ja": "ポワルン",
+    "ability": "ja:てんきや",
+    "ability_ja": "てんきや",
+    "abilities": [
+      {
+        "key": "ja:てんきや",
+        "name_ja": "てんきや"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n351.png",
+    "source_url": "https://yakkun.com/ch/zukan/n351",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0351:103": {
+    "name_ja": "ポワルン(太陽)",
+    "ability": "ja:てんきや",
+    "ability_ja": "てんきや",
+    "abilities": [
+      {
+        "key": "ja:てんきや",
+        "name_ja": "てんきや"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n351f.png",
+    "source_url": "https://yakkun.com/ch/zukan/n351f",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0351:104": {
+    "name_ja": "ポワルン(雨水)",
+    "ability": "ja:てんきや",
+    "ability_ja": "てんきや",
+    "abilities": [
+      {
+        "key": "ja:てんきや",
+        "name_ja": "てんきや"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n351w.png",
+    "source_url": "https://yakkun.com/ch/zukan/n351w",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0351:105": {
+    "name_ja": "ポワルン(雪雲)",
+    "ability": "ja:てんきや",
+    "ability_ja": "てんきや",
+    "abilities": [
+      {
+        "key": "ja:てんきや",
+        "name_ja": "てんきや"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n351i.png",
+    "source_url": "https://yakkun.com/ch/zukan/n351i",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:354:106": {
+    "name_ja": "ジュペッタ",
+    "ability": "ja:ふみん",
+    "ability_ja": "ふみん",
+    "abilities": [
+      {
+        "key": "ja:ふみん",
+        "name_ja": "ふみん"
+      },
+      {
+        "key": "ja:おみとおし",
+        "name_ja": "おみとおし"
+      },
+      {
+        "key": "ja:のろわれボディ",
+        "name_ja": "のろわれボディ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n354.png",
+    "source_url": "https://yakkun.com/ch/zukan/n354",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:354:107": {
+    "name_ja": "メガジュペッタ",
+    "ability": "ja:いたずらごころ",
+    "ability_ja": "いたずらごころ",
+    "abilities": [
+      {
+        "key": "ja:いたずらごころ",
+        "name_ja": "いたずらごころ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n354m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n354m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0358:108": {
+    "name_ja": "チリーン",
+    "ability": "ja:ふゆう",
+    "ability_ja": "ふゆう",
+    "abilities": [
+      {
+        "key": "ja:ふゆう",
+        "name_ja": "ふゆう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n358.png",
+    "source_url": "https://yakkun.com/ch/zukan/n358",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0358:109": {
+    "name_ja": "メガチリーン",
+    "ability": "ja:ふゆう",
+    "ability_ja": "ふゆう",
+    "abilities": [
+      {
+        "key": "ja:ふゆう",
+        "name_ja": "ふゆう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n358m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n358m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0359:110": {
+    "name_ja": "アブソル",
+    "ability": "ja:プレッシャー",
+    "ability_ja": "プレッシャー",
+    "abilities": [
+      {
+        "key": "ja:プレッシャー",
+        "name_ja": "プレッシャー"
+      },
+      {
+        "key": "ja:きょううん",
+        "name_ja": "きょううん"
+      },
+      {
+        "key": "ja:せいぎのこころ",
+        "name_ja": "せいぎのこころ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n359.png",
+    "source_url": "https://yakkun.com/ch/zukan/n359",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0359:111": {
+    "name_ja": "メガアブソル",
+    "ability": "ja:マジックミラー",
+    "ability_ja": "マジックミラー",
+    "abilities": [
+      {
+        "key": "ja:マジックミラー",
+        "name_ja": "マジックミラー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n359m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n359m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0362:112": {
+    "name_ja": "オニゴーリ",
+    "ability": "ja:せいしんりょく",
+    "ability_ja": "せいしんりょく",
+    "abilities": [
+      {
+        "key": "ja:せいしんりょく",
+        "name_ja": "せいしんりょく"
+      },
+      {
+        "key": "ja:アイスボディ",
+        "name_ja": "アイスボディ"
+      },
+      {
+        "key": "ja:ムラっけ",
+        "name_ja": "ムラっけ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n362.png",
+    "source_url": "https://yakkun.com/ch/zukan/n362",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0362:113": {
+    "name_ja": "メガオニゴーリ",
+    "ability": "Refrigerate",
+    "ability_ja": "フリーズスキン",
+    "abilities": [
+      {
+        "key": "Refrigerate",
+        "name_ja": "フリーズスキン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n362m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n362m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0376:114": {
+    "name_ja": "メタグロス",
+    "ability": "ja:クリアボディ",
+    "ability_ja": "クリアボディ",
+    "abilities": [
+      {
+        "key": "ja:クリアボディ",
+        "name_ja": "クリアボディ"
+      },
+      {
+        "key": "ja:ライトメタル",
+        "name_ja": "ライトメタル"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n376.png",
+    "source_url": "https://yakkun.com/ch/zukan/n376",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0376:115": {
+    "name_ja": "メガメタグロス",
+    "ability": "Tough Claws",
+    "ability_ja": "かたいツメ",
+    "abilities": [
+      {
+        "key": "Tough Claws",
+        "name_ja": "かたいツメ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n376m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n376m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0389:116": {
+    "name_ja": "ドダイトス",
+    "ability": "ja:しんりょく",
+    "ability_ja": "しんりょく",
+    "abilities": [
+      {
+        "key": "ja:しんりょく",
+        "name_ja": "しんりょく"
+      },
+      {
+        "key": "ja:シェルアーマー",
+        "name_ja": "シェルアーマー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n389.png",
+    "source_url": "https://yakkun.com/ch/zukan/n389",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0392:117": {
+    "name_ja": "ゴウカザル",
+    "ability": "Blaze",
+    "ability_ja": "もうか",
+    "abilities": [
+      {
+        "key": "Blaze",
+        "name_ja": "もうか"
+      },
+      {
+        "key": "ja:てつのこぶし",
+        "name_ja": "てつのこぶし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n392.png",
+    "source_url": "https://yakkun.com/ch/zukan/n392",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0395:118": {
+    "name_ja": "エンペルト",
+    "ability": "ja:げきりゅう",
+    "ability_ja": "げきりゅう",
+    "abilities": [
+      {
+        "key": "ja:げきりゅう",
+        "name_ja": "げきりゅう"
+      },
+      {
+        "key": "ja:かちき",
+        "name_ja": "かちき"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n395.png",
+    "source_url": "https://yakkun.com/ch/zukan/n395",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0398:119": {
+    "name_ja": "ムクホーク",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:すてみ",
+        "name_ja": "すてみ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n398.png",
+    "source_url": "https://yakkun.com/ch/zukan/n398",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0398:120": {
+    "name_ja": "メガムクホーク",
+    "ability": "ja:あまのじゃく",
+    "ability_ja": "あまのじゃく",
+    "abilities": [
+      {
+        "key": "ja:あまのじゃく",
+        "name_ja": "あまのじゃく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n398m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n398m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0405:121": {
+    "name_ja": "レントラー",
+    "ability": "ja:とうそうしん",
+    "ability_ja": "とうそうしん",
+    "abilities": [
+      {
+        "key": "ja:とうそうしん",
+        "name_ja": "とうそうしん"
+      },
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:こんじょう",
+        "name_ja": "こんじょう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n405.png",
+    "source_url": "https://yakkun.com/ch/zukan/n405",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0407:122": {
+    "name_ja": "ロズレイド",
+    "ability": "ja:しぜんかいふく",
+    "ability_ja": "しぜんかいふく",
+    "abilities": [
+      {
+        "key": "ja:しぜんかいふく",
+        "name_ja": "しぜんかいふく"
+      },
+      {
+        "key": "ja:どくのトゲ",
+        "name_ja": "どくのトゲ"
+      },
+      {
+        "key": "ja:テクニシャン",
+        "name_ja": "テクニシャン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n407.png",
+    "source_url": "https://yakkun.com/ch/zukan/n407",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0409:123": {
+    "name_ja": "ラムパルド",
+    "ability": "ja:かたやぶり",
+    "ability_ja": "かたやぶり",
+    "abilities": [
+      {
+        "key": "ja:かたやぶり",
+        "name_ja": "かたやぶり"
+      },
+      {
+        "key": "ja:ちからずく",
+        "name_ja": "ちからずく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n409.png",
+    "source_url": "https://yakkun.com/ch/zukan/n409",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0411:124": {
+    "name_ja": "トリデプス",
+    "ability": "ja:がんじょう",
+    "ability_ja": "がんじょう",
+    "abilities": [
+      {
+        "key": "ja:がんじょう",
+        "name_ja": "がんじょう"
+      },
+      {
+        "key": "ja:ぼうおん",
+        "name_ja": "ぼうおん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n411.png",
+    "source_url": "https://yakkun.com/ch/zukan/n411",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0428:125": {
+    "name_ja": "ミミロップ",
+    "ability": "ja:メロメロボディ",
+    "ability_ja": "メロメロボディ",
+    "abilities": [
+      {
+        "key": "ja:メロメロボディ",
+        "name_ja": "メロメロボディ"
+      },
+      {
+        "key": "ja:ぶきよう",
+        "name_ja": "ぶきよう"
+      },
+      {
+        "key": "ja:じゅうなん",
+        "name_ja": "じゅうなん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n428.png",
+    "source_url": "https://yakkun.com/ch/zukan/n428",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0428:126": {
+    "name_ja": "メガミミロップ",
+    "ability": "ja:きもったま",
+    "ability_ja": "きもったま",
+    "abilities": [
+      {
+        "key": "ja:きもったま",
+        "name_ja": "きもったま"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n428m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n428m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0442:127": {
+    "name_ja": "ミカルゲ",
+    "ability": "ja:プレッシャー",
+    "ability_ja": "プレッシャー",
+    "abilities": [
+      {
+        "key": "ja:プレッシャー",
+        "name_ja": "プレッシャー"
+      },
+      {
+        "key": "ja:すりぬけ",
+        "name_ja": "すりぬけ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n442.png",
+    "source_url": "https://yakkun.com/ch/zukan/n442",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0445:128": {
+    "name_ja": "ガブリアス",
+    "ability": "ja:すながくれ",
+    "ability_ja": "すながくれ",
+    "abilities": [
+      {
+        "key": "ja:すながくれ",
+        "name_ja": "すながくれ"
+      },
+      {
+        "key": "ja:さめはだ",
+        "name_ja": "さめはだ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n445.png",
+    "source_url": "https://yakkun.com/ch/zukan/n445",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0445:129": {
+    "name_ja": "メガガブリアス",
+    "ability": "ja:すなのちから",
+    "ability_ja": "すなのちから",
+    "abilities": [
+      {
+        "key": "ja:すなのちから",
+        "name_ja": "すなのちから"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n445m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n445m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0448:130": {
+    "name_ja": "ルカリオ",
+    "ability": "ja:ふくつのこころ",
+    "ability_ja": "ふくつのこころ",
+    "abilities": [
+      {
+        "key": "ja:ふくつのこころ",
+        "name_ja": "ふくつのこころ"
+      },
+      {
+        "key": "ja:せいしんりょく",
+        "name_ja": "せいしんりょく"
+      },
+      {
+        "key": "ja:せいぎのこころ",
+        "name_ja": "せいぎのこころ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n448.png",
+    "source_url": "https://yakkun.com/ch/zukan/n448",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0448:131": {
+    "name_ja": "メガルカリオ",
+    "ability": "ja:てきおうりょく",
+    "ability_ja": "てきおうりょく",
+    "abilities": [
+      {
+        "key": "ja:てきおうりょく",
+        "name_ja": "てきおうりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n448m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n448m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0450:132": {
+    "name_ja": "カバルドン",
+    "ability": "ja:すなおこし",
+    "ability_ja": "すなおこし",
+    "abilities": [
+      {
+        "key": "ja:すなおこし",
+        "name_ja": "すなおこし"
+      },
+      {
+        "key": "ja:すなのちから",
+        "name_ja": "すなのちから"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n450.png",
+    "source_url": "https://yakkun.com/ch/zukan/n450",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0454:133": {
+    "name_ja": "ドクロッグ",
+    "ability": "ja:きけんよち",
+    "ability_ja": "きけんよち",
+    "abilities": [
+      {
+        "key": "ja:きけんよち",
+        "name_ja": "きけんよち"
+      },
+      {
+        "key": "ja:かんそうはだ",
+        "name_ja": "かんそうはだ"
+      },
+      {
+        "key": "ja:どくしゅ",
+        "name_ja": "どくしゅ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n454.png",
+    "source_url": "https://yakkun.com/ch/zukan/n454",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0460:134": {
+    "name_ja": "ユキノオー",
+    "ability": "ja:ゆきふらし",
+    "ability_ja": "ゆきふらし",
+    "abilities": [
+      {
+        "key": "ja:ゆきふらし",
+        "name_ja": "ゆきふらし"
+      },
+      {
+        "key": "ja:ぼうおん",
+        "name_ja": "ぼうおん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n460.png",
+    "source_url": "https://yakkun.com/ch/zukan/n460",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0460:135": {
+    "name_ja": "メガユキノオー",
+    "ability": "ja:ゆきふらし",
+    "ability_ja": "ゆきふらし",
+    "abilities": [
+      {
+        "key": "ja:ゆきふらし",
+        "name_ja": "ゆきふらし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n460m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n460m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0461:136": {
+    "name_ja": "マニューラ",
+    "ability": "ja:プレッシャー",
+    "ability_ja": "プレッシャー",
+    "abilities": [
+      {
+        "key": "ja:プレッシャー",
+        "name_ja": "プレッシャー"
+      },
+      {
+        "key": "ja:わるいてぐせ",
+        "name_ja": "わるいてぐせ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n461.png",
+    "source_url": "https://yakkun.com/ch/zukan/n461",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0464:137": {
+    "name_ja": "ドサイドン",
+    "ability": "ja:ひらいしん",
+    "ability_ja": "ひらいしん",
+    "abilities": [
+      {
+        "key": "ja:ひらいしん",
+        "name_ja": "ひらいしん"
+      },
+      {
+        "key": "ja:ハードロック",
+        "name_ja": "ハードロック"
+      },
+      {
+        "key": "ja:すてみ",
+        "name_ja": "すてみ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n464.png",
+    "source_url": "https://yakkun.com/ch/zukan/n464",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0470:138": {
+    "name_ja": "リーフィア",
+    "ability": "ja:リーフガード",
+    "ability_ja": "リーフガード",
+    "abilities": [
+      {
+        "key": "ja:リーフガード",
+        "name_ja": "リーフガード"
+      },
+      {
+        "key": "ja:ようりょくそ",
+        "name_ja": "ようりょくそ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n470.png",
+    "source_url": "https://yakkun.com/ch/zukan/n470",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0471:139": {
+    "name_ja": "グレイシア",
+    "ability": "ja:ゆきがくれ",
+    "ability_ja": "ゆきがくれ",
+    "abilities": [
+      {
+        "key": "ja:ゆきがくれ",
+        "name_ja": "ゆきがくれ"
+      },
+      {
+        "key": "ja:アイスボディ",
+        "name_ja": "アイスボディ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n471.png",
+    "source_url": "https://yakkun.com/ch/zukan/n471",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0472:140": {
+    "name_ja": "グライオン",
+    "ability": "ja:かいりきバサミ",
+    "ability_ja": "かいりきバサミ",
+    "abilities": [
+      {
+        "key": "ja:かいりきバサミ",
+        "name_ja": "かいりきバサミ"
+      },
+      {
+        "key": "ja:すながくれ",
+        "name_ja": "すながくれ"
+      },
+      {
+        "key": "ja:ポイズンヒール",
+        "name_ja": "ポイズンヒール"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n472.png",
+    "source_url": "https://yakkun.com/ch/zukan/n472",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0473:141": {
+    "name_ja": "マンムー",
+    "ability": "ja:どんかん",
+    "ability_ja": "どんかん",
+    "abilities": [
+      {
+        "key": "ja:どんかん",
+        "name_ja": "どんかん"
+      },
+      {
+        "key": "ja:ゆきがくれ",
+        "name_ja": "ゆきがくれ"
+      },
+      {
+        "key": "ja:あついしぼう",
+        "name_ja": "あついしぼう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n473.png",
+    "source_url": "https://yakkun.com/ch/zukan/n473",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0475:142": {
+    "name_ja": "エルレイド",
+    "ability": "ja:ふくつのこころ",
+    "ability_ja": "ふくつのこころ",
+    "abilities": [
+      {
+        "key": "ja:ふくつのこころ",
+        "name_ja": "ふくつのこころ"
+      },
+      {
+        "key": "ja:きれあじ",
+        "name_ja": "きれあじ"
+      },
+      {
+        "key": "ja:せいぎのこころ",
+        "name_ja": "せいぎのこころ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n475.png",
+    "source_url": "https://yakkun.com/ch/zukan/n475",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0475:143": {
+    "name_ja": "メガエルレイド",
+    "ability": "ja:せいしんりょく",
+    "ability_ja": "せいしんりょく",
+    "abilities": [
+      {
+        "key": "ja:せいしんりょく",
+        "name_ja": "せいしんりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n475m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n475m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0478:144": {
+    "name_ja": "ユキメノコ",
+    "ability": "ja:ゆきがくれ",
+    "ability_ja": "ゆきがくれ",
+    "abilities": [
+      {
+        "key": "ja:ゆきがくれ",
+        "name_ja": "ゆきがくれ"
+      },
+      {
+        "key": "ja:のろわれボディ",
+        "name_ja": "のろわれボディ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n478.png",
+    "source_url": "https://yakkun.com/ch/zukan/n478",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0478:145": {
+    "name_ja": "メガユキメノコ",
+    "ability": "ja:ゆきふらし",
+    "ability_ja": "ゆきふらし",
+    "abilities": [
+      {
+        "key": "ja:ゆきふらし",
+        "name_ja": "ゆきふらし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n478m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n478m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0479:146": {
+    "name_ja": "ロトム",
+    "ability": "ja:ふゆう",
+    "ability_ja": "ふゆう",
+    "abilities": [
+      {
+        "key": "ja:ふゆう",
+        "name_ja": "ふゆう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n479.png",
+    "source_url": "https://yakkun.com/ch/zukan/n479",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0479:147": {
+    "name_ja": "ヒートロトム",
+    "ability": "ja:ふゆう",
+    "ability_ja": "ふゆう",
+    "abilities": [
+      {
+        "key": "ja:ふゆう",
+        "name_ja": "ふゆう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n479h.png",
+    "source_url": "https://yakkun.com/ch/zukan/n479h",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0479:148": {
+    "name_ja": "ウォッシュロトム",
+    "ability": "ja:ふゆう",
+    "ability_ja": "ふゆう",
+    "abilities": [
+      {
+        "key": "ja:ふゆう",
+        "name_ja": "ふゆう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n479w.png",
+    "source_url": "https://yakkun.com/ch/zukan/n479w",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0479:149": {
+    "name_ja": "フロストロトム",
+    "ability": "ja:ふゆう",
+    "ability_ja": "ふゆう",
+    "abilities": [
+      {
+        "key": "ja:ふゆう",
+        "name_ja": "ふゆう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n479f.png",
+    "source_url": "https://yakkun.com/ch/zukan/n479f",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0479:150": {
+    "name_ja": "スピンロトム",
+    "ability": "ja:ふゆう",
+    "ability_ja": "ふゆう",
+    "abilities": [
+      {
+        "key": "ja:ふゆう",
+        "name_ja": "ふゆう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n479s.png",
+    "source_url": "https://yakkun.com/ch/zukan/n479s",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0479:151": {
+    "name_ja": "カットロトム",
+    "ability": "ja:ふゆう",
+    "ability_ja": "ふゆう",
+    "abilities": [
+      {
+        "key": "ja:ふゆう",
+        "name_ja": "ふゆう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n479c.png",
+    "source_url": "https://yakkun.com/ch/zukan/n479c",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0497:152": {
+    "name_ja": "ジャローダ",
+    "ability": "ja:しんりょく",
+    "ability_ja": "しんりょく",
+    "abilities": [
+      {
+        "key": "ja:しんりょく",
+        "name_ja": "しんりょく"
+      },
+      {
+        "key": "ja:あまのじゃく",
+        "name_ja": "あまのじゃく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n497.png",
+    "source_url": "https://yakkun.com/ch/zukan/n497",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0500:153": {
+    "name_ja": "エンブオー",
+    "ability": "Blaze",
+    "ability_ja": "もうか",
+    "abilities": [
+      {
+        "key": "Blaze",
+        "name_ja": "もうか"
+      },
+      {
+        "key": "ja:すてみ",
+        "name_ja": "すてみ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n500.png",
+    "source_url": "https://yakkun.com/ch/zukan/n500",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0500:154": {
+    "name_ja": "メガエンブオー",
+    "ability": "ja:かたやぶり",
+    "ability_ja": "かたやぶり",
+    "abilities": [
+      {
+        "key": "ja:かたやぶり",
+        "name_ja": "かたやぶり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n500m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n500m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0503:155": {
+    "name_ja": "ダイケンキ（RFあり）",
+    "ability": "ja:げきりゅう",
+    "ability_ja": "げきりゅう",
+    "abilities": [
+      {
+        "key": "ja:げきりゅう",
+        "name_ja": "げきりゅう"
+      },
+      {
+        "key": "ja:シェルアーマー",
+        "name_ja": "シェルアーマー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n503.png",
+    "source_url": "https://yakkun.com/ch/zukan/n503",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0505:156": {
+    "name_ja": "ミルホッグ",
+    "ability": "ja:はっこう",
+    "ability_ja": "はっこう",
+    "abilities": [
+      {
+        "key": "ja:はっこう",
+        "name_ja": "はっこう"
+      },
+      {
+        "key": "ja:するどいめ",
+        "name_ja": "するどいめ"
+      },
+      {
+        "key": "ja:アナライズ",
+        "name_ja": "アナライズ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n505.png",
+    "source_url": "https://yakkun.com/ch/zukan/n505",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0510:157": {
+    "name_ja": "レパルダス",
+    "ability": "ja:じゅうなん",
+    "ability_ja": "じゅうなん",
+    "abilities": [
+      {
+        "key": "ja:じゅうなん",
+        "name_ja": "じゅうなん"
+      },
+      {
+        "key": "ja:かるわざ",
+        "name_ja": "かるわざ"
+      },
+      {
+        "key": "ja:いたずらごころ",
+        "name_ja": "いたずらごころ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n510.png",
+    "source_url": "https://yakkun.com/ch/zukan/n510",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0512:158": {
+    "name_ja": "ヤナッキー",
+    "ability": "ja:くいしんぼう",
+    "ability_ja": "くいしんぼう",
+    "abilities": [
+      {
+        "key": "ja:くいしんぼう",
+        "name_ja": "くいしんぼう"
+      },
+      {
+        "key": "ja:しんりょく",
+        "name_ja": "しんりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n512.png",
+    "source_url": "https://yakkun.com/ch/zukan/n512",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0514:159": {
+    "name_ja": "バオッキー",
+    "ability": "ja:くいしんぼう",
+    "ability_ja": "くいしんぼう",
+    "abilities": [
+      {
+        "key": "ja:くいしんぼう",
+        "name_ja": "くいしんぼう"
+      },
+      {
+        "key": "Blaze",
+        "name_ja": "もうか"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n514.png",
+    "source_url": "https://yakkun.com/ch/zukan/n514",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0516:160": {
+    "name_ja": "ヒヤッキー",
+    "ability": "ja:くいしんぼう",
+    "ability_ja": "くいしんぼう",
+    "abilities": [
+      {
+        "key": "ja:くいしんぼう",
+        "name_ja": "くいしんぼう"
+      },
+      {
+        "key": "ja:げきりゅう",
+        "name_ja": "げきりゅう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n516.png",
+    "source_url": "https://yakkun.com/ch/zukan/n516",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0518:161": {
+    "name_ja": "ムシャーナ",
+    "ability": "ja:よちむ",
+    "ability_ja": "よちむ",
+    "abilities": [
+      {
+        "key": "ja:よちむ",
+        "name_ja": "よちむ"
+      },
+      {
+        "key": "ja:シンクロ",
+        "name_ja": "シンクロ"
+      },
+      {
+        "key": "ja:テレパシー",
+        "name_ja": "テレパシー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n518.png",
+    "source_url": "https://yakkun.com/ch/zukan/n518",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0530:162": {
+    "name_ja": "ドリュウズ",
+    "ability": "ja:すなかき",
+    "ability_ja": "すなかき",
+    "abilities": [
+      {
+        "key": "ja:すなかき",
+        "name_ja": "すなかき"
+      },
+      {
+        "key": "ja:すなのちから",
+        "name_ja": "すなのちから"
+      },
+      {
+        "key": "ja:かたやぶり",
+        "name_ja": "かたやぶり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n530.png",
+    "source_url": "https://yakkun.com/ch/zukan/n530",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0530:163": {
+    "name_ja": "メガドリュウズ",
+    "ability": "ja:かんつうドリル",
+    "ability_ja": "かんつうドリル",
+    "abilities": [
+      {
+        "key": "ja:かんつうドリル",
+        "name_ja": "かんつうドリル"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n530m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n530m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0531:164": {
+    "name_ja": "タブンネ",
+    "ability": "ja:いやしのこころ",
+    "ability_ja": "いやしのこころ",
+    "abilities": [
+      {
+        "key": "ja:いやしのこころ",
+        "name_ja": "いやしのこころ"
+      },
+      {
+        "key": "Regenerator",
+        "name_ja": "さいせいりょく"
+      },
+      {
+        "key": "ja:ぶきよう",
+        "name_ja": "ぶきよう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n531.png",
+    "source_url": "https://yakkun.com/ch/zukan/n531",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0531:165": {
+    "name_ja": "メガタブンネ",
+    "ability": "ja:いやしのこころ",
+    "ability_ja": "いやしのこころ",
+    "abilities": [
+      {
+        "key": "ja:いやしのこころ",
+        "name_ja": "いやしのこころ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n531m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n531m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0534:166": {
+    "name_ja": "ローブシン",
+    "ability": "ja:こんじょう",
+    "ability_ja": "こんじょう",
+    "abilities": [
+      {
+        "key": "ja:こんじょう",
+        "name_ja": "こんじょう"
+      },
+      {
+        "key": "ja:ちからずく",
+        "name_ja": "ちからずく"
+      },
+      {
+        "key": "ja:てつのこぶし",
+        "name_ja": "てつのこぶし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n534.png",
+    "source_url": "https://yakkun.com/ch/zukan/n534",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0545:167": {
+    "name_ja": "ペンドラー",
+    "ability": "ja:どくのトゲ",
+    "ability_ja": "どくのトゲ",
+    "abilities": [
+      {
+        "key": "ja:どくのトゲ",
+        "name_ja": "どくのトゲ"
+      },
+      {
+        "key": "ja:むしのしらせ",
+        "name_ja": "むしのしらせ"
+      },
+      {
+        "key": "ja:かそく",
+        "name_ja": "かそく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n545.png",
+    "source_url": "https://yakkun.com/ch/zukan/n545",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0545:168": {
+    "name_ja": "メガペンドラー",
+    "ability": "ja:シェルアーマー",
+    "ability_ja": "シェルアーマー",
+    "abilities": [
+      {
+        "key": "ja:シェルアーマー",
+        "name_ja": "シェルアーマー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n545m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n545m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0547:169": {
+    "name_ja": "エルフーン",
+    "ability": "ja:いたずらごころ",
+    "ability_ja": "いたずらごころ",
+    "abilities": [
+      {
+        "key": "ja:いたずらごころ",
+        "name_ja": "いたずらごころ"
+      },
+      {
+        "key": "ja:すりぬけ",
+        "name_ja": "すりぬけ"
+      },
+      {
+        "key": "ja:ようりょくそ",
+        "name_ja": "ようりょくそ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n547.png",
+    "source_url": "https://yakkun.com/ch/zukan/n547",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0553:170": {
+    "name_ja": "ワルビアル",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:じしんかじょう",
+        "name_ja": "じしんかじょう"
+      },
+      {
+        "key": "ja:いかりのつぼ",
+        "name_ja": "いかりのつぼ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n553.png",
+    "source_url": "https://yakkun.com/ch/zukan/n553",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0560:171": {
+    "name_ja": "ズルズキン",
+    "ability": "ja:だっぴ",
+    "ability_ja": "だっぴ",
+    "abilities": [
+      {
+        "key": "ja:だっぴ",
+        "name_ja": "だっぴ"
+      },
+      {
+        "key": "ja:じしんかじょう",
+        "name_ja": "じしんかじょう"
+      },
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n560.png",
+    "source_url": "https://yakkun.com/ch/zukan/n560",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0560:172": {
+    "name_ja": "メガズルズキン",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n560m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n560m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0563:173": {
+    "name_ja": "デスカーン",
+    "ability": "ja:ミイラ",
+    "ability_ja": "ミイラ",
+    "abilities": [
+      {
+        "key": "ja:ミイラ",
+        "name_ja": "ミイラ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n563.png",
+    "source_url": "https://yakkun.com/ch/zukan/n563",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0569:174": {
+    "name_ja": "ダストダス",
+    "ability": "ja:あくしゅう",
+    "ability_ja": "あくしゅう",
+    "abilities": [
+      {
+        "key": "ja:あくしゅう",
+        "name_ja": "あくしゅう"
+      },
+      {
+        "key": "ja:くだけるよろい",
+        "name_ja": "くだけるよろい"
+      },
+      {
+        "key": "ja:ゆうばく",
+        "name_ja": "ゆうばく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n569.png",
+    "source_url": "https://yakkun.com/ch/zukan/n569",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0571:175": {
+    "name_ja": "ゾロアーク（RFあり）",
+    "ability": "ja:イリュージョン",
+    "ability_ja": "イリュージョン",
+    "abilities": [
+      {
+        "key": "ja:イリュージョン",
+        "name_ja": "イリュージョン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n571.png",
+    "source_url": "https://yakkun.com/ch/zukan/n571",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0579:176": {
+    "name_ja": "ランクルス",
+    "ability": "ja:ぼうじん",
+    "ability_ja": "ぼうじん",
+    "abilities": [
+      {
+        "key": "ja:ぼうじん",
+        "name_ja": "ぼうじん"
+      },
+      {
+        "key": "ja:マジックガード",
+        "name_ja": "マジックガード"
+      },
+      {
+        "key": "Regenerator",
+        "name_ja": "さいせいりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n579.png",
+    "source_url": "https://yakkun.com/ch/zukan/n579",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0584:177": {
+    "name_ja": "バイバニラ",
+    "ability": "ja:アイスボディ",
+    "ability_ja": "アイスボディ",
+    "abilities": [
+      {
+        "key": "ja:アイスボディ",
+        "name_ja": "アイスボディ"
+      },
+      {
+        "key": "ja:ゆきふらし",
+        "name_ja": "ゆきふらし"
+      },
+      {
+        "key": "ja:くだけるよろい",
+        "name_ja": "くだけるよろい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n584.png",
+    "source_url": "https://yakkun.com/ch/zukan/n584",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0587:178": {
+    "name_ja": "エモンガ",
+    "ability": "Static",
+    "ability_ja": "せいでんき",
+    "abilities": [
+      {
+        "key": "Static",
+        "name_ja": "せいでんき"
+      },
+      {
+        "key": "ja:でんきエンジン",
+        "name_ja": "でんきエンジン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n587.png",
+    "source_url": "https://yakkun.com/ch/zukan/n587",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0604:179": {
+    "name_ja": "シビルドン",
+    "ability": "ja:ふゆう",
+    "ability_ja": "ふゆう",
+    "abilities": [
+      {
+        "key": "ja:ふゆう",
+        "name_ja": "ふゆう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n604.png",
+    "source_url": "https://yakkun.com/ch/zukan/n604",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0604:180": {
+    "name_ja": "メガシビルドン",
+    "ability": "ja:うなぎのぼり",
+    "ability_ja": "うなぎのぼり",
+    "abilities": [
+      {
+        "key": "ja:うなぎのぼり",
+        "name_ja": "うなぎのぼり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n604m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n604m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0609:181": {
+    "name_ja": "シャンデラ",
+    "ability": "ja:もらいび",
+    "ability_ja": "もらいび",
+    "abilities": [
+      {
+        "key": "ja:もらいび",
+        "name_ja": "もらいび"
+      },
+      {
+        "key": "ja:ほのおのからだ",
+        "name_ja": "ほのおのからだ"
+      },
+      {
+        "key": "ja:すりぬけ",
+        "name_ja": "すりぬけ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n609.png",
+    "source_url": "https://yakkun.com/ch/zukan/n609",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0609:182": {
+    "name_ja": "メガシャンデラ",
+    "ability": "ja:すりぬけ",
+    "ability_ja": "すりぬけ",
+    "abilities": [
+      {
+        "key": "ja:すりぬけ",
+        "name_ja": "すりぬけ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n609m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n609m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0614:183": {
+    "name_ja": "ツンベアー",
+    "ability": "ja:ゆきがくれ",
+    "ability_ja": "ゆきがくれ",
+    "abilities": [
+      {
+        "key": "ja:ゆきがくれ",
+        "name_ja": "ゆきがくれ"
+      },
+      {
+        "key": "ja:ゆきかき",
+        "name_ja": "ゆきかき"
+      },
+      {
+        "key": "ja:すいすい",
+        "name_ja": "すいすい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n614.png",
+    "source_url": "https://yakkun.com/ch/zukan/n614",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0618:184": {
+    "name_ja": "マッギョ（RFあり）",
+    "ability": "Static",
+    "ability_ja": "せいでんき",
+    "abilities": [
+      {
+        "key": "Static",
+        "name_ja": "せいでんき"
+      },
+      {
+        "key": "ja:じゅうなん",
+        "name_ja": "じゅうなん"
+      },
+      {
+        "key": "ja:すながくれ",
+        "name_ja": "すながくれ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n618.png",
+    "source_url": "https://yakkun.com/ch/zukan/n618",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0623:185": {
+    "name_ja": "ゴルーグ",
+    "ability": "ja:てつのこぶし",
+    "ability_ja": "てつのこぶし",
+    "abilities": [
+      {
+        "key": "ja:てつのこぶし",
+        "name_ja": "てつのこぶし"
+      },
+      {
+        "key": "ja:ぶきよう",
+        "name_ja": "ぶきよう"
+      },
+      {
+        "key": "No Guard",
+        "name_ja": "ノーガード"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n623.png",
+    "source_url": "https://yakkun.com/ch/zukan/n623",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0623:186": {
+    "name_ja": "メガゴルーグ",
+    "ability": "Unseen Fist",
+    "ability_ja": "ふかしのこぶし",
+    "abilities": [
+      {
+        "key": "Unseen Fist",
+        "name_ja": "ふかしのこぶし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n623m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n623m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0635:187": {
+    "name_ja": "サザンドラ",
+    "ability": "ja:ふゆう",
+    "ability_ja": "ふゆう",
+    "abilities": [
+      {
+        "key": "ja:ふゆう",
+        "name_ja": "ふゆう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n635.png",
+    "source_url": "https://yakkun.com/ch/zukan/n635",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0637:188": {
+    "name_ja": "ウルガモス",
+    "ability": "ja:ほのおのからだ",
+    "ability_ja": "ほのおのからだ",
+    "abilities": [
+      {
+        "key": "ja:ほのおのからだ",
+        "name_ja": "ほのおのからだ"
+      },
+      {
+        "key": "ja:むしのしらせ",
+        "name_ja": "むしのしらせ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n637.png",
+    "source_url": "https://yakkun.com/ch/zukan/n637",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0652:189": {
+    "name_ja": "ブリガロン",
+    "ability": "ja:しんりょく",
+    "ability_ja": "しんりょく",
+    "abilities": [
+      {
+        "key": "ja:しんりょく",
+        "name_ja": "しんりょく"
+      },
+      {
+        "key": "ja:ぼうだん",
+        "name_ja": "ぼうだん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n652.png",
+    "source_url": "https://yakkun.com/ch/zukan/n652",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0652:190": {
+    "name_ja": "メガブリガロン",
+    "ability": "ja:ぼうだん",
+    "ability_ja": "ぼうだん",
+    "abilities": [
+      {
+        "key": "ja:ぼうだん",
+        "name_ja": "ぼうだん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n652m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n652m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0655:191": {
+    "name_ja": "マフォクシー",
+    "ability": "Blaze",
+    "ability_ja": "もうか",
+    "abilities": [
+      {
+        "key": "Blaze",
+        "name_ja": "もうか"
+      },
+      {
+        "key": "ja:マジシャン",
+        "name_ja": "マジシャン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n655.png",
+    "source_url": "https://yakkun.com/ch/zukan/n655",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0655:192": {
+    "name_ja": "メガマフォクシー",
+    "ability": "ja:ふゆう",
+    "ability_ja": "ふゆう",
+    "abilities": [
+      {
+        "key": "ja:ふゆう",
+        "name_ja": "ふゆう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n655m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n655m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0658:193": {
+    "name_ja": "ゲッコウガ",
+    "ability": "ja:げきりゅう",
+    "ability_ja": "げきりゅう",
+    "abilities": [
+      {
+        "key": "ja:げきりゅう",
+        "name_ja": "げきりゅう"
+      },
+      {
+        "key": "ja:へんげんじざい",
+        "name_ja": "へんげんじざい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n658.png",
+    "source_url": "https://yakkun.com/ch/zukan/n658",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0658:194": {
+    "name_ja": "メガゲッコウガ",
+    "ability": "ja:へんげんじざい",
+    "ability_ja": "へんげんじざい",
+    "abilities": [
+      {
+        "key": "ja:へんげんじざい",
+        "name_ja": "へんげんじざい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n658m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n658m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0660:195": {
+    "name_ja": "ホルード",
+    "ability": "ja:ものひろい",
+    "ability_ja": "ものひろい",
+    "abilities": [
+      {
+        "key": "ja:ものひろい",
+        "name_ja": "ものひろい"
+      },
+      {
+        "key": "ja:ほおぶくろ",
+        "name_ja": "ほおぶくろ"
+      },
+      {
+        "key": "Huge Power",
+        "name_ja": "ちからもち"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n660.png",
+    "source_url": "https://yakkun.com/ch/zukan/n660",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0663:196": {
+    "name_ja": "ファイアロー",
+    "ability": "ja:ほのおのからだ",
+    "ability_ja": "ほのおのからだ",
+    "abilities": [
+      {
+        "key": "ja:ほのおのからだ",
+        "name_ja": "ほのおのからだ"
+      },
+      {
+        "key": "ja:はやてのつばさ",
+        "name_ja": "はやてのつばさ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n663.png",
+    "source_url": "https://yakkun.com/ch/zukan/n663",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0666:197": {
+    "name_ja": "ビビヨン",
+    "ability": "ja:りんぷん",
+    "ability_ja": "りんぷん",
+    "abilities": [
+      {
+        "key": "ja:りんぷん",
+        "name_ja": "りんぷん"
+      },
+      {
+        "key": "ja:ふくがん",
+        "name_ja": "ふくがん"
+      },
+      {
+        "key": "ja:フレンドガード",
+        "name_ja": "フレンドガード"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n666.png",
+    "source_url": "https://yakkun.com/ch/zukan/n666",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0668:198": {
+    "name_ja": "カエンジシ",
+    "ability": "ja:とうそうしん",
+    "ability_ja": "とうそうしん",
+    "abilities": [
+      {
+        "key": "ja:とうそうしん",
+        "name_ja": "とうそうしん"
+      },
+      {
+        "key": "ja:きんちょうかん",
+        "name_ja": "きんちょうかん"
+      },
+      {
+        "key": "ja:じしんかじょう",
+        "name_ja": "じしんかじょう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n668.png",
+    "source_url": "https://yakkun.com/ch/zukan/n668",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0668:199": {
+    "name_ja": "メガカエンジシ",
+    "ability": "ja:ほのおのたてがみ",
+    "ability_ja": "ほのおのたてがみ",
+    "abilities": [
+      {
+        "key": "ja:ほのおのたてがみ",
+        "name_ja": "ほのおのたてがみ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n668m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n668m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0671:200": {
+    "name_ja": "フラージェス",
+    "ability": "ja:フラワーベール",
+    "ability_ja": "フラワーベール",
+    "abilities": [
+      {
+        "key": "ja:フラワーベール",
+        "name_ja": "フラワーベール"
+      },
+      {
+        "key": "ja:きょうせい",
+        "name_ja": "きょうせい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n671.png",
+    "source_url": "https://yakkun.com/ch/zukan/n671",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0675:201": {
+    "name_ja": "ゴロンダ",
+    "ability": "ja:てつのこぶし",
+    "ability_ja": "てつのこぶし",
+    "abilities": [
+      {
+        "key": "ja:てつのこぶし",
+        "name_ja": "てつのこぶし"
+      },
+      {
+        "key": "ja:かたやぶり",
+        "name_ja": "かたやぶり"
+      },
+      {
+        "key": "ja:きもったま",
+        "name_ja": "きもったま"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n675.png",
+    "source_url": "https://yakkun.com/ch/zukan/n675",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0676:202": {
+    "name_ja": "トリミアン",
+    "ability": "ja:ファーコート",
+    "ability_ja": "ファーコート",
+    "abilities": [
+      {
+        "key": "ja:ファーコート",
+        "name_ja": "ファーコート"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n676.png",
+    "source_url": "https://yakkun.com/ch/zukan/n676",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0678:203": {
+    "name_ja": "ニャオニクス♂",
+    "ability": "ja:するどいめ",
+    "ability_ja": "するどいめ",
+    "abilities": [
+      {
+        "key": "ja:するどいめ",
+        "name_ja": "するどいめ"
+      },
+      {
+        "key": "ja:すりぬけ",
+        "name_ja": "すりぬけ"
+      },
+      {
+        "key": "ja:いたずらごころ",
+        "name_ja": "いたずらごころ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n678.png",
+    "source_url": "https://yakkun.com/ch/zukan/n678",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0678:204": {
+    "name_ja": "ニャオニクス♀",
+    "ability": "ja:するどいめ",
+    "ability_ja": "するどいめ",
+    "abilities": [
+      {
+        "key": "ja:するどいめ",
+        "name_ja": "するどいめ"
+      },
+      {
+        "key": "ja:すりぬけ",
+        "name_ja": "すりぬけ"
+      },
+      {
+        "key": "ja:かちき",
+        "name_ja": "かちき"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n678f.png",
+    "source_url": "https://yakkun.com/ch/zukan/n678f",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0678:205": {
+    "name_ja": "メガニャオニクス♂",
+    "ability": "Trace",
+    "ability_ja": "トレース",
+    "abilities": [
+      {
+        "key": "Trace",
+        "name_ja": "トレース"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n678m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n678m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0678:206": {
+    "name_ja": "メガニャオニクス♀",
+    "ability": "Trace",
+    "ability_ja": "トレース",
+    "abilities": [
+      {
+        "key": "Trace",
+        "name_ja": "トレース"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n678fm.png",
+    "source_url": "https://yakkun.com/ch/zukan/n678fm",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0681:207": {
+    "name_ja": "ギルガルド(シールド)",
+    "ability": "Stance Change",
+    "ability_ja": "バトルスイッチ",
+    "abilities": [
+      {
+        "key": "Stance Change",
+        "name_ja": "バトルスイッチ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n681.png",
+    "source_url": "https://yakkun.com/ch/zukan/n681",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0681:208": {
+    "name_ja": "ギルガルド(ブレード)",
+    "ability": "Stance Change",
+    "ability_ja": "バトルスイッチ",
+    "abilities": [
+      {
+        "key": "Stance Change",
+        "name_ja": "バトルスイッチ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n681b.png",
+    "source_url": "https://yakkun.com/ch/zukan/n681b",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0683:209": {
+    "name_ja": "フレフワン",
+    "ability": "ja:いやしのこころ",
+    "ability_ja": "いやしのこころ",
+    "abilities": [
+      {
+        "key": "ja:いやしのこころ",
+        "name_ja": "いやしのこころ"
+      },
+      {
+        "key": "ja:アロマベール",
+        "name_ja": "アロマベール"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n683.png",
+    "source_url": "https://yakkun.com/ch/zukan/n683",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0685:210": {
+    "name_ja": "ペロリーム",
+    "ability": "ja:スイートベール",
+    "ability_ja": "スイートベール",
+    "abilities": [
+      {
+        "key": "ja:スイートベール",
+        "name_ja": "スイートベール"
+      },
+      {
+        "key": "ja:かるわざ",
+        "name_ja": "かるわざ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n685.png",
+    "source_url": "https://yakkun.com/ch/zukan/n685",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0687:211": {
+    "name_ja": "カラマネロ",
+    "ability": "ja:あまのじゃく",
+    "ability_ja": "あまのじゃく",
+    "abilities": [
+      {
+        "key": "ja:あまのじゃく",
+        "name_ja": "あまのじゃく"
+      },
+      {
+        "key": "ja:きゅうばん",
+        "name_ja": "きゅうばん"
+      },
+      {
+        "key": "ja:すりぬけ",
+        "name_ja": "すりぬけ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n687.png",
+    "source_url": "https://yakkun.com/ch/zukan/n687",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0687:212": {
+    "name_ja": "メガカラマネロ",
+    "ability": "ja:あまのじゃく",
+    "ability_ja": "あまのじゃく",
+    "abilities": [
+      {
+        "key": "ja:あまのじゃく",
+        "name_ja": "あまのじゃく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n687m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n687m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0689:213": {
+    "name_ja": "ガメノデス",
+    "ability": "Tough Claws",
+    "ability_ja": "かたいツメ",
+    "abilities": [
+      {
+        "key": "Tough Claws",
+        "name_ja": "かたいツメ"
+      },
+      {
+        "key": "ja:スナイパー",
+        "name_ja": "スナイパー"
+      },
+      {
+        "key": "ja:わるいてぐせ",
+        "name_ja": "わるいてぐせ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n689.png",
+    "source_url": "https://yakkun.com/ch/zukan/n689",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0689:214": {
+    "name_ja": "メガガメノデス",
+    "ability": "Tough Claws",
+    "ability_ja": "かたいツメ",
+    "abilities": [
+      {
+        "key": "Tough Claws",
+        "name_ja": "かたいツメ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n689m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n689m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0691:215": {
+    "name_ja": "ドラミドロ",
+    "ability": "ja:どくのトゲ",
+    "ability_ja": "どくのトゲ",
+    "abilities": [
+      {
+        "key": "ja:どくのトゲ",
+        "name_ja": "どくのトゲ"
+      },
+      {
+        "key": "ja:どくしゅ",
+        "name_ja": "どくしゅ"
+      },
+      {
+        "key": "ja:てきおうりょく",
+        "name_ja": "てきおうりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n691.png",
+    "source_url": "https://yakkun.com/ch/zukan/n691",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0691:216": {
+    "name_ja": "メガドラミドロ",
+    "ability": "Regenerator",
+    "ability_ja": "さいせいりょく",
+    "abilities": [
+      {
+        "key": "Regenerator",
+        "name_ja": "さいせいりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n691m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n691m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0693:217": {
+    "name_ja": "ブロスター",
+    "ability": "ja:メガランチャー",
+    "ability_ja": "メガランチャー",
+    "abilities": [
+      {
+        "key": "ja:メガランチャー",
+        "name_ja": "メガランチャー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n693.png",
+    "source_url": "https://yakkun.com/ch/zukan/n693",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0695:218": {
+    "name_ja": "エレザード",
+    "ability": "ja:かんそうはだ",
+    "ability_ja": "かんそうはだ",
+    "abilities": [
+      {
+        "key": "ja:かんそうはだ",
+        "name_ja": "かんそうはだ"
+      },
+      {
+        "key": "ja:すながくれ",
+        "name_ja": "すながくれ"
+      },
+      {
+        "key": "ja:サンパワー",
+        "name_ja": "サンパワー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n695.png",
+    "source_url": "https://yakkun.com/ch/zukan/n695",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0697:219": {
+    "name_ja": "ガチゴラス",
+    "ability": "ja:がんじょうあご",
+    "ability_ja": "がんじょうあご",
+    "abilities": [
+      {
+        "key": "ja:がんじょうあご",
+        "name_ja": "がんじょうあご"
+      },
+      {
+        "key": "ja:いしあたま",
+        "name_ja": "いしあたま"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n697.png",
+    "source_url": "https://yakkun.com/ch/zukan/n697",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0699:220": {
+    "name_ja": "アマルルガ",
+    "ability": "Refrigerate",
+    "ability_ja": "フリーズスキン",
+    "abilities": [
+      {
+        "key": "Refrigerate",
+        "name_ja": "フリーズスキン"
+      },
+      {
+        "key": "ja:ゆきふらし",
+        "name_ja": "ゆきふらし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n699.png",
+    "source_url": "https://yakkun.com/ch/zukan/n699",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0700:221": {
+    "name_ja": "ニンフィア",
+    "ability": "ja:メロメロボディ",
+    "ability_ja": "メロメロボディ",
+    "abilities": [
+      {
+        "key": "ja:メロメロボディ",
+        "name_ja": "メロメロボディ"
+      },
+      {
+        "key": "Pixilate",
+        "name_ja": "フェアリースキン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n700.png",
+    "source_url": "https://yakkun.com/ch/zukan/n700",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0701:222": {
+    "name_ja": "ルチャブル",
+    "ability": "ja:じゅうなん",
+    "ability_ja": "じゅうなん",
+    "abilities": [
+      {
+        "key": "ja:じゅうなん",
+        "name_ja": "じゅうなん"
+      },
+      {
+        "key": "ja:かるわざ",
+        "name_ja": "かるわざ"
+      },
+      {
+        "key": "ja:かたやぶり",
+        "name_ja": "かたやぶり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n701.png",
+    "source_url": "https://yakkun.com/ch/zukan/n701",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0701:223": {
+    "name_ja": "メガルチャブル",
+    "ability": "No Guard",
+    "ability_ja": "ノーガード",
+    "abilities": [
+      {
+        "key": "No Guard",
+        "name_ja": "ノーガード"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n701m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n701m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0702:224": {
+    "name_ja": "デデンネ",
+    "ability": "ja:ほおぶくろ",
+    "ability_ja": "ほおぶくろ",
+    "abilities": [
+      {
+        "key": "ja:ほおぶくろ",
+        "name_ja": "ほおぶくろ"
+      },
+      {
+        "key": "ja:ものひろい",
+        "name_ja": "ものひろい"
+      },
+      {
+        "key": "ja:プラス",
+        "name_ja": "プラス"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n702.png",
+    "source_url": "https://yakkun.com/ch/zukan/n702",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0706:225": {
+    "name_ja": "ヌメルゴン（RFあり）",
+    "ability": "ja:そうしょく",
+    "ability_ja": "そうしょく",
+    "abilities": [
+      {
+        "key": "ja:そうしょく",
+        "name_ja": "そうしょく"
+      },
+      {
+        "key": "ja:うるおいボディ",
+        "name_ja": "うるおいボディ"
+      },
+      {
+        "key": "ja:ぬめぬめ",
+        "name_ja": "ぬめぬめ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n706.png",
+    "source_url": "https://yakkun.com/ch/zukan/n706",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0707:226": {
+    "name_ja": "クレッフィ",
+    "ability": "ja:いたずらごころ",
+    "ability_ja": "いたずらごころ",
+    "abilities": [
+      {
+        "key": "ja:いたずらごころ",
+        "name_ja": "いたずらごころ"
+      },
+      {
+        "key": "ja:マジシャン",
+        "name_ja": "マジシャン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n707.png",
+    "source_url": "https://yakkun.com/ch/zukan/n707",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0709:227": {
+    "name_ja": "オーロット",
+    "ability": "ja:しぜんかいふく",
+    "ability_ja": "しぜんかいふく",
+    "abilities": [
+      {
+        "key": "ja:しぜんかいふく",
+        "name_ja": "しぜんかいふく"
+      },
+      {
+        "key": "ja:おみとおし",
+        "name_ja": "おみとおし"
+      },
+      {
+        "key": "ja:しゅうかく",
+        "name_ja": "しゅうかく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n709.png",
+    "source_url": "https://yakkun.com/ch/zukan/n709",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0711:228": {
+    "name_ja": "パンプジン(中玉)",
+    "ability": "ja:ものひろい",
+    "ability_ja": "ものひろい",
+    "abilities": [
+      {
+        "key": "ja:ものひろい",
+        "name_ja": "ものひろい"
+      },
+      {
+        "key": "ja:おみとおし",
+        "name_ja": "おみとおし"
+      },
+      {
+        "key": "ja:ふみん",
+        "name_ja": "ふみん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n711.png",
+    "source_url": "https://yakkun.com/ch/zukan/n711",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0711:229": {
+    "name_ja": "パンプジン(小玉)",
+    "ability": "ja:ものひろい",
+    "ability_ja": "ものひろい",
+    "abilities": [
+      {
+        "key": "ja:ものひろい",
+        "name_ja": "ものひろい"
+      },
+      {
+        "key": "ja:おみとおし",
+        "name_ja": "おみとおし"
+      },
+      {
+        "key": "ja:ふみん",
+        "name_ja": "ふみん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n711s.png",
+    "source_url": "https://yakkun.com/ch/zukan/n711s",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0711:230": {
+    "name_ja": "パンプジン(大玉)",
+    "ability": "ja:ものひろい",
+    "ability_ja": "ものひろい",
+    "abilities": [
+      {
+        "key": "ja:ものひろい",
+        "name_ja": "ものひろい"
+      },
+      {
+        "key": "ja:おみとおし",
+        "name_ja": "おみとおし"
+      },
+      {
+        "key": "ja:ふみん",
+        "name_ja": "ふみん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n711l.png",
+    "source_url": "https://yakkun.com/ch/zukan/n711l",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0711:231": {
+    "name_ja": "パンプジン(ギガ玉)",
+    "ability": "ja:ものひろい",
+    "ability_ja": "ものひろい",
+    "abilities": [
+      {
+        "key": "ja:ものひろい",
+        "name_ja": "ものひろい"
+      },
+      {
+        "key": "ja:おみとおし",
+        "name_ja": "おみとおし"
+      },
+      {
+        "key": "ja:ふみん",
+        "name_ja": "ふみん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n711k.png",
+    "source_url": "https://yakkun.com/ch/zukan/n711k",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0713:232": {
+    "name_ja": "クレベース（RFあり）",
+    "ability": "ja:マイペース",
+    "ability_ja": "マイペース",
+    "abilities": [
+      {
+        "key": "ja:マイペース",
+        "name_ja": "マイペース"
+      },
+      {
+        "key": "ja:アイスボディ",
+        "name_ja": "アイスボディ"
+      },
+      {
+        "key": "ja:がんじょう",
+        "name_ja": "がんじょう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n713.png",
+    "source_url": "https://yakkun.com/ch/zukan/n713",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0715:233": {
+    "name_ja": "オンバーン",
+    "ability": "ja:おみとおし",
+    "ability_ja": "おみとおし",
+    "abilities": [
+      {
+        "key": "ja:おみとおし",
+        "name_ja": "おみとおし"
+      },
+      {
+        "key": "ja:すりぬけ",
+        "name_ja": "すりぬけ"
+      },
+      {
+        "key": "ja:テレパシー",
+        "name_ja": "テレパシー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n715.png",
+    "source_url": "https://yakkun.com/ch/zukan/n715",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0026:234": {
+    "name_ja": "Aライチュウ",
+    "ability": "ja:サーフテール",
+    "ability_ja": "サーフテール",
+    "abilities": [
+      {
+        "key": "ja:サーフテール",
+        "name_ja": "サーフテール"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n26a.png",
+    "source_url": "https://yakkun.com/ch/zukan/n26a",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0038:235": {
+    "name_ja": "Aキュウコン",
+    "ability": "ja:ゆきがくれ",
+    "ability_ja": "ゆきがくれ",
+    "abilities": [
+      {
+        "key": "ja:ゆきがくれ",
+        "name_ja": "ゆきがくれ"
+      },
+      {
+        "key": "ja:ゆきふらし",
+        "name_ja": "ゆきふらし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n38a.png",
+    "source_url": "https://yakkun.com/ch/zukan/n38a",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0724:236": {
+    "name_ja": "ジュナイパー（RFあり）",
+    "ability": "ja:しんりょく",
+    "ability_ja": "しんりょく",
+    "abilities": [
+      {
+        "key": "ja:しんりょく",
+        "name_ja": "しんりょく"
+      },
+      {
+        "key": "ja:えんかく",
+        "name_ja": "えんかく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n724.png",
+    "source_url": "https://yakkun.com/ch/zukan/n724",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0727:237": {
+    "name_ja": "ガオガエン",
+    "ability": "Blaze",
+    "ability_ja": "もうか",
+    "abilities": [
+      {
+        "key": "Blaze",
+        "name_ja": "もうか"
+      },
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n727.png",
+    "source_url": "https://yakkun.com/ch/zukan/n727",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0730:238": {
+    "name_ja": "アシレーヌ",
+    "ability": "ja:げきりゅう",
+    "ability_ja": "げきりゅう",
+    "abilities": [
+      {
+        "key": "ja:げきりゅう",
+        "name_ja": "げきりゅう"
+      },
+      {
+        "key": "ja:うるおいボイス",
+        "name_ja": "うるおいボイス"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n730.png",
+    "source_url": "https://yakkun.com/ch/zukan/n730",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0733:239": {
+    "name_ja": "ドデカバシ",
+    "ability": "ja:するどいめ",
+    "ability_ja": "するどいめ",
+    "abilities": [
+      {
+        "key": "ja:するどいめ",
+        "name_ja": "するどいめ"
+      },
+      {
+        "key": "ja:スキルリンク",
+        "name_ja": "スキルリンク"
+      },
+      {
+        "key": "ja:ちからずく",
+        "name_ja": "ちからずく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n733.png",
+    "source_url": "https://yakkun.com/ch/zukan/n733",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0740:240": {
+    "name_ja": "ケケンカニ",
+    "ability": "ja:かいりきバサミ",
+    "ability_ja": "かいりきバサミ",
+    "abilities": [
+      {
+        "key": "ja:かいりきバサミ",
+        "name_ja": "かいりきバサミ"
+      },
+      {
+        "key": "ja:てつのこぶし",
+        "name_ja": "てつのこぶし"
+      },
+      {
+        "key": "ja:いかりのつぼ",
+        "name_ja": "いかりのつぼ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n740.png",
+    "source_url": "https://yakkun.com/ch/zukan/n740",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0740:241": {
+    "name_ja": "メガケケンカニ",
+    "ability": "ja:てつのこぶし",
+    "ability_ja": "てつのこぶし",
+    "abilities": [
+      {
+        "key": "ja:てつのこぶし",
+        "name_ja": "てつのこぶし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n740m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n740m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0745:242": {
+    "name_ja": "ルガルガン(真昼)",
+    "ability": "ja:するどいめ",
+    "ability_ja": "するどいめ",
+    "abilities": [
+      {
+        "key": "ja:するどいめ",
+        "name_ja": "するどいめ"
+      },
+      {
+        "key": "ja:すなかき",
+        "name_ja": "すなかき"
+      },
+      {
+        "key": "ja:ふくつのこころ",
+        "name_ja": "ふくつのこころ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n745.png",
+    "source_url": "https://yakkun.com/ch/zukan/n745",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0745:243": {
+    "name_ja": "ルガルガン(真夜中)",
+    "ability": "ja:するどいめ",
+    "ability_ja": "するどいめ",
+    "abilities": [
+      {
+        "key": "ja:するどいめ",
+        "name_ja": "するどいめ"
+      },
+      {
+        "key": "ja:やるき",
+        "name_ja": "やるき"
+      },
+      {
+        "key": "No Guard",
+        "name_ja": "ノーガード"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n745f.png",
+    "source_url": "https://yakkun.com/ch/zukan/n745f",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0745:244": {
+    "name_ja": "ルガルガン(黄昏)",
+    "ability": "Tough Claws",
+    "ability_ja": "かたいツメ",
+    "abilities": [
+      {
+        "key": "Tough Claws",
+        "name_ja": "かたいツメ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n745d.png",
+    "source_url": "https://yakkun.com/ch/zukan/n745d",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0748:245": {
+    "name_ja": "ドヒドイデ",
+    "ability": "ja:ひとでなし",
+    "ability_ja": "ひとでなし",
+    "abilities": [
+      {
+        "key": "ja:ひとでなし",
+        "name_ja": "ひとでなし"
+      },
+      {
+        "key": "ja:じゅうなん",
+        "name_ja": "じゅうなん"
+      },
+      {
+        "key": "Regenerator",
+        "name_ja": "さいせいりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n748.png",
+    "source_url": "https://yakkun.com/ch/zukan/n748",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0750:246": {
+    "name_ja": "バンバドロ",
+    "ability": "ja:マイペース",
+    "ability_ja": "マイペース",
+    "abilities": [
+      {
+        "key": "ja:マイペース",
+        "name_ja": "マイペース"
+      },
+      {
+        "key": "ja:じきゅうりょく",
+        "name_ja": "じきゅうりょく"
+      },
+      {
+        "key": "ja:せいしんりょく",
+        "name_ja": "せいしんりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n750.png",
+    "source_url": "https://yakkun.com/ch/zukan/n750",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0752:247": {
+    "name_ja": "オニシズクモ",
+    "ability": "ja:すいほう",
+    "ability_ja": "すいほう",
+    "abilities": [
+      {
+        "key": "ja:すいほう",
+        "name_ja": "すいほう"
+      },
+      {
+        "key": "ja:ちょすい",
+        "name_ja": "ちょすい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n752.png",
+    "source_url": "https://yakkun.com/ch/zukan/n752",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0758:248": {
+    "name_ja": "エンニュート",
+    "ability": "ja:ふしょく",
+    "ability_ja": "ふしょく",
+    "abilities": [
+      {
+        "key": "ja:ふしょく",
+        "name_ja": "ふしょく"
+      },
+      {
+        "key": "ja:どんかん",
+        "name_ja": "どんかん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n758.png",
+    "source_url": "https://yakkun.com/ch/zukan/n758",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0763:249": {
+    "name_ja": "アマージョ",
+    "ability": "ja:リーフガード",
+    "ability_ja": "リーフガード",
+    "abilities": [
+      {
+        "key": "ja:リーフガード",
+        "name_ja": "リーフガード"
+      },
+      {
+        "key": "ja:じょおうのいげん",
+        "name_ja": "じょおうのいげん"
+      },
+      {
+        "key": "ja:スイートベール",
+        "name_ja": "スイートベール"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n763.png",
+    "source_url": "https://yakkun.com/ch/zukan/n763",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0765:250": {
+    "name_ja": "ヤレユータン",
+    "ability": "ja:せいしんりょく",
+    "ability_ja": "せいしんりょく",
+    "abilities": [
+      {
+        "key": "ja:せいしんりょく",
+        "name_ja": "せいしんりょく"
+      },
+      {
+        "key": "ja:テレパシー",
+        "name_ja": "テレパシー"
+      },
+      {
+        "key": "ja:きょうせい",
+        "name_ja": "きょうせい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n765.png",
+    "source_url": "https://yakkun.com/ch/zukan/n765",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0766:251": {
+    "name_ja": "ナゲツケサル",
+    "ability": "ja:レシーバー",
+    "ability_ja": "レシーバー",
+    "abilities": [
+      {
+        "key": "ja:レシーバー",
+        "name_ja": "レシーバー"
+      },
+      {
+        "key": "ja:まけんき",
+        "name_ja": "まけんき"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n766.png",
+    "source_url": "https://yakkun.com/ch/zukan/n766",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0778:252": {
+    "name_ja": "ミミッキュ",
+    "ability": "ja:ばけのかわ",
+    "ability_ja": "ばけのかわ",
+    "abilities": [
+      {
+        "key": "ja:ばけのかわ",
+        "name_ja": "ばけのかわ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n778.png",
+    "source_url": "https://yakkun.com/ch/zukan/n778",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0780:253": {
+    "name_ja": "ジジーロン",
+    "ability": "ja:ぎゃくじょう",
+    "ability_ja": "ぎゃくじょう",
+    "abilities": [
+      {
+        "key": "ja:ぎゃくじょう",
+        "name_ja": "ぎゃくじょう"
+      },
+      {
+        "key": "ja:そうしょく",
+        "name_ja": "そうしょく"
+      },
+      {
+        "key": "ja:ノーてんき",
+        "name_ja": "ノーてんき"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n780.png",
+    "source_url": "https://yakkun.com/ch/zukan/n780",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0780:254": {
+    "name_ja": "メガジジーロン",
+    "ability": "ja:ぎゃくじょう",
+    "ability_ja": "ぎゃくじょう",
+    "abilities": [
+      {
+        "key": "ja:ぎゃくじょう",
+        "name_ja": "ぎゃくじょう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n780m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n780m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0784:255": {
+    "name_ja": "ジャラランガ",
+    "ability": "ja:ぼうだん",
+    "ability_ja": "ぼうだん",
+    "abilities": [
+      {
+        "key": "ja:ぼうだん",
+        "name_ja": "ぼうだん"
+      },
+      {
+        "key": "ja:ぼうおん",
+        "name_ja": "ぼうおん"
+      },
+      {
+        "key": "ja:ぼうじん",
+        "name_ja": "ぼうじん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n784.png",
+    "source_url": "https://yakkun.com/ch/zukan/n784",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0080:256": {
+    "name_ja": "Gヤドラン",
+    "ability": "ja:クイックドロウ",
+    "ability_ja": "クイックドロウ",
+    "abilities": [
+      {
+        "key": "ja:クイックドロウ",
+        "name_ja": "クイックドロウ"
+      },
+      {
+        "key": "ja:マイペース",
+        "name_ja": "マイペース"
+      },
+      {
+        "key": "Regenerator",
+        "name_ja": "さいせいりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n80g.png",
+    "source_url": "https://yakkun.com/ch/zukan/n80g",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0199:257": {
+    "name_ja": "Gヤドキング",
+    "ability": "ja:きみょうなくすり",
+    "ability_ja": "きみょうなくすり",
+    "abilities": [
+      {
+        "key": "ja:きみょうなくすり",
+        "name_ja": "きみょうなくすり"
+      },
+      {
+        "key": "ja:マイペース",
+        "name_ja": "マイペース"
+      },
+      {
+        "key": "Regenerator",
+        "name_ja": "さいせいりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n199g.png",
+    "source_url": "https://yakkun.com/ch/zukan/n199g",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0618:258": {
+    "name_ja": "Gマッギョ",
+    "ability": "ja:ぎたい",
+    "ability_ja": "ぎたい",
+    "abilities": [
+      {
+        "key": "ja:ぎたい",
+        "name_ja": "ぎたい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n618g.png",
+    "source_url": "https://yakkun.com/ch/zukan/n618g",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0823:259": {
+    "name_ja": "アーマーガア",
+    "ability": "ja:プレッシャー",
+    "ability_ja": "プレッシャー",
+    "abilities": [
+      {
+        "key": "ja:プレッシャー",
+        "name_ja": "プレッシャー"
+      },
+      {
+        "key": "ja:きんちょうかん",
+        "name_ja": "きんちょうかん"
+      },
+      {
+        "key": "ja:ミラーアーマー",
+        "name_ja": "ミラーアーマー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n823.png",
+    "source_url": "https://yakkun.com/ch/zukan/n823",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0841:260": {
+    "name_ja": "アップリュー",
+    "ability": "ja:じゅくせい",
+    "ability_ja": "じゅくせい",
+    "abilities": [
+      {
+        "key": "ja:じゅくせい",
+        "name_ja": "じゅくせい"
+      },
+      {
+        "key": "ja:くいしんぼう",
+        "name_ja": "くいしんぼう"
+      },
+      {
+        "key": "ja:はりきり",
+        "name_ja": "はりきり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n841.png",
+    "source_url": "https://yakkun.com/ch/zukan/n841",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0842:261": {
+    "name_ja": "タルップル",
+    "ability": "ja:じゅくせい",
+    "ability_ja": "じゅくせい",
+    "abilities": [
+      {
+        "key": "ja:じゅくせい",
+        "name_ja": "じゅくせい"
+      },
+      {
+        "key": "ja:くいしんぼう",
+        "name_ja": "くいしんぼう"
+      },
+      {
+        "key": "ja:あついしぼう",
+        "name_ja": "あついしぼう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n842.png",
+    "source_url": "https://yakkun.com/ch/zukan/n842",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0844:262": {
+    "name_ja": "サダイジャ",
+    "ability": "ja:すなはき",
+    "ability_ja": "すなはき",
+    "abilities": [
+      {
+        "key": "ja:すなはき",
+        "name_ja": "すなはき"
+      },
+      {
+        "key": "ja:だっぴ",
+        "name_ja": "だっぴ"
+      },
+      {
+        "key": "ja:すながくれ",
+        "name_ja": "すながくれ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n844.png",
+    "source_url": "https://yakkun.com/ch/zukan/n844",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0855:263": {
+    "name_ja": "ポットデス",
+    "ability": "ja:くだけるよろい",
+    "ability_ja": "くだけるよろい",
+    "abilities": [
+      {
+        "key": "ja:くだけるよろい",
+        "name_ja": "くだけるよろい"
+      },
+      {
+        "key": "ja:のろわれボディ",
+        "name_ja": "のろわれボディ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n855.png",
+    "source_url": "https://yakkun.com/ch/zukan/n855",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0858:264": {
+    "name_ja": "ブリムオン",
+    "ability": "ja:いやしのこころ",
+    "ability_ja": "いやしのこころ",
+    "abilities": [
+      {
+        "key": "ja:いやしのこころ",
+        "name_ja": "いやしのこころ"
+      },
+      {
+        "key": "ja:きけんよち",
+        "name_ja": "きけんよち"
+      },
+      {
+        "key": "ja:マジックミラー",
+        "name_ja": "マジックミラー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n858.png",
+    "source_url": "https://yakkun.com/ch/zukan/n858",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0861:265": {
+    "name_ja": "オーロンゲ",
+    "ability": "ja:いたずらごころ",
+    "ability_ja": "いたずらごころ",
+    "abilities": [
+      {
+        "key": "ja:いたずらごころ",
+        "name_ja": "いたずらごころ"
+      },
+      {
+        "key": "ja:おみとおし",
+        "name_ja": "おみとおし"
+      },
+      {
+        "key": "ja:わるいてぐせ",
+        "name_ja": "わるいてぐせ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n861.png",
+    "source_url": "https://yakkun.com/ch/zukan/n861",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0866:266": {
+    "name_ja": "バリコオル",
+    "ability": "ja:ちどりあし",
+    "ability_ja": "ちどりあし",
+    "abilities": [
+      {
+        "key": "ja:ちどりあし",
+        "name_ja": "ちどりあし"
+      },
+      {
+        "key": "ja:バリアフリー",
+        "name_ja": "バリアフリー"
+      },
+      {
+        "key": "ja:アイスボディ",
+        "name_ja": "アイスボディ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n866.png",
+    "source_url": "https://yakkun.com/ch/zukan/n866",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0867:267": {
+    "name_ja": "デスバーン",
+    "ability": "ja:さまようたましい",
+    "ability_ja": "さまようたましい",
+    "abilities": [
+      {
+        "key": "ja:さまようたましい",
+        "name_ja": "さまようたましい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n867.png",
+    "source_url": "https://yakkun.com/ch/zukan/n867",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0869:268": {
+    "name_ja": "マホイップ",
+    "ability": "ja:スイートベール",
+    "ability_ja": "スイートベール",
+    "abilities": [
+      {
+        "key": "ja:スイートベール",
+        "name_ja": "スイートベール"
+      },
+      {
+        "key": "ja:アロマベール",
+        "name_ja": "アロマベール"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n869.png",
+    "source_url": "https://yakkun.com/ch/zukan/n869",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0870:269": {
+    "name_ja": "タイレーツ",
+    "ability": "ja:カブトアーマー",
+    "ability_ja": "カブトアーマー",
+    "abilities": [
+      {
+        "key": "ja:カブトアーマー",
+        "name_ja": "カブトアーマー"
+      },
+      {
+        "key": "ja:まけんき",
+        "name_ja": "まけんき"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n870.png",
+    "source_url": "https://yakkun.com/ch/zukan/n870",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0870:270": {
+    "name_ja": "メガタイレーツ",
+    "ability": "ja:まけんき",
+    "ability_ja": "まけんき",
+    "abilities": [
+      {
+        "key": "ja:まけんき",
+        "name_ja": "まけんき"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n870m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n870m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0877:271": {
+    "name_ja": "モルペコ",
+    "ability": "ja:はらぺこスイッチ",
+    "ability_ja": "はらぺこスイッチ",
+    "abilities": [
+      {
+        "key": "ja:はらぺこスイッチ",
+        "name_ja": "はらぺこスイッチ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n877.png",
+    "source_url": "https://yakkun.com/ch/zukan/n877",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0887:272": {
+    "name_ja": "ドラパルト",
+    "ability": "ja:クリアボディ",
+    "ability_ja": "クリアボディ",
+    "abilities": [
+      {
+        "key": "ja:クリアボディ",
+        "name_ja": "クリアボディ"
+      },
+      {
+        "key": "ja:すりぬけ",
+        "name_ja": "すりぬけ"
+      },
+      {
+        "key": "ja:のろわれボディ",
+        "name_ja": "のろわれボディ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n887.png",
+    "source_url": "https://yakkun.com/ch/zukan/n887",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0059:273": {
+    "name_ja": "Hウインディ",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:もらいび",
+        "name_ja": "もらいび"
+      },
+      {
+        "key": "ja:いしあたま",
+        "name_ja": "いしあたま"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n59h.png",
+    "source_url": "https://yakkun.com/ch/zukan/n59h",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0157:274": {
+    "name_ja": "Hバクフーン",
+    "ability": "Blaze",
+    "ability_ja": "もうか",
+    "abilities": [
+      {
+        "key": "Blaze",
+        "name_ja": "もうか"
+      },
+      {
+        "key": "ja:おみとおし",
+        "name_ja": "おみとおし"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n157h.png",
+    "source_url": "https://yakkun.com/ch/zukan/n157h",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0503:275": {
+    "name_ja": "Hダイケンキ",
+    "ability": "ja:げきりゅう",
+    "ability_ja": "げきりゅう",
+    "abilities": [
+      {
+        "key": "ja:げきりゅう",
+        "name_ja": "げきりゅう"
+      },
+      {
+        "key": "ja:きれあじ",
+        "name_ja": "きれあじ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n503h.png",
+    "source_url": "https://yakkun.com/ch/zukan/n503h",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0571:276": {
+    "name_ja": "Hゾロアーク",
+    "ability": "ja:イリュージョン",
+    "ability_ja": "イリュージョン",
+    "abilities": [
+      {
+        "key": "ja:イリュージョン",
+        "name_ja": "イリュージョン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n571h.png",
+    "source_url": "https://yakkun.com/ch/zukan/n571h",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0706:277": {
+    "name_ja": "Hヌメルゴン",
+    "ability": "ja:そうしょく",
+    "ability_ja": "そうしょく",
+    "abilities": [
+      {
+        "key": "ja:そうしょく",
+        "name_ja": "そうしょく"
+      },
+      {
+        "key": "ja:シェルアーマー",
+        "name_ja": "シェルアーマー"
+      },
+      {
+        "key": "ja:ぬめぬめ",
+        "name_ja": "ぬめぬめ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n706h.png",
+    "source_url": "https://yakkun.com/ch/zukan/n706h",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0713:278": {
+    "name_ja": "Hクレベース",
+    "ability": "ja:がんじょうあご",
+    "ability_ja": "がんじょうあご",
+    "abilities": [
+      {
+        "key": "ja:がんじょうあご",
+        "name_ja": "がんじょうあご"
+      },
+      {
+        "key": "ja:アイスボディ",
+        "name_ja": "アイスボディ"
+      },
+      {
+        "key": "ja:がんじょう",
+        "name_ja": "がんじょう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n713h.png",
+    "source_url": "https://yakkun.com/ch/zukan/n713h",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0724:279": {
+    "name_ja": "Hジュナイパー",
+    "ability": "ja:しんりょく",
+    "ability_ja": "しんりょく",
+    "abilities": [
+      {
+        "key": "ja:しんりょく",
+        "name_ja": "しんりょく"
+      },
+      {
+        "key": "ja:きもったま",
+        "name_ja": "きもったま"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n724h.png",
+    "source_url": "https://yakkun.com/ch/zukan/n724h",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0899:280": {
+    "name_ja": "アヤシシ",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:おみとおし",
+        "name_ja": "おみとおし"
+      },
+      {
+        "key": "ja:そうしょく",
+        "name_ja": "そうしょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n899.png",
+    "source_url": "https://yakkun.com/ch/zukan/n899",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0900:281": {
+    "name_ja": "バサギリ",
+    "ability": "ja:むしのしらせ",
+    "ability_ja": "むしのしらせ",
+    "abilities": [
+      {
+        "key": "ja:むしのしらせ",
+        "name_ja": "むしのしらせ"
+      },
+      {
+        "key": "ja:ちからずく",
+        "name_ja": "ちからずく"
+      },
+      {
+        "key": "ja:きれあじ",
+        "name_ja": "きれあじ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n900.png",
+    "source_url": "https://yakkun.com/ch/zukan/n900",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0902:282": {
+    "name_ja": "イダイトウ♂",
+    "ability": "ja:すいすい",
+    "ability_ja": "すいすい",
+    "abilities": [
+      {
+        "key": "ja:すいすい",
+        "name_ja": "すいすい"
+      },
+      {
+        "key": "ja:てきおうりょく",
+        "name_ja": "てきおうりょく"
+      },
+      {
+        "key": "ja:かたやぶり",
+        "name_ja": "かたやぶり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n902.png",
+    "source_url": "https://yakkun.com/ch/zukan/n902",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0902:283": {
+    "name_ja": "イダイトウ♀",
+    "ability": "ja:すいすい",
+    "ability_ja": "すいすい",
+    "abilities": [
+      {
+        "key": "ja:すいすい",
+        "name_ja": "すいすい"
+      },
+      {
+        "key": "ja:てきおうりょく",
+        "name_ja": "てきおうりょく"
+      },
+      {
+        "key": "ja:かたやぶり",
+        "name_ja": "かたやぶり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n902f.png",
+    "source_url": "https://yakkun.com/ch/zukan/n902f",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0903:284": {
+    "name_ja": "オオニューラ",
+    "ability": "ja:プレッシャー",
+    "ability_ja": "プレッシャー",
+    "abilities": [
+      {
+        "key": "ja:プレッシャー",
+        "name_ja": "プレッシャー"
+      },
+      {
+        "key": "ja:かるわざ",
+        "name_ja": "かるわざ"
+      },
+      {
+        "key": "ja:どくしゅ",
+        "name_ja": "どくしゅ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n903.png",
+    "source_url": "https://yakkun.com/ch/zukan/n903",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0904:285": {
+    "name_ja": "ハリーマン",
+    "ability": "ja:どくのトゲ",
+    "ability_ja": "どくのトゲ",
+    "abilities": [
+      {
+        "key": "ja:どくのトゲ",
+        "name_ja": "どくのトゲ"
+      },
+      {
+        "key": "ja:すいすい",
+        "name_ja": "すいすい"
+      },
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n904.png",
+    "source_url": "https://yakkun.com/ch/zukan/n904",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0128:286": {
+    "name_ja": "Pケンタロス(単)",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:いかりのつぼ",
+        "name_ja": "いかりのつぼ"
+      },
+      {
+        "key": "ja:はんすう",
+        "name_ja": "はんすう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n128a.png",
+    "source_url": "https://yakkun.com/ch/zukan/n128a",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0128:287": {
+    "name_ja": "Pケンタロス(炎)",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:いかりのつぼ",
+        "name_ja": "いかりのつぼ"
+      },
+      {
+        "key": "ja:はんすう",
+        "name_ja": "はんすう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n128b.png",
+    "source_url": "https://yakkun.com/ch/zukan/n128b",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0128:288": {
+    "name_ja": "Pケンタロス(水)",
+    "ability": "Intimidate",
+    "ability_ja": "いかく",
+    "abilities": [
+      {
+        "key": "Intimidate",
+        "name_ja": "いかく"
+      },
+      {
+        "key": "ja:いかりのつぼ",
+        "name_ja": "いかりのつぼ"
+      },
+      {
+        "key": "ja:はんすう",
+        "name_ja": "はんすう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n128c.png",
+    "source_url": "https://yakkun.com/ch/zukan/n128c",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0908:289": {
+    "name_ja": "マスカーニャ",
+    "ability": "ja:しんりょく",
+    "ability_ja": "しんりょく",
+    "abilities": [
+      {
+        "key": "ja:しんりょく",
+        "name_ja": "しんりょく"
+      },
+      {
+        "key": "ja:へんげんじざい",
+        "name_ja": "へんげんじざい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n908.png",
+    "source_url": "https://yakkun.com/ch/zukan/n908",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0911:290": {
+    "name_ja": "ラウドボーン",
+    "ability": "Blaze",
+    "ability_ja": "もうか",
+    "abilities": [
+      {
+        "key": "Blaze",
+        "name_ja": "もうか"
+      },
+      {
+        "key": "Unaware",
+        "name_ja": "てんねん"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n911.png",
+    "source_url": "https://yakkun.com/ch/zukan/n911",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0914:291": {
+    "name_ja": "ウェーニバル",
+    "ability": "ja:げきりゅう",
+    "ability_ja": "げきりゅう",
+    "abilities": [
+      {
+        "key": "ja:げきりゅう",
+        "name_ja": "げきりゅう"
+      },
+      {
+        "key": "ja:じしんかじょう",
+        "name_ja": "じしんかじょう"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n914.png",
+    "source_url": "https://yakkun.com/ch/zukan/n914",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0925:292": {
+    "name_ja": "イッカネズミ",
+    "ability": "ja:フレンドガード",
+    "ability_ja": "フレンドガード",
+    "abilities": [
+      {
+        "key": "ja:フレンドガード",
+        "name_ja": "フレンドガード"
+      },
+      {
+        "key": "ja:ほおぶくろ",
+        "name_ja": "ほおぶくろ"
+      },
+      {
+        "key": "ja:テクニシャン",
+        "name_ja": "テクニシャン"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n946.png",
+    "source_url": "https://yakkun.com/ch/zukan/n946",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0934:293": {
+    "name_ja": "キョジオーン",
+    "ability": "ja:きよめのしお",
+    "ability_ja": "きよめのしお",
+    "abilities": [
+      {
+        "key": "ja:きよめのしお",
+        "name_ja": "きよめのしお"
+      },
+      {
+        "key": "ja:がんじょう",
+        "name_ja": "がんじょう"
+      },
+      {
+        "key": "ja:クリアボディ",
+        "name_ja": "クリアボディ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n965.png",
+    "source_url": "https://yakkun.com/ch/zukan/n965",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0936:294": {
+    "name_ja": "グレンアルマ",
+    "ability": "ja:もらいび",
+    "ability_ja": "もらいび",
+    "abilities": [
+      {
+        "key": "ja:もらいび",
+        "name_ja": "もらいび"
+      },
+      {
+        "key": "ja:くだけるよろい",
+        "name_ja": "くだけるよろい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n1004.png",
+    "source_url": "https://yakkun.com/ch/zukan/n1004",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0937:295": {
+    "name_ja": "ソウブレイズ",
+    "ability": "ja:もらいび",
+    "ability_ja": "もらいび",
+    "abilities": [
+      {
+        "key": "ja:もらいび",
+        "name_ja": "もらいび"
+      },
+      {
+        "key": "ja:くだけるよろい",
+        "name_ja": "くだけるよろい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n1005.png",
+    "source_url": "https://yakkun.com/ch/zukan/n1005",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0939:296": {
+    "name_ja": "ハラバリー",
+    "ability": "ja:でんきにかえる",
+    "ability_ja": "でんきにかえる",
+    "abilities": [
+      {
+        "key": "ja:でんきにかえる",
+        "name_ja": "でんきにかえる"
+      },
+      {
+        "key": "Static",
+        "name_ja": "せいでんき"
+      },
+      {
+        "key": "ja:しめりけ",
+        "name_ja": "しめりけ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n941.png",
+    "source_url": "https://yakkun.com/ch/zukan/n941",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0952:297": {
+    "name_ja": "スコヴィラン",
+    "ability": "ja:ようりょくそ",
+    "ability_ja": "ようりょくそ",
+    "abilities": [
+      {
+        "key": "ja:ようりょくそ",
+        "name_ja": "ようりょくそ"
+      },
+      {
+        "key": "ja:ふみん",
+        "name_ja": "ふみん"
+      },
+      {
+        "key": "ja:ムラっけ",
+        "name_ja": "ムラっけ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n939.png",
+    "source_url": "https://yakkun.com/ch/zukan/n939",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0952:298": {
+    "name_ja": "メガスコヴィラン",
+    "ability": "ja:とびだすハバネロ",
+    "ability_ja": "とびだすハバネロ",
+    "abilities": [
+      {
+        "key": "ja:とびだすハバネロ",
+        "name_ja": "とびだすハバネロ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n939m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n939m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0956:299": {
+    "name_ja": "クエスパトラ",
+    "ability": "ja:びんじょう",
+    "ability_ja": "びんじょう",
+    "abilities": [
+      {
+        "key": "ja:びんじょう",
+        "name_ja": "びんじょう"
+      },
+      {
+        "key": "ja:おみとおし",
+        "name_ja": "おみとおし"
+      },
+      {
+        "key": "ja:かそく",
+        "name_ja": "かそく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n927.png",
+    "source_url": "https://yakkun.com/ch/zukan/n927",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0959:300": {
+    "name_ja": "デカヌチャン",
+    "ability": "ja:かたやぶり",
+    "ability_ja": "かたやぶり",
+    "abilities": [
+      {
+        "key": "ja:かたやぶり",
+        "name_ja": "かたやぶり"
+      },
+      {
+        "key": "ja:マイペース",
+        "name_ja": "マイペース"
+      },
+      {
+        "key": "ja:わるいてぐせ",
+        "name_ja": "わるいてぐせ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n1002.png",
+    "source_url": "https://yakkun.com/ch/zukan/n1002",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0964:301": {
+    "name_ja": "イルカマン(ナイーブ)",
+    "ability": "ja:マイティチェンジ",
+    "ability_ja": "マイティチェンジ",
+    "abilities": [
+      {
+        "key": "ja:マイティチェンジ",
+        "name_ja": "マイティチェンジ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n934.png",
+    "source_url": "https://yakkun.com/ch/zukan/n934",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0964:302": {
+    "name_ja": "イルカマン(マイティ)",
+    "ability": "ja:マイティチェンジ",
+    "ability_ja": "マイティチェンジ",
+    "abilities": [
+      {
+        "key": "ja:マイティチェンジ",
+        "name_ja": "マイティチェンジ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n934f.png",
+    "source_url": "https://yakkun.com/ch/zukan/n934f",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0968:303": {
+    "name_ja": "ミミズズ",
+    "ability": "ja:どしょく",
+    "ability_ja": "どしょく",
+    "abilities": [
+      {
+        "key": "ja:どしょく",
+        "name_ja": "どしょく"
+      },
+      {
+        "key": "ja:すながくれ",
+        "name_ja": "すながくれ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n944.png",
+    "source_url": "https://yakkun.com/ch/zukan/n944",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0970:304": {
+    "name_ja": "キラフロル",
+    "ability": "ja:どくげしょう",
+    "ability_ja": "どくげしょう",
+    "abilities": [
+      {
+        "key": "ja:どくげしょう",
+        "name_ja": "どくげしょう"
+      },
+      {
+        "key": "ja:ふしょく",
+        "name_ja": "ふしょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n967.png",
+    "source_url": "https://yakkun.com/ch/zukan/n967",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0970:305": {
+    "name_ja": "メガキラフロル",
+    "ability": "ja:てきおうりょく",
+    "ability_ja": "てきおうりょく",
+    "abilities": [
+      {
+        "key": "ja:てきおうりょく",
+        "name_ja": "てきおうりょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n967m.png",
+    "source_url": "https://yakkun.com/ch/zukan/n967m",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0972:306": {
+    "name_ja": "ハカドッグ",
+    "ability": "ja:すなかき",
+    "ability_ja": "すなかき",
+    "abilities": [
+      {
+        "key": "ja:すなかき",
+        "name_ja": "すなかき"
+      },
+      {
+        "key": "ja:もふもふ",
+        "name_ja": "もふもふ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n925.png",
+    "source_url": "https://yakkun.com/ch/zukan/n925",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0979:307": {
+    "name_ja": "コノヨザル",
+    "ability": "ja:やるき",
+    "ability_ja": "やるき",
+    "abilities": [
+      {
+        "key": "ja:やるき",
+        "name_ja": "やるき"
+      },
+      {
+        "key": "ja:せいしんりょく",
+        "name_ja": "せいしんりょく"
+      },
+      {
+        "key": "ja:まけんき",
+        "name_ja": "まけんき"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n1010.png",
+    "source_url": "https://yakkun.com/ch/zukan/n1010",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0981:308": {
+    "name_ja": "リキキリン",
+    "ability": "ja:はんすう",
+    "ability_ja": "はんすう",
+    "abilities": [
+      {
+        "key": "ja:はんすう",
+        "name_ja": "はんすう"
+      },
+      {
+        "key": "ja:テイルアーマー",
+        "name_ja": "テイルアーマー"
+      },
+      {
+        "key": "ja:そうしょく",
+        "name_ja": "そうしょく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n928.png",
+    "source_url": "https://yakkun.com/ch/zukan/n928",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0983:309": {
+    "name_ja": "ドドゲザン",
+    "ability": "ja:まけんき",
+    "ability_ja": "まけんき",
+    "abilities": [
+      {
+        "key": "ja:まけんき",
+        "name_ja": "まけんき"
+      },
+      {
+        "key": "ja:そうだいしょう",
+        "name_ja": "そうだいしょう"
+      },
+      {
+        "key": "ja:プレッシャー",
+        "name_ja": "プレッシャー"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n1008.png",
+    "source_url": "https://yakkun.com/ch/zukan/n1008",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:1000:310": {
+    "name_ja": "サーフゴー",
+    "ability": "",
+    "ability_ja": "",
+    "abilities": [
+      {
+        "key": "ja:おうごんのからだ",
+        "name_ja": "おうごんのからだ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n977.png",
+    "source_url": "https://yakkun.com/ch/zukan/n977",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:1013:311": {
+    "name_ja": "ヤバソチャ",
+    "ability": "ja:おもてなし",
+    "ability_ja": "おもてなし",
+    "abilities": [
+      {
+        "key": "ja:おもてなし",
+        "name_ja": "おもてなし"
+      },
+      {
+        "key": "ja:たいねつ",
+        "name_ja": "たいねつ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n1025.png",
+    "source_url": "https://yakkun.com/ch/zukan/n1025",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:1018:312": {
+    "name_ja": "ブリジュラス",
+    "ability": "ja:じきゅうりょく",
+    "ability_ja": "じきゅうりょく",
+    "abilities": [
+      {
+        "key": "ja:じきゅうりょく",
+        "name_ja": "じきゅうりょく"
+      },
+      {
+        "key": "ja:がんじょう",
+        "name_ja": "がんじょう"
+      },
+      {
+        "key": "ja:すじがねいり",
+        "name_ja": "すじがねいり"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n1023.png",
+    "source_url": "https://yakkun.com/ch/zukan/n1023",
+    "retrieved_at": "2026-07-19"
+  },
+  "Hydrapple": {
+    "name_ja": "カミツオロチ",
+    "ability": "ja:かんろなミツ",
+    "ability_ja": "かんろなミツ",
+    "abilities": [
+      {
+        "key": "ja:かんろなミツ",
+        "name_ja": "かんろなミツ"
+      },
+      {
+        "key": "Regenerator",
+        "name_ja": "さいせいりょく"
+      },
+      {
+        "key": "ja:ねんちゃく",
+        "name_ja": "ねんちゃく"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n1013.png",
+    "source_url": "https://yakkun.com/ch/zukan/n1013",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0670:314": {
+    "name_ja": "フラエッテ(永遠の花)",
+    "ability": "ja:フラワーベール",
+    "ability_ja": "フラワーベール",
+    "abilities": [
+      {
+        "key": "ja:フラワーベール",
+        "name_ja": "フラワーベール"
+      },
+      {
+        "key": "ja:きょうせい",
+        "name_ja": "きょうせい"
+      }
+    ],
+    "icon": "https://img.yakkun.com/sprites/home/n670e.png",
+    "source_url": "https://yakkun.com/ch/zukan/n670e",
+    "retrieved_at": "2026-07-19"
+  },
+  "mb:0670:315": {
+    "name_ja": "メガフラエッテ",
+    "ability": "ja:フェアリーオーラ",
+    "ability_ja": "フェアリーオーラ",
+    "abilities": [
+      {
+        "key": "ja:フェアリーオーラ",
+        "name_ja": "フェアリーオーラ"
+      }
+    ],
+    "icon": "https://img.yakkun.com/poke/icon96/n670m.gif",
+    "source_url": "https://yakkun.com/ch/zukan/n670m",
+    "retrieved_at": "2026-07-19"
+  }
+}

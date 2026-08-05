@@ -1,0 +1,4982 @@
+[
+  {
+    "name": "フシギダネ",
+    "url": "https://yakkun.com/ch/zukan/n1"
+  },
+  {
+    "name": "フシギソウ",
+    "url": "https://yakkun.com/ch/zukan/n2"
+  },
+  {
+    "name": "フシギバナ",
+    "url": "https://yakkun.com/ch/zukan/n3"
+  },
+  {
+    "name": "メガフシギバナ",
+    "url": "https://yakkun.com/ch/zukan/n3m"
+  },
+  {
+    "name": "ヒトカゲ",
+    "url": "https://yakkun.com/ch/zukan/n4"
+  },
+  {
+    "name": "リザード",
+    "url": "https://yakkun.com/ch/zukan/n5"
+  },
+  {
+    "name": "リザードン",
+    "url": "https://yakkun.com/ch/zukan/n6"
+  },
+  {
+    "name": "メガリザードンX",
+    "url": "https://yakkun.com/ch/zukan/n6x"
+  },
+  {
+    "name": "メガリザードンY",
+    "url": "https://yakkun.com/ch/zukan/n6y"
+  },
+  {
+    "name": "ゼニガメ",
+    "url": "https://yakkun.com/ch/zukan/n7"
+  },
+  {
+    "name": "カメール",
+    "url": "https://yakkun.com/ch/zukan/n8"
+  },
+  {
+    "name": "カメックス",
+    "url": "https://yakkun.com/ch/zukan/n9"
+  },
+  {
+    "name": "メガカメックス",
+    "url": "https://yakkun.com/ch/zukan/n9m"
+  },
+  {
+    "name": "キャタピー",
+    "url": "https://yakkun.com/ch/zukan/n10"
+  },
+  {
+    "name": "トランセル",
+    "url": "https://yakkun.com/ch/zukan/n11"
+  },
+  {
+    "name": "バタフリー",
+    "url": "https://yakkun.com/ch/zukan/n12"
+  },
+  {
+    "name": "ビードル",
+    "url": "https://yakkun.com/ch/zukan/n13"
+  },
+  {
+    "name": "コクーン",
+    "url": "https://yakkun.com/ch/zukan/n14"
+  },
+  {
+    "name": "スピアー",
+    "url": "https://yakkun.com/ch/zukan/n15"
+  },
+  {
+    "name": "メガスピアー",
+    "url": "https://yakkun.com/ch/zukan/n15m"
+  },
+  {
+    "name": "ポッポ",
+    "url": "https://yakkun.com/ch/zukan/n16"
+  },
+  {
+    "name": "ピジョン",
+    "url": "https://yakkun.com/ch/zukan/n17"
+  },
+  {
+    "name": "ピジョット",
+    "url": "https://yakkun.com/ch/zukan/n18"
+  },
+  {
+    "name": "メガピジョット",
+    "url": "https://yakkun.com/ch/zukan/n18m"
+  },
+  {
+    "name": "コラッタ",
+    "url": "https://yakkun.com/ch/zukan/n19"
+  },
+  {
+    "name": "コラッタ(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n19a"
+  },
+  {
+    "name": "ラッタ",
+    "url": "https://yakkun.com/ch/zukan/n20"
+  },
+  {
+    "name": "ラッタ(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n20a"
+  },
+  {
+    "name": "オニスズメ",
+    "url": "https://yakkun.com/ch/zukan/n21"
+  },
+  {
+    "name": "オニドリル",
+    "url": "https://yakkun.com/ch/zukan/n22"
+  },
+  {
+    "name": "アーボ",
+    "url": "https://yakkun.com/ch/zukan/n23"
+  },
+  {
+    "name": "アーボック",
+    "url": "https://yakkun.com/ch/zukan/n24"
+  },
+  {
+    "name": "ピカチュウ",
+    "url": "https://yakkun.com/ch/zukan/n25"
+  },
+  {
+    "name": "ライチュウ",
+    "url": "https://yakkun.com/ch/zukan/n26"
+  },
+  {
+    "name": "ライチュウ(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n26a"
+  },
+  {
+    "name": "メガライチュウX",
+    "url": "https://yakkun.com/ch/zukan/n26x"
+  },
+  {
+    "name": "メガライチュウY",
+    "url": "https://yakkun.com/ch/zukan/n26y"
+  },
+  {
+    "name": "サンド",
+    "url": "https://yakkun.com/ch/zukan/n27"
+  },
+  {
+    "name": "サンド(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n27a"
+  },
+  {
+    "name": "サンドパン",
+    "url": "https://yakkun.com/ch/zukan/n28"
+  },
+  {
+    "name": "サンドパン(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n28a"
+  },
+  {
+    "name": "ニドラン♀",
+    "url": "https://yakkun.com/ch/zukan/n29"
+  },
+  {
+    "name": "ニドリーナ",
+    "url": "https://yakkun.com/ch/zukan/n30"
+  },
+  {
+    "name": "ニドクイン",
+    "url": "https://yakkun.com/ch/zukan/n31"
+  },
+  {
+    "name": "ニドラン♂",
+    "url": "https://yakkun.com/ch/zukan/n32"
+  },
+  {
+    "name": "ニドリーノ",
+    "url": "https://yakkun.com/ch/zukan/n33"
+  },
+  {
+    "name": "ニドキング",
+    "url": "https://yakkun.com/ch/zukan/n34"
+  },
+  {
+    "name": "ピッピ",
+    "url": "https://yakkun.com/ch/zukan/n35"
+  },
+  {
+    "name": "ピクシー",
+    "url": "https://yakkun.com/ch/zukan/n36"
+  },
+  {
+    "name": "メガピクシー",
+    "url": "https://yakkun.com/ch/zukan/n36m"
+  },
+  {
+    "name": "ロコン",
+    "url": "https://yakkun.com/ch/zukan/n37"
+  },
+  {
+    "name": "ロコン(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n37a"
+  },
+  {
+    "name": "キュウコン",
+    "url": "https://yakkun.com/ch/zukan/n38"
+  },
+  {
+    "name": "キュウコン(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n38a"
+  },
+  {
+    "name": "プリン",
+    "url": "https://yakkun.com/ch/zukan/n39"
+  },
+  {
+    "name": "プクリン",
+    "url": "https://yakkun.com/ch/zukan/n40"
+  },
+  {
+    "name": "ズバット",
+    "url": "https://yakkun.com/ch/zukan/n41"
+  },
+  {
+    "name": "ゴルバット",
+    "url": "https://yakkun.com/ch/zukan/n42"
+  },
+  {
+    "name": "ナゾノクサ",
+    "url": "https://yakkun.com/ch/zukan/n43"
+  },
+  {
+    "name": "クサイハナ",
+    "url": "https://yakkun.com/ch/zukan/n44"
+  },
+  {
+    "name": "ラフレシア",
+    "url": "https://yakkun.com/ch/zukan/n45"
+  },
+  {
+    "name": "パラス",
+    "url": "https://yakkun.com/ch/zukan/n46"
+  },
+  {
+    "name": "パラセクト",
+    "url": "https://yakkun.com/ch/zukan/n47"
+  },
+  {
+    "name": "コンパン",
+    "url": "https://yakkun.com/ch/zukan/n48"
+  },
+  {
+    "name": "モルフォン",
+    "url": "https://yakkun.com/ch/zukan/n49"
+  },
+  {
+    "name": "ディグダ",
+    "url": "https://yakkun.com/ch/zukan/n50"
+  },
+  {
+    "name": "ディグダ(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n50a"
+  },
+  {
+    "name": "ダグトリオ",
+    "url": "https://yakkun.com/ch/zukan/n51"
+  },
+  {
+    "name": "ダグトリオ(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n51a"
+  },
+  {
+    "name": "ニャース",
+    "url": "https://yakkun.com/ch/zukan/n52"
+  },
+  {
+    "name": "ニャース(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n52a"
+  },
+  {
+    "name": "ニャース(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n52g"
+  },
+  {
+    "name": "ペルシアン",
+    "url": "https://yakkun.com/ch/zukan/n53"
+  },
+  {
+    "name": "ペルシアン(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n53a"
+  },
+  {
+    "name": "コダック",
+    "url": "https://yakkun.com/ch/zukan/n54"
+  },
+  {
+    "name": "ゴルダック",
+    "url": "https://yakkun.com/ch/zukan/n55"
+  },
+  {
+    "name": "マンキー",
+    "url": "https://yakkun.com/ch/zukan/n56"
+  },
+  {
+    "name": "オコリザル",
+    "url": "https://yakkun.com/ch/zukan/n57"
+  },
+  {
+    "name": "ガーディ",
+    "url": "https://yakkun.com/ch/zukan/n58"
+  },
+  {
+    "name": "ガーディ(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n58h"
+  },
+  {
+    "name": "ウインディ",
+    "url": "https://yakkun.com/ch/zukan/n59"
+  },
+  {
+    "name": "ウインディ(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n59h"
+  },
+  {
+    "name": "ニョロモ",
+    "url": "https://yakkun.com/ch/zukan/n60"
+  },
+  {
+    "name": "ニョロゾ",
+    "url": "https://yakkun.com/ch/zukan/n61"
+  },
+  {
+    "name": "ニョロボン",
+    "url": "https://yakkun.com/ch/zukan/n62"
+  },
+  {
+    "name": "ケーシィ",
+    "url": "https://yakkun.com/ch/zukan/n63"
+  },
+  {
+    "name": "ユンゲラー",
+    "url": "https://yakkun.com/ch/zukan/n64"
+  },
+  {
+    "name": "フーディン",
+    "url": "https://yakkun.com/ch/zukan/n65"
+  },
+  {
+    "name": "メガフーディン",
+    "url": "https://yakkun.com/ch/zukan/n65m"
+  },
+  {
+    "name": "ワンリキー",
+    "url": "https://yakkun.com/ch/zukan/n66"
+  },
+  {
+    "name": "ゴーリキー",
+    "url": "https://yakkun.com/ch/zukan/n67"
+  },
+  {
+    "name": "カイリキー",
+    "url": "https://yakkun.com/ch/zukan/n68"
+  },
+  {
+    "name": "マダツボミ",
+    "url": "https://yakkun.com/ch/zukan/n69"
+  },
+  {
+    "name": "ウツドン",
+    "url": "https://yakkun.com/ch/zukan/n70"
+  },
+  {
+    "name": "ウツボット",
+    "url": "https://yakkun.com/ch/zukan/n71"
+  },
+  {
+    "name": "メガウツボット",
+    "url": "https://yakkun.com/ch/zukan/n71m"
+  },
+  {
+    "name": "メノクラゲ",
+    "url": "https://yakkun.com/ch/zukan/n72"
+  },
+  {
+    "name": "ドククラゲ",
+    "url": "https://yakkun.com/ch/zukan/n73"
+  },
+  {
+    "name": "イシツブテ",
+    "url": "https://yakkun.com/ch/zukan/n74"
+  },
+  {
+    "name": "イシツブテ(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n74a"
+  },
+  {
+    "name": "ゴローン",
+    "url": "https://yakkun.com/ch/zukan/n75"
+  },
+  {
+    "name": "ゴローン(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n75a"
+  },
+  {
+    "name": "ゴローニャ",
+    "url": "https://yakkun.com/ch/zukan/n76"
+  },
+  {
+    "name": "ゴローニャ(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n76a"
+  },
+  {
+    "name": "ポニータ",
+    "url": "https://yakkun.com/ch/zukan/n77"
+  },
+  {
+    "name": "ポニータ(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n77g"
+  },
+  {
+    "name": "ギャロップ",
+    "url": "https://yakkun.com/ch/zukan/n78"
+  },
+  {
+    "name": "ギャロップ(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n78g"
+  },
+  {
+    "name": "ヤドン",
+    "url": "https://yakkun.com/ch/zukan/n79"
+  },
+  {
+    "name": "ヤドン(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n79g"
+  },
+  {
+    "name": "ヤドラン",
+    "url": "https://yakkun.com/ch/zukan/n80"
+  },
+  {
+    "name": "メガヤドラン",
+    "url": "https://yakkun.com/ch/zukan/n80m"
+  },
+  {
+    "name": "ヤドラン(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n80g"
+  },
+  {
+    "name": "コイル",
+    "url": "https://yakkun.com/ch/zukan/n81"
+  },
+  {
+    "name": "レアコイル",
+    "url": "https://yakkun.com/ch/zukan/n82"
+  },
+  {
+    "name": "カモネギ",
+    "url": "https://yakkun.com/ch/zukan/n83"
+  },
+  {
+    "name": "カモネギ(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n83g"
+  },
+  {
+    "name": "ドードー",
+    "url": "https://yakkun.com/ch/zukan/n84"
+  },
+  {
+    "name": "ドードリオ",
+    "url": "https://yakkun.com/ch/zukan/n85"
+  },
+  {
+    "name": "パウワウ",
+    "url": "https://yakkun.com/ch/zukan/n86"
+  },
+  {
+    "name": "ジュゴン",
+    "url": "https://yakkun.com/ch/zukan/n87"
+  },
+  {
+    "name": "ベトベター",
+    "url": "https://yakkun.com/ch/zukan/n88"
+  },
+  {
+    "name": "ベトベター(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n88a"
+  },
+  {
+    "name": "ベトベトン",
+    "url": "https://yakkun.com/ch/zukan/n89"
+  },
+  {
+    "name": "ベトベトン(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n89a"
+  },
+  {
+    "name": "シェルダー",
+    "url": "https://yakkun.com/ch/zukan/n90"
+  },
+  {
+    "name": "パルシェン",
+    "url": "https://yakkun.com/ch/zukan/n91"
+  },
+  {
+    "name": "ゴース",
+    "url": "https://yakkun.com/ch/zukan/n92"
+  },
+  {
+    "name": "ゴースト",
+    "url": "https://yakkun.com/ch/zukan/n93"
+  },
+  {
+    "name": "ゲンガー",
+    "url": "https://yakkun.com/ch/zukan/n94"
+  },
+  {
+    "name": "メガゲンガー",
+    "url": "https://yakkun.com/ch/zukan/n94m"
+  },
+  {
+    "name": "イワーク",
+    "url": "https://yakkun.com/ch/zukan/n95"
+  },
+  {
+    "name": "スリープ",
+    "url": "https://yakkun.com/ch/zukan/n96"
+  },
+  {
+    "name": "スリーパー",
+    "url": "https://yakkun.com/ch/zukan/n97"
+  },
+  {
+    "name": "クラブ",
+    "url": "https://yakkun.com/ch/zukan/n98"
+  },
+  {
+    "name": "キングラー",
+    "url": "https://yakkun.com/ch/zukan/n99"
+  },
+  {
+    "name": "ビリリダマ",
+    "url": "https://yakkun.com/ch/zukan/n100"
+  },
+  {
+    "name": "ビリリダマ(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n100h"
+  },
+  {
+    "name": "マルマイン",
+    "url": "https://yakkun.com/ch/zukan/n101"
+  },
+  {
+    "name": "マルマイン(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n101h"
+  },
+  {
+    "name": "タマタマ",
+    "url": "https://yakkun.com/ch/zukan/n102"
+  },
+  {
+    "name": "ナッシー",
+    "url": "https://yakkun.com/ch/zukan/n103"
+  },
+  {
+    "name": "ナッシー(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n103a"
+  },
+  {
+    "name": "カラカラ",
+    "url": "https://yakkun.com/ch/zukan/n104"
+  },
+  {
+    "name": "ガラガラ",
+    "url": "https://yakkun.com/ch/zukan/n105"
+  },
+  {
+    "name": "ガラガラ(アローラ)",
+    "url": "https://yakkun.com/ch/zukan/n105a"
+  },
+  {
+    "name": "サワムラー",
+    "url": "https://yakkun.com/ch/zukan/n106"
+  },
+  {
+    "name": "エビワラー",
+    "url": "https://yakkun.com/ch/zukan/n107"
+  },
+  {
+    "name": "ベロリンガ",
+    "url": "https://yakkun.com/ch/zukan/n108"
+  },
+  {
+    "name": "ドガース",
+    "url": "https://yakkun.com/ch/zukan/n109"
+  },
+  {
+    "name": "マタドガス",
+    "url": "https://yakkun.com/ch/zukan/n110"
+  },
+  {
+    "name": "マタドガス(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n110g"
+  },
+  {
+    "name": "サイホーン",
+    "url": "https://yakkun.com/ch/zukan/n111"
+  },
+  {
+    "name": "サイドン",
+    "url": "https://yakkun.com/ch/zukan/n112"
+  },
+  {
+    "name": "ラッキー",
+    "url": "https://yakkun.com/ch/zukan/n113"
+  },
+  {
+    "name": "モンジャラ",
+    "url": "https://yakkun.com/ch/zukan/n114"
+  },
+  {
+    "name": "ガルーラ",
+    "url": "https://yakkun.com/ch/zukan/n115"
+  },
+  {
+    "name": "メガガルーラ",
+    "url": "https://yakkun.com/ch/zukan/n115m"
+  },
+  {
+    "name": "タッツー",
+    "url": "https://yakkun.com/ch/zukan/n116"
+  },
+  {
+    "name": "シードラ",
+    "url": "https://yakkun.com/ch/zukan/n117"
+  },
+  {
+    "name": "トサキント",
+    "url": "https://yakkun.com/ch/zukan/n118"
+  },
+  {
+    "name": "アズマオウ",
+    "url": "https://yakkun.com/ch/zukan/n119"
+  },
+  {
+    "name": "ヒトデマン",
+    "url": "https://yakkun.com/ch/zukan/n120"
+  },
+  {
+    "name": "スターミー",
+    "url": "https://yakkun.com/ch/zukan/n121"
+  },
+  {
+    "name": "メガスターミー",
+    "url": "https://yakkun.com/ch/zukan/n121m"
+  },
+  {
+    "name": "バリヤード",
+    "url": "https://yakkun.com/ch/zukan/n122"
+  },
+  {
+    "name": "バリヤード(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n122g"
+  },
+  {
+    "name": "ストライク",
+    "url": "https://yakkun.com/ch/zukan/n123"
+  },
+  {
+    "name": "ルージュラ",
+    "url": "https://yakkun.com/ch/zukan/n124"
+  },
+  {
+    "name": "エレブー",
+    "url": "https://yakkun.com/ch/zukan/n125"
+  },
+  {
+    "name": "ブーバー",
+    "url": "https://yakkun.com/ch/zukan/n126"
+  },
+  {
+    "name": "カイロス",
+    "url": "https://yakkun.com/ch/zukan/n127"
+  },
+  {
+    "name": "メガカイロス",
+    "url": "https://yakkun.com/ch/zukan/n127m"
+  },
+  {
+    "name": "ケンタロス",
+    "url": "https://yakkun.com/ch/zukan/n128"
+  },
+  {
+    "name": "ケンタロス(パルデア単)",
+    "url": "https://yakkun.com/ch/zukan/n128a"
+  },
+  {
+    "name": "ケンタロス(パルデア炎)",
+    "url": "https://yakkun.com/ch/zukan/n128b"
+  },
+  {
+    "name": "ケンタロス(パルデア水)",
+    "url": "https://yakkun.com/ch/zukan/n128c"
+  },
+  {
+    "name": "コイキング",
+    "url": "https://yakkun.com/ch/zukan/n129"
+  },
+  {
+    "name": "ギャラドス",
+    "url": "https://yakkun.com/ch/zukan/n130"
+  },
+  {
+    "name": "メガギャラドス",
+    "url": "https://yakkun.com/ch/zukan/n130m"
+  },
+  {
+    "name": "ラプラス",
+    "url": "https://yakkun.com/ch/zukan/n131"
+  },
+  {
+    "name": "メタモン",
+    "url": "https://yakkun.com/ch/zukan/n132"
+  },
+  {
+    "name": "イーブイ",
+    "url": "https://yakkun.com/ch/zukan/n133"
+  },
+  {
+    "name": "シャワーズ",
+    "url": "https://yakkun.com/ch/zukan/n134"
+  },
+  {
+    "name": "サンダース",
+    "url": "https://yakkun.com/ch/zukan/n135"
+  },
+  {
+    "name": "ブースター",
+    "url": "https://yakkun.com/ch/zukan/n136"
+  },
+  {
+    "name": "ポリゴン",
+    "url": "https://yakkun.com/ch/zukan/n137"
+  },
+  {
+    "name": "オムナイト",
+    "url": "https://yakkun.com/ch/zukan/n138"
+  },
+  {
+    "name": "オムスター",
+    "url": "https://yakkun.com/ch/zukan/n139"
+  },
+  {
+    "name": "カブト",
+    "url": "https://yakkun.com/ch/zukan/n140"
+  },
+  {
+    "name": "カブトプス",
+    "url": "https://yakkun.com/ch/zukan/n141"
+  },
+  {
+    "name": "プテラ",
+    "url": "https://yakkun.com/ch/zukan/n142"
+  },
+  {
+    "name": "メガプテラ",
+    "url": "https://yakkun.com/ch/zukan/n142m"
+  },
+  {
+    "name": "カビゴン",
+    "url": "https://yakkun.com/ch/zukan/n143"
+  },
+  {
+    "name": "フリーザー",
+    "url": "https://yakkun.com/ch/zukan/n144"
+  },
+  {
+    "name": "フリーザー(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n144g"
+  },
+  {
+    "name": "サンダー",
+    "url": "https://yakkun.com/ch/zukan/n145"
+  },
+  {
+    "name": "サンダー(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n145g"
+  },
+  {
+    "name": "ファイヤー",
+    "url": "https://yakkun.com/ch/zukan/n146"
+  },
+  {
+    "name": "ファイヤー(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n146g"
+  },
+  {
+    "name": "ミニリュウ",
+    "url": "https://yakkun.com/ch/zukan/n147"
+  },
+  {
+    "name": "ハクリュー",
+    "url": "https://yakkun.com/ch/zukan/n148"
+  },
+  {
+    "name": "カイリュー",
+    "url": "https://yakkun.com/ch/zukan/n149"
+  },
+  {
+    "name": "メガカイリュー",
+    "url": "https://yakkun.com/ch/zukan/n149m"
+  },
+  {
+    "name": "ミュウツー",
+    "url": "https://yakkun.com/ch/zukan/n150"
+  },
+  {
+    "name": "メガミュウツーX",
+    "url": "https://yakkun.com/ch/zukan/n150x"
+  },
+  {
+    "name": "メガミュウツーY",
+    "url": "https://yakkun.com/ch/zukan/n150y"
+  },
+  {
+    "name": "ミュウ",
+    "url": "https://yakkun.com/ch/zukan/n151"
+  },
+  {
+    "name": "チコリータ",
+    "url": "https://yakkun.com/ch/zukan/n152"
+  },
+  {
+    "name": "ベイリーフ",
+    "url": "https://yakkun.com/ch/zukan/n153"
+  },
+  {
+    "name": "メガニウム",
+    "url": "https://yakkun.com/ch/zukan/n154"
+  },
+  {
+    "name": "メガメガニウム",
+    "url": "https://yakkun.com/ch/zukan/n154m"
+  },
+  {
+    "name": "ヒノアラシ",
+    "url": "https://yakkun.com/ch/zukan/n155"
+  },
+  {
+    "name": "マグマラシ",
+    "url": "https://yakkun.com/ch/zukan/n156"
+  },
+  {
+    "name": "バクフーン",
+    "url": "https://yakkun.com/ch/zukan/n157"
+  },
+  {
+    "name": "バクフーン(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n157h"
+  },
+  {
+    "name": "ワニノコ",
+    "url": "https://yakkun.com/ch/zukan/n158"
+  },
+  {
+    "name": "アリゲイツ",
+    "url": "https://yakkun.com/ch/zukan/n159"
+  },
+  {
+    "name": "オーダイル",
+    "url": "https://yakkun.com/ch/zukan/n160"
+  },
+  {
+    "name": "メガオーダイル",
+    "url": "https://yakkun.com/ch/zukan/n160m"
+  },
+  {
+    "name": "オタチ",
+    "url": "https://yakkun.com/ch/zukan/n161"
+  },
+  {
+    "name": "オオタチ",
+    "url": "https://yakkun.com/ch/zukan/n162"
+  },
+  {
+    "name": "ホーホー",
+    "url": "https://yakkun.com/ch/zukan/n163"
+  },
+  {
+    "name": "ヨルノズク",
+    "url": "https://yakkun.com/ch/zukan/n164"
+  },
+  {
+    "name": "レディバ",
+    "url": "https://yakkun.com/ch/zukan/n165"
+  },
+  {
+    "name": "レディアン",
+    "url": "https://yakkun.com/ch/zukan/n166"
+  },
+  {
+    "name": "イトマル",
+    "url": "https://yakkun.com/ch/zukan/n167"
+  },
+  {
+    "name": "アリアドス",
+    "url": "https://yakkun.com/ch/zukan/n168"
+  },
+  {
+    "name": "クロバット",
+    "url": "https://yakkun.com/ch/zukan/n169"
+  },
+  {
+    "name": "チョンチー",
+    "url": "https://yakkun.com/ch/zukan/n170"
+  },
+  {
+    "name": "ランターン",
+    "url": "https://yakkun.com/ch/zukan/n171"
+  },
+  {
+    "name": "ピチュー",
+    "url": "https://yakkun.com/ch/zukan/n172"
+  },
+  {
+    "name": "ピィ",
+    "url": "https://yakkun.com/ch/zukan/n173"
+  },
+  {
+    "name": "ププリン",
+    "url": "https://yakkun.com/ch/zukan/n174"
+  },
+  {
+    "name": "トゲピー",
+    "url": "https://yakkun.com/ch/zukan/n175"
+  },
+  {
+    "name": "トゲチック",
+    "url": "https://yakkun.com/ch/zukan/n176"
+  },
+  {
+    "name": "ネイティ",
+    "url": "https://yakkun.com/ch/zukan/n177"
+  },
+  {
+    "name": "ネイティオ",
+    "url": "https://yakkun.com/ch/zukan/n178"
+  },
+  {
+    "name": "メリープ",
+    "url": "https://yakkun.com/ch/zukan/n179"
+  },
+  {
+    "name": "モココ",
+    "url": "https://yakkun.com/ch/zukan/n180"
+  },
+  {
+    "name": "デンリュウ",
+    "url": "https://yakkun.com/ch/zukan/n181"
+  },
+  {
+    "name": "メガデンリュウ",
+    "url": "https://yakkun.com/ch/zukan/n181m"
+  },
+  {
+    "name": "キレイハナ",
+    "url": "https://yakkun.com/ch/zukan/n182"
+  },
+  {
+    "name": "マリル",
+    "url": "https://yakkun.com/ch/zukan/n183"
+  },
+  {
+    "name": "マリルリ",
+    "url": "https://yakkun.com/ch/zukan/n184"
+  },
+  {
+    "name": "ウソッキー",
+    "url": "https://yakkun.com/ch/zukan/n185"
+  },
+  {
+    "name": "ニョロトノ",
+    "url": "https://yakkun.com/ch/zukan/n186"
+  },
+  {
+    "name": "ハネッコ",
+    "url": "https://yakkun.com/ch/zukan/n187"
+  },
+  {
+    "name": "ポポッコ",
+    "url": "https://yakkun.com/ch/zukan/n188"
+  },
+  {
+    "name": "ワタッコ",
+    "url": "https://yakkun.com/ch/zukan/n189"
+  },
+  {
+    "name": "エイパム",
+    "url": "https://yakkun.com/ch/zukan/n190"
+  },
+  {
+    "name": "ヒマナッツ",
+    "url": "https://yakkun.com/ch/zukan/n191"
+  },
+  {
+    "name": "キマワリ",
+    "url": "https://yakkun.com/ch/zukan/n192"
+  },
+  {
+    "name": "ヤンヤンマ",
+    "url": "https://yakkun.com/ch/zukan/n193"
+  },
+  {
+    "name": "ウパー",
+    "url": "https://yakkun.com/ch/zukan/n194"
+  },
+  {
+    "name": "ウパー(パルデア)",
+    "url": "https://yakkun.com/ch/zukan/n194p"
+  },
+  {
+    "name": "ヌオー",
+    "url": "https://yakkun.com/ch/zukan/n195"
+  },
+  {
+    "name": "エーフィ",
+    "url": "https://yakkun.com/ch/zukan/n196"
+  },
+  {
+    "name": "ブラッキー",
+    "url": "https://yakkun.com/ch/zukan/n197"
+  },
+  {
+    "name": "ヤミカラス",
+    "url": "https://yakkun.com/ch/zukan/n198"
+  },
+  {
+    "name": "ヤドキング",
+    "url": "https://yakkun.com/ch/zukan/n199"
+  },
+  {
+    "name": "ヤドキング(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n199g"
+  },
+  {
+    "name": "ムウマ",
+    "url": "https://yakkun.com/ch/zukan/n200"
+  },
+  {
+    "name": "アンノーン",
+    "url": "https://yakkun.com/ch/zukan/n201"
+  },
+  {
+    "name": "ソーナンス",
+    "url": "https://yakkun.com/ch/zukan/n202"
+  },
+  {
+    "name": "キリンリキ",
+    "url": "https://yakkun.com/ch/zukan/n203"
+  },
+  {
+    "name": "クヌギダマ",
+    "url": "https://yakkun.com/ch/zukan/n204"
+  },
+  {
+    "name": "フォレトス",
+    "url": "https://yakkun.com/ch/zukan/n205"
+  },
+  {
+    "name": "ノコッチ",
+    "url": "https://yakkun.com/ch/zukan/n206"
+  },
+  {
+    "name": "グライガー",
+    "url": "https://yakkun.com/ch/zukan/n207"
+  },
+  {
+    "name": "ハガネール",
+    "url": "https://yakkun.com/ch/zukan/n208"
+  },
+  {
+    "name": "メガハガネール",
+    "url": "https://yakkun.com/ch/zukan/n208m"
+  },
+  {
+    "name": "ブルー",
+    "url": "https://yakkun.com/ch/zukan/n209"
+  },
+  {
+    "name": "グランブル",
+    "url": "https://yakkun.com/ch/zukan/n210"
+  },
+  {
+    "name": "ハリーセン",
+    "url": "https://yakkun.com/ch/zukan/n211"
+  },
+  {
+    "name": "ハリーセン(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n211h"
+  },
+  {
+    "name": "ハッサム",
+    "url": "https://yakkun.com/ch/zukan/n212"
+  },
+  {
+    "name": "メガハッサム",
+    "url": "https://yakkun.com/ch/zukan/n212m"
+  },
+  {
+    "name": "ツボツボ",
+    "url": "https://yakkun.com/ch/zukan/n213"
+  },
+  {
+    "name": "ヘラクロス",
+    "url": "https://yakkun.com/ch/zukan/n214"
+  },
+  {
+    "name": "メガヘラクロス",
+    "url": "https://yakkun.com/ch/zukan/n214m"
+  },
+  {
+    "name": "ニューラ",
+    "url": "https://yakkun.com/ch/zukan/n215"
+  },
+  {
+    "name": "ニューラ(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n215h"
+  },
+  {
+    "name": "ヒメグマ",
+    "url": "https://yakkun.com/ch/zukan/n216"
+  },
+  {
+    "name": "リングマ",
+    "url": "https://yakkun.com/ch/zukan/n217"
+  },
+  {
+    "name": "マグマッグ",
+    "url": "https://yakkun.com/ch/zukan/n218"
+  },
+  {
+    "name": "マグカルゴ",
+    "url": "https://yakkun.com/ch/zukan/n219"
+  },
+  {
+    "name": "ウリムー",
+    "url": "https://yakkun.com/ch/zukan/n220"
+  },
+  {
+    "name": "イノムー",
+    "url": "https://yakkun.com/ch/zukan/n221"
+  },
+  {
+    "name": "サニーゴ",
+    "url": "https://yakkun.com/ch/zukan/n222"
+  },
+  {
+    "name": "サニーゴ(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n222g"
+  },
+  {
+    "name": "テッポウオ",
+    "url": "https://yakkun.com/ch/zukan/n223"
+  },
+  {
+    "name": "オクタン",
+    "url": "https://yakkun.com/ch/zukan/n224"
+  },
+  {
+    "name": "デリバード",
+    "url": "https://yakkun.com/ch/zukan/n225"
+  },
+  {
+    "name": "マンタイン",
+    "url": "https://yakkun.com/ch/zukan/n226"
+  },
+  {
+    "name": "エアームド",
+    "url": "https://yakkun.com/ch/zukan/n227"
+  },
+  {
+    "name": "メガエアームド",
+    "url": "https://yakkun.com/ch/zukan/n227m"
+  },
+  {
+    "name": "デルビル",
+    "url": "https://yakkun.com/ch/zukan/n228"
+  },
+  {
+    "name": "ヘルガー",
+    "url": "https://yakkun.com/ch/zukan/n229"
+  },
+  {
+    "name": "メガヘルガー",
+    "url": "https://yakkun.com/ch/zukan/n229m"
+  },
+  {
+    "name": "キングドラ",
+    "url": "https://yakkun.com/ch/zukan/n230"
+  },
+  {
+    "name": "ゴマゾウ",
+    "url": "https://yakkun.com/ch/zukan/n231"
+  },
+  {
+    "name": "ドンファン",
+    "url": "https://yakkun.com/ch/zukan/n232"
+  },
+  {
+    "name": "ポリゴン2",
+    "url": "https://yakkun.com/ch/zukan/n233"
+  },
+  {
+    "name": "オドシシ",
+    "url": "https://yakkun.com/ch/zukan/n234"
+  },
+  {
+    "name": "ドーブル",
+    "url": "https://yakkun.com/ch/zukan/n235"
+  },
+  {
+    "name": "バルキー",
+    "url": "https://yakkun.com/ch/zukan/n236"
+  },
+  {
+    "name": "カポエラー",
+    "url": "https://yakkun.com/ch/zukan/n237"
+  },
+  {
+    "name": "ムチュール",
+    "url": "https://yakkun.com/ch/zukan/n238"
+  },
+  {
+    "name": "エレキッド",
+    "url": "https://yakkun.com/ch/zukan/n239"
+  },
+  {
+    "name": "ブビィ",
+    "url": "https://yakkun.com/ch/zukan/n240"
+  },
+  {
+    "name": "ミルタンク",
+    "url": "https://yakkun.com/ch/zukan/n241"
+  },
+  {
+    "name": "ハピナス",
+    "url": "https://yakkun.com/ch/zukan/n242"
+  },
+  {
+    "name": "ライコウ",
+    "url": "https://yakkun.com/ch/zukan/n243"
+  },
+  {
+    "name": "エンテイ",
+    "url": "https://yakkun.com/ch/zukan/n244"
+  },
+  {
+    "name": "スイクン",
+    "url": "https://yakkun.com/ch/zukan/n245"
+  },
+  {
+    "name": "ヨーギラス",
+    "url": "https://yakkun.com/ch/zukan/n246"
+  },
+  {
+    "name": "サナギラス",
+    "url": "https://yakkun.com/ch/zukan/n247"
+  },
+  {
+    "name": "バンギラス",
+    "url": "https://yakkun.com/ch/zukan/n248"
+  },
+  {
+    "name": "メガバンギラス",
+    "url": "https://yakkun.com/ch/zukan/n248m"
+  },
+  {
+    "name": "ルギア",
+    "url": "https://yakkun.com/ch/zukan/n249"
+  },
+  {
+    "name": "ホウオウ",
+    "url": "https://yakkun.com/ch/zukan/n250"
+  },
+  {
+    "name": "セレビィ",
+    "url": "https://yakkun.com/ch/zukan/n251"
+  },
+  {
+    "name": "キモリ",
+    "url": "https://yakkun.com/ch/zukan/n252"
+  },
+  {
+    "name": "ジュプトル",
+    "url": "https://yakkun.com/ch/zukan/n253"
+  },
+  {
+    "name": "ジュカイン",
+    "url": "https://yakkun.com/ch/zukan/n254"
+  },
+  {
+    "name": "メガジュカイン",
+    "url": "https://yakkun.com/ch/zukan/n254m"
+  },
+  {
+    "name": "アチャモ",
+    "url": "https://yakkun.com/ch/zukan/n255"
+  },
+  {
+    "name": "ワカシャモ",
+    "url": "https://yakkun.com/ch/zukan/n256"
+  },
+  {
+    "name": "バシャーモ",
+    "url": "https://yakkun.com/ch/zukan/n257"
+  },
+  {
+    "name": "メガバシャーモ",
+    "url": "https://yakkun.com/ch/zukan/n257m"
+  },
+  {
+    "name": "ミズゴロウ",
+    "url": "https://yakkun.com/ch/zukan/n258"
+  },
+  {
+    "name": "ヌマクロー",
+    "url": "https://yakkun.com/ch/zukan/n259"
+  },
+  {
+    "name": "ラグラージ",
+    "url": "https://yakkun.com/ch/zukan/n260"
+  },
+  {
+    "name": "メガラグラージ",
+    "url": "https://yakkun.com/ch/zukan/n260m"
+  },
+  {
+    "name": "ポチエナ",
+    "url": "https://yakkun.com/ch/zukan/n261"
+  },
+  {
+    "name": "グラエナ",
+    "url": "https://yakkun.com/ch/zukan/n262"
+  },
+  {
+    "name": "ジグザグマ",
+    "url": "https://yakkun.com/ch/zukan/n263"
+  },
+  {
+    "name": "ジグザグマ(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n263g"
+  },
+  {
+    "name": "マッスグマ",
+    "url": "https://yakkun.com/ch/zukan/n264"
+  },
+  {
+    "name": "マッスグマ(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n264g"
+  },
+  {
+    "name": "ケムッソ",
+    "url": "https://yakkun.com/ch/zukan/n265"
+  },
+  {
+    "name": "カラサリス",
+    "url": "https://yakkun.com/ch/zukan/n266"
+  },
+  {
+    "name": "アゲハント",
+    "url": "https://yakkun.com/ch/zukan/n267"
+  },
+  {
+    "name": "マユルド",
+    "url": "https://yakkun.com/ch/zukan/n268"
+  },
+  {
+    "name": "ドクケイル",
+    "url": "https://yakkun.com/ch/zukan/n269"
+  },
+  {
+    "name": "ハスボー",
+    "url": "https://yakkun.com/ch/zukan/n270"
+  },
+  {
+    "name": "ハスブレロ",
+    "url": "https://yakkun.com/ch/zukan/n271"
+  },
+  {
+    "name": "ルンパッパ",
+    "url": "https://yakkun.com/ch/zukan/n272"
+  },
+  {
+    "name": "タネボー",
+    "url": "https://yakkun.com/ch/zukan/n273"
+  },
+  {
+    "name": "コノハナ",
+    "url": "https://yakkun.com/ch/zukan/n274"
+  },
+  {
+    "name": "ダーテング",
+    "url": "https://yakkun.com/ch/zukan/n275"
+  },
+  {
+    "name": "スバメ",
+    "url": "https://yakkun.com/ch/zukan/n276"
+  },
+  {
+    "name": "オオスバメ",
+    "url": "https://yakkun.com/ch/zukan/n277"
+  },
+  {
+    "name": "キャモメ",
+    "url": "https://yakkun.com/ch/zukan/n278"
+  },
+  {
+    "name": "ペリッパー",
+    "url": "https://yakkun.com/ch/zukan/n279"
+  },
+  {
+    "name": "ラルトス",
+    "url": "https://yakkun.com/ch/zukan/n280"
+  },
+  {
+    "name": "キルリア",
+    "url": "https://yakkun.com/ch/zukan/n281"
+  },
+  {
+    "name": "サーナイト",
+    "url": "https://yakkun.com/ch/zukan/n282"
+  },
+  {
+    "name": "メガサーナイト",
+    "url": "https://yakkun.com/ch/zukan/n282m"
+  },
+  {
+    "name": "アメタマ",
+    "url": "https://yakkun.com/ch/zukan/n283"
+  },
+  {
+    "name": "アメモース",
+    "url": "https://yakkun.com/ch/zukan/n284"
+  },
+  {
+    "name": "キノココ",
+    "url": "https://yakkun.com/ch/zukan/n285"
+  },
+  {
+    "name": "キノガッサ",
+    "url": "https://yakkun.com/ch/zukan/n286"
+  },
+  {
+    "name": "ナマケロ",
+    "url": "https://yakkun.com/ch/zukan/n287"
+  },
+  {
+    "name": "ヤルキモノ",
+    "url": "https://yakkun.com/ch/zukan/n288"
+  },
+  {
+    "name": "ケッキング",
+    "url": "https://yakkun.com/ch/zukan/n289"
+  },
+  {
+    "name": "ツチニン",
+    "url": "https://yakkun.com/ch/zukan/n290"
+  },
+  {
+    "name": "テッカニン",
+    "url": "https://yakkun.com/ch/zukan/n291"
+  },
+  {
+    "name": "ヌケニン",
+    "url": "https://yakkun.com/ch/zukan/n292"
+  },
+  {
+    "name": "ゴニョニョ",
+    "url": "https://yakkun.com/ch/zukan/n293"
+  },
+  {
+    "name": "ドゴーム",
+    "url": "https://yakkun.com/ch/zukan/n294"
+  },
+  {
+    "name": "バクオング",
+    "url": "https://yakkun.com/ch/zukan/n295"
+  },
+  {
+    "name": "マクノシタ",
+    "url": "https://yakkun.com/ch/zukan/n296"
+  },
+  {
+    "name": "ハリテヤマ",
+    "url": "https://yakkun.com/ch/zukan/n297"
+  },
+  {
+    "name": "ルリリ",
+    "url": "https://yakkun.com/ch/zukan/n298"
+  },
+  {
+    "name": "ノズパス",
+    "url": "https://yakkun.com/ch/zukan/n299"
+  },
+  {
+    "name": "エネコ",
+    "url": "https://yakkun.com/ch/zukan/n300"
+  },
+  {
+    "name": "エネコロロ",
+    "url": "https://yakkun.com/ch/zukan/n301"
+  },
+  {
+    "name": "ヤミラミ",
+    "url": "https://yakkun.com/ch/zukan/n302"
+  },
+  {
+    "name": "メガヤミラミ",
+    "url": "https://yakkun.com/ch/zukan/n302m"
+  },
+  {
+    "name": "クチート",
+    "url": "https://yakkun.com/ch/zukan/n303"
+  },
+  {
+    "name": "メガクチート",
+    "url": "https://yakkun.com/ch/zukan/n303m"
+  },
+  {
+    "name": "ココドラ",
+    "url": "https://yakkun.com/ch/zukan/n304"
+  },
+  {
+    "name": "コドラ",
+    "url": "https://yakkun.com/ch/zukan/n305"
+  },
+  {
+    "name": "ボスゴドラ",
+    "url": "https://yakkun.com/ch/zukan/n306"
+  },
+  {
+    "name": "メガボスゴドラ",
+    "url": "https://yakkun.com/ch/zukan/n306m"
+  },
+  {
+    "name": "アサナン",
+    "url": "https://yakkun.com/ch/zukan/n307"
+  },
+  {
+    "name": "チャーレム",
+    "url": "https://yakkun.com/ch/zukan/n308"
+  },
+  {
+    "name": "メガチャーレム",
+    "url": "https://yakkun.com/ch/zukan/n308m"
+  },
+  {
+    "name": "ラクライ",
+    "url": "https://yakkun.com/ch/zukan/n309"
+  },
+  {
+    "name": "ライボルト",
+    "url": "https://yakkun.com/ch/zukan/n310"
+  },
+  {
+    "name": "メガライボルト",
+    "url": "https://yakkun.com/ch/zukan/n310m"
+  },
+  {
+    "name": "プラスル",
+    "url": "https://yakkun.com/ch/zukan/n311"
+  },
+  {
+    "name": "マイナン",
+    "url": "https://yakkun.com/ch/zukan/n312"
+  },
+  {
+    "name": "バルビート",
+    "url": "https://yakkun.com/ch/zukan/n313"
+  },
+  {
+    "name": "イルミーゼ",
+    "url": "https://yakkun.com/ch/zukan/n314"
+  },
+  {
+    "name": "ロゼリア",
+    "url": "https://yakkun.com/ch/zukan/n315"
+  },
+  {
+    "name": "ゴクリン",
+    "url": "https://yakkun.com/ch/zukan/n316"
+  },
+  {
+    "name": "マルノーム",
+    "url": "https://yakkun.com/ch/zukan/n317"
+  },
+  {
+    "name": "キバニア",
+    "url": "https://yakkun.com/ch/zukan/n318"
+  },
+  {
+    "name": "サメハダー",
+    "url": "https://yakkun.com/ch/zukan/n319"
+  },
+  {
+    "name": "メガサメハダー",
+    "url": "https://yakkun.com/ch/zukan/n319m"
+  },
+  {
+    "name": "ホエルコ",
+    "url": "https://yakkun.com/ch/zukan/n320"
+  },
+  {
+    "name": "ホエルオー",
+    "url": "https://yakkun.com/ch/zukan/n321"
+  },
+  {
+    "name": "ドンメル",
+    "url": "https://yakkun.com/ch/zukan/n322"
+  },
+  {
+    "name": "バクーダ",
+    "url": "https://yakkun.com/ch/zukan/n323"
+  },
+  {
+    "name": "メガバクーダ",
+    "url": "https://yakkun.com/ch/zukan/n323m"
+  },
+  {
+    "name": "コータス",
+    "url": "https://yakkun.com/ch/zukan/n324"
+  },
+  {
+    "name": "バネブー",
+    "url": "https://yakkun.com/ch/zukan/n325"
+  },
+  {
+    "name": "ブーピッグ",
+    "url": "https://yakkun.com/ch/zukan/n326"
+  },
+  {
+    "name": "パッチール",
+    "url": "https://yakkun.com/ch/zukan/n327"
+  },
+  {
+    "name": "ナックラー",
+    "url": "https://yakkun.com/ch/zukan/n328"
+  },
+  {
+    "name": "ビブラーバ",
+    "url": "https://yakkun.com/ch/zukan/n329"
+  },
+  {
+    "name": "フライゴン",
+    "url": "https://yakkun.com/ch/zukan/n330"
+  },
+  {
+    "name": "サボネア",
+    "url": "https://yakkun.com/ch/zukan/n331"
+  },
+  {
+    "name": "ノクタス",
+    "url": "https://yakkun.com/ch/zukan/n332"
+  },
+  {
+    "name": "チルット",
+    "url": "https://yakkun.com/ch/zukan/n333"
+  },
+  {
+    "name": "チルタリス",
+    "url": "https://yakkun.com/ch/zukan/n334"
+  },
+  {
+    "name": "メガチルタリス",
+    "url": "https://yakkun.com/ch/zukan/n334m"
+  },
+  {
+    "name": "ザングース",
+    "url": "https://yakkun.com/ch/zukan/n335"
+  },
+  {
+    "name": "ハブネーク",
+    "url": "https://yakkun.com/ch/zukan/n336"
+  },
+  {
+    "name": "ルナトーン",
+    "url": "https://yakkun.com/ch/zukan/n337"
+  },
+  {
+    "name": "ソルロック",
+    "url": "https://yakkun.com/ch/zukan/n338"
+  },
+  {
+    "name": "ドジョッチ",
+    "url": "https://yakkun.com/ch/zukan/n339"
+  },
+  {
+    "name": "ナマズン",
+    "url": "https://yakkun.com/ch/zukan/n340"
+  },
+  {
+    "name": "ヘイガニ",
+    "url": "https://yakkun.com/ch/zukan/n341"
+  },
+  {
+    "name": "シザリガー",
+    "url": "https://yakkun.com/ch/zukan/n342"
+  },
+  {
+    "name": "ヤジロン",
+    "url": "https://yakkun.com/ch/zukan/n343"
+  },
+  {
+    "name": "ネンドール",
+    "url": "https://yakkun.com/ch/zukan/n344"
+  },
+  {
+    "name": "リリーラ",
+    "url": "https://yakkun.com/ch/zukan/n345"
+  },
+  {
+    "name": "ユレイドル",
+    "url": "https://yakkun.com/ch/zukan/n346"
+  },
+  {
+    "name": "アノプス",
+    "url": "https://yakkun.com/ch/zukan/n347"
+  },
+  {
+    "name": "アーマルド",
+    "url": "https://yakkun.com/ch/zukan/n348"
+  },
+  {
+    "name": "ヒンバス",
+    "url": "https://yakkun.com/ch/zukan/n349"
+  },
+  {
+    "name": "ミロカロス",
+    "url": "https://yakkun.com/ch/zukan/n350"
+  },
+  {
+    "name": "ポワルン",
+    "url": "https://yakkun.com/ch/zukan/n351"
+  },
+  {
+    "name": "カクレオン",
+    "url": "https://yakkun.com/ch/zukan/n352"
+  },
+  {
+    "name": "カゲボウズ",
+    "url": "https://yakkun.com/ch/zukan/n353"
+  },
+  {
+    "name": "ジュペッタ",
+    "url": "https://yakkun.com/ch/zukan/n354"
+  },
+  {
+    "name": "メガジュペッタ",
+    "url": "https://yakkun.com/ch/zukan/n354m"
+  },
+  {
+    "name": "ヨマワル",
+    "url": "https://yakkun.com/ch/zukan/n355"
+  },
+  {
+    "name": "サマヨール",
+    "url": "https://yakkun.com/ch/zukan/n356"
+  },
+  {
+    "name": "トロピウス",
+    "url": "https://yakkun.com/ch/zukan/n357"
+  },
+  {
+    "name": "チリーン",
+    "url": "https://yakkun.com/ch/zukan/n358"
+  },
+  {
+    "name": "メガチリーン",
+    "url": "https://yakkun.com/ch/zukan/n358m"
+  },
+  {
+    "name": "アブソル",
+    "url": "https://yakkun.com/ch/zukan/n359"
+  },
+  {
+    "name": "メガアブソル",
+    "url": "https://yakkun.com/ch/zukan/n359m"
+  },
+  {
+    "name": "メガアブソルZ",
+    "url": "https://yakkun.com/ch/zukan/n359z"
+  },
+  {
+    "name": "ソーナノ",
+    "url": "https://yakkun.com/ch/zukan/n360"
+  },
+  {
+    "name": "ユキワラシ",
+    "url": "https://yakkun.com/ch/zukan/n361"
+  },
+  {
+    "name": "オニゴーリ",
+    "url": "https://yakkun.com/ch/zukan/n362"
+  },
+  {
+    "name": "メガオニゴーリ",
+    "url": "https://yakkun.com/ch/zukan/n362m"
+  },
+  {
+    "name": "タマザラシ",
+    "url": "https://yakkun.com/ch/zukan/n363"
+  },
+  {
+    "name": "トドグラー",
+    "url": "https://yakkun.com/ch/zukan/n364"
+  },
+  {
+    "name": "トドゼルガ",
+    "url": "https://yakkun.com/ch/zukan/n365"
+  },
+  {
+    "name": "パールル",
+    "url": "https://yakkun.com/ch/zukan/n366"
+  },
+  {
+    "name": "ハンテール",
+    "url": "https://yakkun.com/ch/zukan/n367"
+  },
+  {
+    "name": "サクラビス",
+    "url": "https://yakkun.com/ch/zukan/n368"
+  },
+  {
+    "name": "ジーランス",
+    "url": "https://yakkun.com/ch/zukan/n369"
+  },
+  {
+    "name": "ラブカス",
+    "url": "https://yakkun.com/ch/zukan/n370"
+  },
+  {
+    "name": "タツベイ",
+    "url": "https://yakkun.com/ch/zukan/n371"
+  },
+  {
+    "name": "コモルー",
+    "url": "https://yakkun.com/ch/zukan/n372"
+  },
+  {
+    "name": "ボーマンダ",
+    "url": "https://yakkun.com/ch/zukan/n373"
+  },
+  {
+    "name": "メガボーマンダ",
+    "url": "https://yakkun.com/ch/zukan/n373m"
+  },
+  {
+    "name": "ダンバル",
+    "url": "https://yakkun.com/ch/zukan/n374"
+  },
+  {
+    "name": "メタング",
+    "url": "https://yakkun.com/ch/zukan/n375"
+  },
+  {
+    "name": "メタグロス",
+    "url": "https://yakkun.com/ch/zukan/n376"
+  },
+  {
+    "name": "メガメタグロス",
+    "url": "https://yakkun.com/ch/zukan/n376m"
+  },
+  {
+    "name": "レジロック",
+    "url": "https://yakkun.com/ch/zukan/n377"
+  },
+  {
+    "name": "レジアイス",
+    "url": "https://yakkun.com/ch/zukan/n378"
+  },
+  {
+    "name": "レジスチル",
+    "url": "https://yakkun.com/ch/zukan/n379"
+  },
+  {
+    "name": "ラティアス",
+    "url": "https://yakkun.com/ch/zukan/n380"
+  },
+  {
+    "name": "メガラティアス",
+    "url": "https://yakkun.com/ch/zukan/n380m"
+  },
+  {
+    "name": "ラティオス",
+    "url": "https://yakkun.com/ch/zukan/n381"
+  },
+  {
+    "name": "メガラティオス",
+    "url": "https://yakkun.com/ch/zukan/n381m"
+  },
+  {
+    "name": "カイオーガ",
+    "url": "https://yakkun.com/ch/zukan/n382"
+  },
+  {
+    "name": "ゲンシカイオーガ",
+    "url": "https://yakkun.com/ch/zukan/n382p"
+  },
+  {
+    "name": "グラードン",
+    "url": "https://yakkun.com/ch/zukan/n383"
+  },
+  {
+    "name": "ゲンシグラードン",
+    "url": "https://yakkun.com/ch/zukan/n383p"
+  },
+  {
+    "name": "レックウザ",
+    "url": "https://yakkun.com/ch/zukan/n384"
+  },
+  {
+    "name": "メガレックウザ",
+    "url": "https://yakkun.com/ch/zukan/n384m"
+  },
+  {
+    "name": "ジラーチ",
+    "url": "https://yakkun.com/ch/zukan/n385"
+  },
+  {
+    "name": "デオキシス(ノーマル)",
+    "url": "https://yakkun.com/ch/zukan/n386"
+  },
+  {
+    "name": "デオキシス(アタック)",
+    "url": "https://yakkun.com/ch/zukan/n386a"
+  },
+  {
+    "name": "デオキシス(ディフェンス)",
+    "url": "https://yakkun.com/ch/zukan/n386d"
+  },
+  {
+    "name": "デオキシス(スピード)",
+    "url": "https://yakkun.com/ch/zukan/n386s"
+  },
+  {
+    "name": "ナエトル",
+    "url": "https://yakkun.com/ch/zukan/n387"
+  },
+  {
+    "name": "ハヤシガメ",
+    "url": "https://yakkun.com/ch/zukan/n388"
+  },
+  {
+    "name": "ドダイトス",
+    "url": "https://yakkun.com/ch/zukan/n389"
+  },
+  {
+    "name": "ヒコザル",
+    "url": "https://yakkun.com/ch/zukan/n390"
+  },
+  {
+    "name": "モウカザル",
+    "url": "https://yakkun.com/ch/zukan/n391"
+  },
+  {
+    "name": "ゴウカザル",
+    "url": "https://yakkun.com/ch/zukan/n392"
+  },
+  {
+    "name": "ポッチャマ",
+    "url": "https://yakkun.com/ch/zukan/n393"
+  },
+  {
+    "name": "ポッタイシ",
+    "url": "https://yakkun.com/ch/zukan/n394"
+  },
+  {
+    "name": "エンペルト",
+    "url": "https://yakkun.com/ch/zukan/n395"
+  },
+  {
+    "name": "ムックル",
+    "url": "https://yakkun.com/ch/zukan/n396"
+  },
+  {
+    "name": "ムクバード",
+    "url": "https://yakkun.com/ch/zukan/n397"
+  },
+  {
+    "name": "ムクホーク",
+    "url": "https://yakkun.com/ch/zukan/n398"
+  },
+  {
+    "name": "メガムクホーク",
+    "url": "https://yakkun.com/ch/zukan/n398m"
+  },
+  {
+    "name": "ビッパ",
+    "url": "https://yakkun.com/ch/zukan/n399"
+  },
+  {
+    "name": "ビーダル",
+    "url": "https://yakkun.com/ch/zukan/n400"
+  },
+  {
+    "name": "コロボーシ",
+    "url": "https://yakkun.com/ch/zukan/n401"
+  },
+  {
+    "name": "コロトック",
+    "url": "https://yakkun.com/ch/zukan/n402"
+  },
+  {
+    "name": "コリンク",
+    "url": "https://yakkun.com/ch/zukan/n403"
+  },
+  {
+    "name": "ルクシオ",
+    "url": "https://yakkun.com/ch/zukan/n404"
+  },
+  {
+    "name": "レントラー",
+    "url": "https://yakkun.com/ch/zukan/n405"
+  },
+  {
+    "name": "スボミー",
+    "url": "https://yakkun.com/ch/zukan/n406"
+  },
+  {
+    "name": "ロズレイド",
+    "url": "https://yakkun.com/ch/zukan/n407"
+  },
+  {
+    "name": "ズガイドス",
+    "url": "https://yakkun.com/ch/zukan/n408"
+  },
+  {
+    "name": "ラムパルド",
+    "url": "https://yakkun.com/ch/zukan/n409"
+  },
+  {
+    "name": "タテトプス",
+    "url": "https://yakkun.com/ch/zukan/n410"
+  },
+  {
+    "name": "トリデプス",
+    "url": "https://yakkun.com/ch/zukan/n411"
+  },
+  {
+    "name": "ミノムッチ(くさき)",
+    "url": "https://yakkun.com/ch/zukan/n412"
+  },
+  {
+    "name": "ミノマダム(くさき)",
+    "url": "https://yakkun.com/ch/zukan/n413"
+  },
+  {
+    "name": "ミノマダム(すなち)",
+    "url": "https://yakkun.com/ch/zukan/n413s"
+  },
+  {
+    "name": "ミノマダム(ゴミ)",
+    "url": "https://yakkun.com/ch/zukan/n413d"
+  },
+  {
+    "name": "ガーメイル",
+    "url": "https://yakkun.com/ch/zukan/n414"
+  },
+  {
+    "name": "ミツハニー",
+    "url": "https://yakkun.com/ch/zukan/n415"
+  },
+  {
+    "name": "ビークイン",
+    "url": "https://yakkun.com/ch/zukan/n416"
+  },
+  {
+    "name": "パチリス",
+    "url": "https://yakkun.com/ch/zukan/n417"
+  },
+  {
+    "name": "ブイゼル",
+    "url": "https://yakkun.com/ch/zukan/n418"
+  },
+  {
+    "name": "フローゼル",
+    "url": "https://yakkun.com/ch/zukan/n419"
+  },
+  {
+    "name": "チェリンボ",
+    "url": "https://yakkun.com/ch/zukan/n420"
+  },
+  {
+    "name": "チェリム",
+    "url": "https://yakkun.com/ch/zukan/n421"
+  },
+  {
+    "name": "カラナクシ",
+    "url": "https://yakkun.com/ch/zukan/n422"
+  },
+  {
+    "name": "トリトドン",
+    "url": "https://yakkun.com/ch/zukan/n423"
+  },
+  {
+    "name": "エテボース",
+    "url": "https://yakkun.com/ch/zukan/n424"
+  },
+  {
+    "name": "フワンテ",
+    "url": "https://yakkun.com/ch/zukan/n425"
+  },
+  {
+    "name": "フワライド",
+    "url": "https://yakkun.com/ch/zukan/n426"
+  },
+  {
+    "name": "ミミロル",
+    "url": "https://yakkun.com/ch/zukan/n427"
+  },
+  {
+    "name": "ミミロップ",
+    "url": "https://yakkun.com/ch/zukan/n428"
+  },
+  {
+    "name": "メガミミロップ",
+    "url": "https://yakkun.com/ch/zukan/n428m"
+  },
+  {
+    "name": "ムウマージ",
+    "url": "https://yakkun.com/ch/zukan/n429"
+  },
+  {
+    "name": "ドンカラス",
+    "url": "https://yakkun.com/ch/zukan/n430"
+  },
+  {
+    "name": "ニャルマー",
+    "url": "https://yakkun.com/ch/zukan/n431"
+  },
+  {
+    "name": "ブニャット",
+    "url": "https://yakkun.com/ch/zukan/n432"
+  },
+  {
+    "name": "リーシャン",
+    "url": "https://yakkun.com/ch/zukan/n433"
+  },
+  {
+    "name": "スカンプー",
+    "url": "https://yakkun.com/ch/zukan/n434"
+  },
+  {
+    "name": "スカタンク",
+    "url": "https://yakkun.com/ch/zukan/n435"
+  },
+  {
+    "name": "ドーミラー",
+    "url": "https://yakkun.com/ch/zukan/n436"
+  },
+  {
+    "name": "ドータクン",
+    "url": "https://yakkun.com/ch/zukan/n437"
+  },
+  {
+    "name": "ウソハチ",
+    "url": "https://yakkun.com/ch/zukan/n438"
+  },
+  {
+    "name": "マネネ",
+    "url": "https://yakkun.com/ch/zukan/n439"
+  },
+  {
+    "name": "ピンプク",
+    "url": "https://yakkun.com/ch/zukan/n440"
+  },
+  {
+    "name": "ペラップ",
+    "url": "https://yakkun.com/ch/zukan/n441"
+  },
+  {
+    "name": "ミカルゲ",
+    "url": "https://yakkun.com/ch/zukan/n442"
+  },
+  {
+    "name": "フカマル",
+    "url": "https://yakkun.com/ch/zukan/n443"
+  },
+  {
+    "name": "ガバイト",
+    "url": "https://yakkun.com/ch/zukan/n444"
+  },
+  {
+    "name": "ガブリアス",
+    "url": "https://yakkun.com/ch/zukan/n445"
+  },
+  {
+    "name": "メガガブリアス",
+    "url": "https://yakkun.com/ch/zukan/n445m"
+  },
+  {
+    "name": "メガガブリアスZ",
+    "url": "https://yakkun.com/ch/zukan/n445z"
+  },
+  {
+    "name": "ゴンベ",
+    "url": "https://yakkun.com/ch/zukan/n446"
+  },
+  {
+    "name": "リオル",
+    "url": "https://yakkun.com/ch/zukan/n447"
+  },
+  {
+    "name": "ルカリオ",
+    "url": "https://yakkun.com/ch/zukan/n448"
+  },
+  {
+    "name": "メガルカリオ",
+    "url": "https://yakkun.com/ch/zukan/n448m"
+  },
+  {
+    "name": "メガルカリオZ",
+    "url": "https://yakkun.com/ch/zukan/n448z"
+  },
+  {
+    "name": "ヒポポタス",
+    "url": "https://yakkun.com/ch/zukan/n449"
+  },
+  {
+    "name": "カバルドン",
+    "url": "https://yakkun.com/ch/zukan/n450"
+  },
+  {
+    "name": "スコルピ",
+    "url": "https://yakkun.com/ch/zukan/n451"
+  },
+  {
+    "name": "ドラピオン",
+    "url": "https://yakkun.com/ch/zukan/n452"
+  },
+  {
+    "name": "グレッグル",
+    "url": "https://yakkun.com/ch/zukan/n453"
+  },
+  {
+    "name": "ドクロッグ",
+    "url": "https://yakkun.com/ch/zukan/n454"
+  },
+  {
+    "name": "マスキッパ",
+    "url": "https://yakkun.com/ch/zukan/n455"
+  },
+  {
+    "name": "ケイコウオ",
+    "url": "https://yakkun.com/ch/zukan/n456"
+  },
+  {
+    "name": "ネオラント",
+    "url": "https://yakkun.com/ch/zukan/n457"
+  },
+  {
+    "name": "タマンタ",
+    "url": "https://yakkun.com/ch/zukan/n458"
+  },
+  {
+    "name": "ユキカブリ",
+    "url": "https://yakkun.com/ch/zukan/n459"
+  },
+  {
+    "name": "ユキノオー",
+    "url": "https://yakkun.com/ch/zukan/n460"
+  },
+  {
+    "name": "メガユキノオー",
+    "url": "https://yakkun.com/ch/zukan/n460m"
+  },
+  {
+    "name": "マニューラ",
+    "url": "https://yakkun.com/ch/zukan/n461"
+  },
+  {
+    "name": "ジバコイル",
+    "url": "https://yakkun.com/ch/zukan/n462"
+  },
+  {
+    "name": "ベロベルト",
+    "url": "https://yakkun.com/ch/zukan/n463"
+  },
+  {
+    "name": "ドサイドン",
+    "url": "https://yakkun.com/ch/zukan/n464"
+  },
+  {
+    "name": "モジャンボ",
+    "url": "https://yakkun.com/ch/zukan/n465"
+  },
+  {
+    "name": "エレキブル",
+    "url": "https://yakkun.com/ch/zukan/n466"
+  },
+  {
+    "name": "ブーバーン",
+    "url": "https://yakkun.com/ch/zukan/n467"
+  },
+  {
+    "name": "トゲキッス",
+    "url": "https://yakkun.com/ch/zukan/n468"
+  },
+  {
+    "name": "メガヤンマ",
+    "url": "https://yakkun.com/ch/zukan/n469"
+  },
+  {
+    "name": "リーフィア",
+    "url": "https://yakkun.com/ch/zukan/n470"
+  },
+  {
+    "name": "グレイシア",
+    "url": "https://yakkun.com/ch/zukan/n471"
+  },
+  {
+    "name": "グライオン",
+    "url": "https://yakkun.com/ch/zukan/n472"
+  },
+  {
+    "name": "マンムー",
+    "url": "https://yakkun.com/ch/zukan/n473"
+  },
+  {
+    "name": "ポリゴンZ",
+    "url": "https://yakkun.com/ch/zukan/n474"
+  },
+  {
+    "name": "エルレイド",
+    "url": "https://yakkun.com/ch/zukan/n475"
+  },
+  {
+    "name": "メガエルレイド",
+    "url": "https://yakkun.com/ch/zukan/n475m"
+  },
+  {
+    "name": "ダイノーズ",
+    "url": "https://yakkun.com/ch/zukan/n476"
+  },
+  {
+    "name": "ヨノワール",
+    "url": "https://yakkun.com/ch/zukan/n477"
+  },
+  {
+    "name": "ユキメノコ",
+    "url": "https://yakkun.com/ch/zukan/n478"
+  },
+  {
+    "name": "メガユキメノコ",
+    "url": "https://yakkun.com/ch/zukan/n478m"
+  },
+  {
+    "name": "ロトム",
+    "url": "https://yakkun.com/ch/zukan/n479"
+  },
+  {
+    "name": "ヒートロトム",
+    "url": "https://yakkun.com/ch/zukan/n479h"
+  },
+  {
+    "name": "ウォッシュロトム",
+    "url": "https://yakkun.com/ch/zukan/n479w"
+  },
+  {
+    "name": "フロストロトム",
+    "url": "https://yakkun.com/ch/zukan/n479f"
+  },
+  {
+    "name": "スピンロトム",
+    "url": "https://yakkun.com/ch/zukan/n479s"
+  },
+  {
+    "name": "カットロトム",
+    "url": "https://yakkun.com/ch/zukan/n479c"
+  },
+  {
+    "name": "ユクシー",
+    "url": "https://yakkun.com/ch/zukan/n480"
+  },
+  {
+    "name": "エムリット",
+    "url": "https://yakkun.com/ch/zukan/n481"
+  },
+  {
+    "name": "アグノム",
+    "url": "https://yakkun.com/ch/zukan/n482"
+  },
+  {
+    "name": "ディアルガ",
+    "url": "https://yakkun.com/ch/zukan/n483"
+  },
+  {
+    "name": "ディアルガ(オリジン)",
+    "url": "https://yakkun.com/ch/zukan/n483o"
+  },
+  {
+    "name": "パルキア",
+    "url": "https://yakkun.com/ch/zukan/n484"
+  },
+  {
+    "name": "パルキア(オリジン)",
+    "url": "https://yakkun.com/ch/zukan/n484o"
+  },
+  {
+    "name": "ヒードラン",
+    "url": "https://yakkun.com/ch/zukan/n485"
+  },
+  {
+    "name": "メガヒードラン",
+    "url": "https://yakkun.com/ch/zukan/n485m"
+  },
+  {
+    "name": "レジギガス",
+    "url": "https://yakkun.com/ch/zukan/n486"
+  },
+  {
+    "name": "ギラティナ(アナザー)",
+    "url": "https://yakkun.com/ch/zukan/n487"
+  },
+  {
+    "name": "ギラティナ(オリジン)",
+    "url": "https://yakkun.com/ch/zukan/n487o"
+  },
+  {
+    "name": "クレセリア",
+    "url": "https://yakkun.com/ch/zukan/n488"
+  },
+  {
+    "name": "フィオネ",
+    "url": "https://yakkun.com/ch/zukan/n489"
+  },
+  {
+    "name": "マナフィ",
+    "url": "https://yakkun.com/ch/zukan/n490"
+  },
+  {
+    "name": "ダークライ",
+    "url": "https://yakkun.com/ch/zukan/n491"
+  },
+  {
+    "name": "メガダークライ",
+    "url": "https://yakkun.com/ch/zukan/n491m"
+  },
+  {
+    "name": "シェイミ(ランド)",
+    "url": "https://yakkun.com/ch/zukan/n492"
+  },
+  {
+    "name": "シェイミ(スカイ)",
+    "url": "https://yakkun.com/ch/zukan/n492s"
+  },
+  {
+    "name": "アルセウス",
+    "url": "https://yakkun.com/ch/zukan/n493"
+  },
+  {
+    "name": "ビクティニ",
+    "url": "https://yakkun.com/ch/zukan/n494"
+  },
+  {
+    "name": "ツタージャ",
+    "url": "https://yakkun.com/ch/zukan/n495"
+  },
+  {
+    "name": "ジャノビー",
+    "url": "https://yakkun.com/ch/zukan/n496"
+  },
+  {
+    "name": "ジャローダ",
+    "url": "https://yakkun.com/ch/zukan/n497"
+  },
+  {
+    "name": "ポカブ",
+    "url": "https://yakkun.com/ch/zukan/n498"
+  },
+  {
+    "name": "チャオブー",
+    "url": "https://yakkun.com/ch/zukan/n499"
+  },
+  {
+    "name": "エンブオー",
+    "url": "https://yakkun.com/ch/zukan/n500"
+  },
+  {
+    "name": "メガエンブオー",
+    "url": "https://yakkun.com/ch/zukan/n500m"
+  },
+  {
+    "name": "ミジュマル",
+    "url": "https://yakkun.com/ch/zukan/n501"
+  },
+  {
+    "name": "フタチマル",
+    "url": "https://yakkun.com/ch/zukan/n502"
+  },
+  {
+    "name": "ダイケンキ",
+    "url": "https://yakkun.com/ch/zukan/n503"
+  },
+  {
+    "name": "ダイケンキ(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n503h"
+  },
+  {
+    "name": "ミネズミ",
+    "url": "https://yakkun.com/ch/zukan/n504"
+  },
+  {
+    "name": "ミルホッグ",
+    "url": "https://yakkun.com/ch/zukan/n505"
+  },
+  {
+    "name": "ヨーテリー",
+    "url": "https://yakkun.com/ch/zukan/n506"
+  },
+  {
+    "name": "ハーデリア",
+    "url": "https://yakkun.com/ch/zukan/n507"
+  },
+  {
+    "name": "ムーランド",
+    "url": "https://yakkun.com/ch/zukan/n508"
+  },
+  {
+    "name": "チョロネコ",
+    "url": "https://yakkun.com/ch/zukan/n509"
+  },
+  {
+    "name": "レパルダス",
+    "url": "https://yakkun.com/ch/zukan/n510"
+  },
+  {
+    "name": "ヤナップ",
+    "url": "https://yakkun.com/ch/zukan/n511"
+  },
+  {
+    "name": "ヤナッキー",
+    "url": "https://yakkun.com/ch/zukan/n512"
+  },
+  {
+    "name": "バオップ",
+    "url": "https://yakkun.com/ch/zukan/n513"
+  },
+  {
+    "name": "バオッキー",
+    "url": "https://yakkun.com/ch/zukan/n514"
+  },
+  {
+    "name": "ヒヤップ",
+    "url": "https://yakkun.com/ch/zukan/n515"
+  },
+  {
+    "name": "ヒヤッキー",
+    "url": "https://yakkun.com/ch/zukan/n516"
+  },
+  {
+    "name": "ムンナ",
+    "url": "https://yakkun.com/ch/zukan/n517"
+  },
+  {
+    "name": "ムシャーナ",
+    "url": "https://yakkun.com/ch/zukan/n518"
+  },
+  {
+    "name": "マメパト",
+    "url": "https://yakkun.com/ch/zukan/n519"
+  },
+  {
+    "name": "ハトーボー",
+    "url": "https://yakkun.com/ch/zukan/n520"
+  },
+  {
+    "name": "ケンホロウ",
+    "url": "https://yakkun.com/ch/zukan/n521"
+  },
+  {
+    "name": "シママ",
+    "url": "https://yakkun.com/ch/zukan/n522"
+  },
+  {
+    "name": "ゼブライカ",
+    "url": "https://yakkun.com/ch/zukan/n523"
+  },
+  {
+    "name": "ダンゴロ",
+    "url": "https://yakkun.com/ch/zukan/n524"
+  },
+  {
+    "name": "ガントル",
+    "url": "https://yakkun.com/ch/zukan/n525"
+  },
+  {
+    "name": "ギガイアス",
+    "url": "https://yakkun.com/ch/zukan/n526"
+  },
+  {
+    "name": "コロモリ",
+    "url": "https://yakkun.com/ch/zukan/n527"
+  },
+  {
+    "name": "ココロモリ",
+    "url": "https://yakkun.com/ch/zukan/n528"
+  },
+  {
+    "name": "モグリュー",
+    "url": "https://yakkun.com/ch/zukan/n529"
+  },
+  {
+    "name": "ドリュウズ",
+    "url": "https://yakkun.com/ch/zukan/n530"
+  },
+  {
+    "name": "メガドリュウズ",
+    "url": "https://yakkun.com/ch/zukan/n530m"
+  },
+  {
+    "name": "タブンネ",
+    "url": "https://yakkun.com/ch/zukan/n531"
+  },
+  {
+    "name": "メガタブンネ",
+    "url": "https://yakkun.com/ch/zukan/n531m"
+  },
+  {
+    "name": "ドッコラー",
+    "url": "https://yakkun.com/ch/zukan/n532"
+  },
+  {
+    "name": "ドテッコツ",
+    "url": "https://yakkun.com/ch/zukan/n533"
+  },
+  {
+    "name": "ローブシン",
+    "url": "https://yakkun.com/ch/zukan/n534"
+  },
+  {
+    "name": "オタマロ",
+    "url": "https://yakkun.com/ch/zukan/n535"
+  },
+  {
+    "name": "ガマガル",
+    "url": "https://yakkun.com/ch/zukan/n536"
+  },
+  {
+    "name": "ガマゲロゲ",
+    "url": "https://yakkun.com/ch/zukan/n537"
+  },
+  {
+    "name": "ナゲキ",
+    "url": "https://yakkun.com/ch/zukan/n538"
+  },
+  {
+    "name": "ダゲキ",
+    "url": "https://yakkun.com/ch/zukan/n539"
+  },
+  {
+    "name": "クルミル",
+    "url": "https://yakkun.com/ch/zukan/n540"
+  },
+  {
+    "name": "クルマユ",
+    "url": "https://yakkun.com/ch/zukan/n541"
+  },
+  {
+    "name": "ハハコモリ",
+    "url": "https://yakkun.com/ch/zukan/n542"
+  },
+  {
+    "name": "フシデ",
+    "url": "https://yakkun.com/ch/zukan/n543"
+  },
+  {
+    "name": "ホイーガ",
+    "url": "https://yakkun.com/ch/zukan/n544"
+  },
+  {
+    "name": "ペンドラー",
+    "url": "https://yakkun.com/ch/zukan/n545"
+  },
+  {
+    "name": "メガペンドラー",
+    "url": "https://yakkun.com/ch/zukan/n545m"
+  },
+  {
+    "name": "モンメン",
+    "url": "https://yakkun.com/ch/zukan/n546"
+  },
+  {
+    "name": "エルフーン",
+    "url": "https://yakkun.com/ch/zukan/n547"
+  },
+  {
+    "name": "チュリネ",
+    "url": "https://yakkun.com/ch/zukan/n548"
+  },
+  {
+    "name": "ドレディア",
+    "url": "https://yakkun.com/ch/zukan/n549"
+  },
+  {
+    "name": "ドレディア(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n549h"
+  },
+  {
+    "name": "バスラオ(赤)",
+    "url": "https://yakkun.com/ch/zukan/n550"
+  },
+  {
+    "name": "バスラオ(青)",
+    "url": "https://yakkun.com/ch/zukan/n550f"
+  },
+  {
+    "name": "バスラオ(白)",
+    "url": "https://yakkun.com/ch/zukan/n550w"
+  },
+  {
+    "name": "メグロコ",
+    "url": "https://yakkun.com/ch/zukan/n551"
+  },
+  {
+    "name": "ワルビル",
+    "url": "https://yakkun.com/ch/zukan/n552"
+  },
+  {
+    "name": "ワルビアル",
+    "url": "https://yakkun.com/ch/zukan/n553"
+  },
+  {
+    "name": "ダルマッカ",
+    "url": "https://yakkun.com/ch/zukan/n554"
+  },
+  {
+    "name": "ダルマッカ(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n554g"
+  },
+  {
+    "name": "ヒヒダルマ",
+    "url": "https://yakkun.com/ch/zukan/n555"
+  },
+  {
+    "name": "ヒヒダルマ(ダルマ)",
+    "url": "https://yakkun.com/ch/zukan/n555f"
+  },
+  {
+    "name": "ヒヒダルマ(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n555g"
+  },
+  {
+    "name": "ヒヒダルマ(ダルマ・ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n555h"
+  },
+  {
+    "name": "マラカッチ",
+    "url": "https://yakkun.com/ch/zukan/n556"
+  },
+  {
+    "name": "イシズマイ",
+    "url": "https://yakkun.com/ch/zukan/n557"
+  },
+  {
+    "name": "イワパレス",
+    "url": "https://yakkun.com/ch/zukan/n558"
+  },
+  {
+    "name": "ズルッグ",
+    "url": "https://yakkun.com/ch/zukan/n559"
+  },
+  {
+    "name": "ズルズキン",
+    "url": "https://yakkun.com/ch/zukan/n560"
+  },
+  {
+    "name": "メガズルズキン",
+    "url": "https://yakkun.com/ch/zukan/n560m"
+  },
+  {
+    "name": "シンボラー",
+    "url": "https://yakkun.com/ch/zukan/n561"
+  },
+  {
+    "name": "デスマス",
+    "url": "https://yakkun.com/ch/zukan/n562"
+  },
+  {
+    "name": "デスマス(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n562g"
+  },
+  {
+    "name": "デスカーン",
+    "url": "https://yakkun.com/ch/zukan/n563"
+  },
+  {
+    "name": "プロトーガ",
+    "url": "https://yakkun.com/ch/zukan/n564"
+  },
+  {
+    "name": "アバゴーラ",
+    "url": "https://yakkun.com/ch/zukan/n565"
+  },
+  {
+    "name": "アーケン",
+    "url": "https://yakkun.com/ch/zukan/n566"
+  },
+  {
+    "name": "アーケオス",
+    "url": "https://yakkun.com/ch/zukan/n567"
+  },
+  {
+    "name": "ヤブクロン",
+    "url": "https://yakkun.com/ch/zukan/n568"
+  },
+  {
+    "name": "ダストダス",
+    "url": "https://yakkun.com/ch/zukan/n569"
+  },
+  {
+    "name": "ゾロア",
+    "url": "https://yakkun.com/ch/zukan/n570"
+  },
+  {
+    "name": "ゾロア(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n570h"
+  },
+  {
+    "name": "ゾロアーク",
+    "url": "https://yakkun.com/ch/zukan/n571"
+  },
+  {
+    "name": "ゾロアーク(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n571h"
+  },
+  {
+    "name": "チラーミィ",
+    "url": "https://yakkun.com/ch/zukan/n572"
+  },
+  {
+    "name": "チラチーノ",
+    "url": "https://yakkun.com/ch/zukan/n573"
+  },
+  {
+    "name": "ゴチム",
+    "url": "https://yakkun.com/ch/zukan/n574"
+  },
+  {
+    "name": "ゴチミル",
+    "url": "https://yakkun.com/ch/zukan/n575"
+  },
+  {
+    "name": "ゴチルゼル",
+    "url": "https://yakkun.com/ch/zukan/n576"
+  },
+  {
+    "name": "ユニラン",
+    "url": "https://yakkun.com/ch/zukan/n577"
+  },
+  {
+    "name": "ダブラン",
+    "url": "https://yakkun.com/ch/zukan/n578"
+  },
+  {
+    "name": "ランクルス",
+    "url": "https://yakkun.com/ch/zukan/n579"
+  },
+  {
+    "name": "コアルヒー",
+    "url": "https://yakkun.com/ch/zukan/n580"
+  },
+  {
+    "name": "スワンナ",
+    "url": "https://yakkun.com/ch/zukan/n581"
+  },
+  {
+    "name": "バニプッチ",
+    "url": "https://yakkun.com/ch/zukan/n582"
+  },
+  {
+    "name": "バニリッチ",
+    "url": "https://yakkun.com/ch/zukan/n583"
+  },
+  {
+    "name": "バイバニラ",
+    "url": "https://yakkun.com/ch/zukan/n584"
+  },
+  {
+    "name": "シキジカ",
+    "url": "https://yakkun.com/ch/zukan/n585"
+  },
+  {
+    "name": "メブキジカ",
+    "url": "https://yakkun.com/ch/zukan/n586"
+  },
+  {
+    "name": "エモンガ",
+    "url": "https://yakkun.com/ch/zukan/n587"
+  },
+  {
+    "name": "カブルモ",
+    "url": "https://yakkun.com/ch/zukan/n588"
+  },
+  {
+    "name": "シュバルゴ",
+    "url": "https://yakkun.com/ch/zukan/n589"
+  },
+  {
+    "name": "タマゲタケ",
+    "url": "https://yakkun.com/ch/zukan/n590"
+  },
+  {
+    "name": "モロバレル",
+    "url": "https://yakkun.com/ch/zukan/n591"
+  },
+  {
+    "name": "プルリル",
+    "url": "https://yakkun.com/ch/zukan/n592"
+  },
+  {
+    "name": "ブルンゲル",
+    "url": "https://yakkun.com/ch/zukan/n593"
+  },
+  {
+    "name": "ママンボウ",
+    "url": "https://yakkun.com/ch/zukan/n594"
+  },
+  {
+    "name": "バチュル",
+    "url": "https://yakkun.com/ch/zukan/n595"
+  },
+  {
+    "name": "デンチュラ",
+    "url": "https://yakkun.com/ch/zukan/n596"
+  },
+  {
+    "name": "テッシード",
+    "url": "https://yakkun.com/ch/zukan/n597"
+  },
+  {
+    "name": "ナットレイ",
+    "url": "https://yakkun.com/ch/zukan/n598"
+  },
+  {
+    "name": "ギアル",
+    "url": "https://yakkun.com/ch/zukan/n599"
+  },
+  {
+    "name": "ギギアル",
+    "url": "https://yakkun.com/ch/zukan/n600"
+  },
+  {
+    "name": "ギギギアル",
+    "url": "https://yakkun.com/ch/zukan/n601"
+  },
+  {
+    "name": "シビシラス",
+    "url": "https://yakkun.com/ch/zukan/n602"
+  },
+  {
+    "name": "シビビール",
+    "url": "https://yakkun.com/ch/zukan/n603"
+  },
+  {
+    "name": "シビルドン",
+    "url": "https://yakkun.com/ch/zukan/n604"
+  },
+  {
+    "name": "メガシビルドン",
+    "url": "https://yakkun.com/ch/zukan/n604m"
+  },
+  {
+    "name": "リグレー",
+    "url": "https://yakkun.com/ch/zukan/n605"
+  },
+  {
+    "name": "オーベム",
+    "url": "https://yakkun.com/ch/zukan/n606"
+  },
+  {
+    "name": "ヒトモシ",
+    "url": "https://yakkun.com/ch/zukan/n607"
+  },
+  {
+    "name": "ランプラー",
+    "url": "https://yakkun.com/ch/zukan/n608"
+  },
+  {
+    "name": "シャンデラ",
+    "url": "https://yakkun.com/ch/zukan/n609"
+  },
+  {
+    "name": "メガシャンデラ",
+    "url": "https://yakkun.com/ch/zukan/n609m"
+  },
+  {
+    "name": "キバゴ",
+    "url": "https://yakkun.com/ch/zukan/n610"
+  },
+  {
+    "name": "オノンド",
+    "url": "https://yakkun.com/ch/zukan/n611"
+  },
+  {
+    "name": "オノノクス",
+    "url": "https://yakkun.com/ch/zukan/n612"
+  },
+  {
+    "name": "クマシュン",
+    "url": "https://yakkun.com/ch/zukan/n613"
+  },
+  {
+    "name": "ツンベアー",
+    "url": "https://yakkun.com/ch/zukan/n614"
+  },
+  {
+    "name": "フリージオ",
+    "url": "https://yakkun.com/ch/zukan/n615"
+  },
+  {
+    "name": "チョボマキ",
+    "url": "https://yakkun.com/ch/zukan/n616"
+  },
+  {
+    "name": "アギルダー",
+    "url": "https://yakkun.com/ch/zukan/n617"
+  },
+  {
+    "name": "マッギョ",
+    "url": "https://yakkun.com/ch/zukan/n618"
+  },
+  {
+    "name": "マッギョ(ガラル)",
+    "url": "https://yakkun.com/ch/zukan/n618g"
+  },
+  {
+    "name": "コジョフー",
+    "url": "https://yakkun.com/ch/zukan/n619"
+  },
+  {
+    "name": "コジョンド",
+    "url": "https://yakkun.com/ch/zukan/n620"
+  },
+  {
+    "name": "クリムガン",
+    "url": "https://yakkun.com/ch/zukan/n621"
+  },
+  {
+    "name": "ゴビット",
+    "url": "https://yakkun.com/ch/zukan/n622"
+  },
+  {
+    "name": "ゴルーグ",
+    "url": "https://yakkun.com/ch/zukan/n623"
+  },
+  {
+    "name": "メガゴルーグ",
+    "url": "https://yakkun.com/ch/zukan/n623m"
+  },
+  {
+    "name": "コマタナ",
+    "url": "https://yakkun.com/ch/zukan/n624"
+  },
+  {
+    "name": "キリキザン",
+    "url": "https://yakkun.com/ch/zukan/n625"
+  },
+  {
+    "name": "バッフロン",
+    "url": "https://yakkun.com/ch/zukan/n626"
+  },
+  {
+    "name": "ワシボン",
+    "url": "https://yakkun.com/ch/zukan/n627"
+  },
+  {
+    "name": "ウォーグル",
+    "url": "https://yakkun.com/ch/zukan/n628"
+  },
+  {
+    "name": "ウォーグル(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n628h"
+  },
+  {
+    "name": "バルチャイ",
+    "url": "https://yakkun.com/ch/zukan/n629"
+  },
+  {
+    "name": "バルジーナ",
+    "url": "https://yakkun.com/ch/zukan/n630"
+  },
+  {
+    "name": "クイタラン",
+    "url": "https://yakkun.com/ch/zukan/n631"
+  },
+  {
+    "name": "アイアント",
+    "url": "https://yakkun.com/ch/zukan/n632"
+  },
+  {
+    "name": "モノズ",
+    "url": "https://yakkun.com/ch/zukan/n633"
+  },
+  {
+    "name": "ジヘッド",
+    "url": "https://yakkun.com/ch/zukan/n634"
+  },
+  {
+    "name": "サザンドラ",
+    "url": "https://yakkun.com/ch/zukan/n635"
+  },
+  {
+    "name": "メラルバ",
+    "url": "https://yakkun.com/ch/zukan/n636"
+  },
+  {
+    "name": "ウルガモス",
+    "url": "https://yakkun.com/ch/zukan/n637"
+  },
+  {
+    "name": "コバルオン",
+    "url": "https://yakkun.com/ch/zukan/n638"
+  },
+  {
+    "name": "テラキオン",
+    "url": "https://yakkun.com/ch/zukan/n639"
+  },
+  {
+    "name": "ビリジオン",
+    "url": "https://yakkun.com/ch/zukan/n640"
+  },
+  {
+    "name": "トルネロス(化身)",
+    "url": "https://yakkun.com/ch/zukan/n641"
+  },
+  {
+    "name": "トルネロス(霊獣)",
+    "url": "https://yakkun.com/ch/zukan/n641a"
+  },
+  {
+    "name": "ボルトロス(化身)",
+    "url": "https://yakkun.com/ch/zukan/n642"
+  },
+  {
+    "name": "ボルトロス(霊獣)",
+    "url": "https://yakkun.com/ch/zukan/n642a"
+  },
+  {
+    "name": "レシラム",
+    "url": "https://yakkun.com/ch/zukan/n643"
+  },
+  {
+    "name": "ゼクロム",
+    "url": "https://yakkun.com/ch/zukan/n644"
+  },
+  {
+    "name": "ランドロス(化身)",
+    "url": "https://yakkun.com/ch/zukan/n645"
+  },
+  {
+    "name": "ランドロス(霊獣)",
+    "url": "https://yakkun.com/ch/zukan/n645a"
+  },
+  {
+    "name": "キュレム",
+    "url": "https://yakkun.com/ch/zukan/n646"
+  },
+  {
+    "name": "ホワイトキュレム",
+    "url": "https://yakkun.com/ch/zukan/n646w"
+  },
+  {
+    "name": "ブラックキュレム",
+    "url": "https://yakkun.com/ch/zukan/n646b"
+  },
+  {
+    "name": "ケルディオ(いつも)",
+    "url": "https://yakkun.com/ch/zukan/n647"
+  },
+  {
+    "name": "ケルディオ(覚悟)",
+    "url": "https://yakkun.com/ch/zukan/n647k"
+  },
+  {
+    "name": "メロエッタ(ボイス)",
+    "url": "https://yakkun.com/ch/zukan/n648"
+  },
+  {
+    "name": "メロエッタ(ステップ)",
+    "url": "https://yakkun.com/ch/zukan/n648f"
+  },
+  {
+    "name": "ゲノセクト",
+    "url": "https://yakkun.com/ch/zukan/n649"
+  },
+  {
+    "name": "ハリマロン",
+    "url": "https://yakkun.com/ch/zukan/n650"
+  },
+  {
+    "name": "ハリボーグ",
+    "url": "https://yakkun.com/ch/zukan/n651"
+  },
+  {
+    "name": "ブリガロン",
+    "url": "https://yakkun.com/ch/zukan/n652"
+  },
+  {
+    "name": "メガブリガロン",
+    "url": "https://yakkun.com/ch/zukan/n652m"
+  },
+  {
+    "name": "フォッコ",
+    "url": "https://yakkun.com/ch/zukan/n653"
+  },
+  {
+    "name": "テールナー",
+    "url": "https://yakkun.com/ch/zukan/n654"
+  },
+  {
+    "name": "マフォクシー",
+    "url": "https://yakkun.com/ch/zukan/n655"
+  },
+  {
+    "name": "メガマフォクシー",
+    "url": "https://yakkun.com/ch/zukan/n655m"
+  },
+  {
+    "name": "ケロマツ",
+    "url": "https://yakkun.com/ch/zukan/n656"
+  },
+  {
+    "name": "ゲコガシラ",
+    "url": "https://yakkun.com/ch/zukan/n657"
+  },
+  {
+    "name": "ゲッコウガ",
+    "url": "https://yakkun.com/ch/zukan/n658"
+  },
+  {
+    "name": "メガゲッコウガ",
+    "url": "https://yakkun.com/ch/zukan/n658m"
+  },
+  {
+    "name": "ホルビー",
+    "url": "https://yakkun.com/ch/zukan/n659"
+  },
+  {
+    "name": "ホルード",
+    "url": "https://yakkun.com/ch/zukan/n660"
+  },
+  {
+    "name": "ヤヤコマ",
+    "url": "https://yakkun.com/ch/zukan/n661"
+  },
+  {
+    "name": "ヒノヤコマ",
+    "url": "https://yakkun.com/ch/zukan/n662"
+  },
+  {
+    "name": "ファイアロー",
+    "url": "https://yakkun.com/ch/zukan/n663"
+  },
+  {
+    "name": "コフキムシ",
+    "url": "https://yakkun.com/ch/zukan/n664"
+  },
+  {
+    "name": "コフーライ",
+    "url": "https://yakkun.com/ch/zukan/n665"
+  },
+  {
+    "name": "ビビヨン",
+    "url": "https://yakkun.com/ch/zukan/n666"
+  },
+  {
+    "name": "シシコ",
+    "url": "https://yakkun.com/ch/zukan/n667"
+  },
+  {
+    "name": "カエンジシ",
+    "url": "https://yakkun.com/ch/zukan/n668"
+  },
+  {
+    "name": "メガカエンジシ",
+    "url": "https://yakkun.com/ch/zukan/n668m"
+  },
+  {
+    "name": "フラベベ",
+    "url": "https://yakkun.com/ch/zukan/n669"
+  },
+  {
+    "name": "フラエッテ",
+    "url": "https://yakkun.com/ch/zukan/n670"
+  },
+  {
+    "name": "フラエッテ(えいえん)",
+    "url": "https://yakkun.com/ch/zukan/n670e"
+  },
+  {
+    "name": "メガフラエッテ",
+    "url": "https://yakkun.com/ch/zukan/n670m"
+  },
+  {
+    "name": "フラージェス",
+    "url": "https://yakkun.com/ch/zukan/n671"
+  },
+  {
+    "name": "メェークル",
+    "url": "https://yakkun.com/ch/zukan/n672"
+  },
+  {
+    "name": "ゴーゴート",
+    "url": "https://yakkun.com/ch/zukan/n673"
+  },
+  {
+    "name": "ヤンチャム",
+    "url": "https://yakkun.com/ch/zukan/n674"
+  },
+  {
+    "name": "ゴロンダ",
+    "url": "https://yakkun.com/ch/zukan/n675"
+  },
+  {
+    "name": "トリミアン",
+    "url": "https://yakkun.com/ch/zukan/n676"
+  },
+  {
+    "name": "ニャスパー",
+    "url": "https://yakkun.com/ch/zukan/n677"
+  },
+  {
+    "name": "ニャオニクス♂",
+    "url": "https://yakkun.com/ch/zukan/n678"
+  },
+  {
+    "name": "ニャオニクス♀",
+    "url": "https://yakkun.com/ch/zukan/n678f"
+  },
+  {
+    "name": "メガニャオニクス♂",
+    "url": "https://yakkun.com/ch/zukan/n678m"
+  },
+  {
+    "name": "メガニャオニクス♀",
+    "url": "https://yakkun.com/ch/zukan/n678fm"
+  },
+  {
+    "name": "ヒトツキ",
+    "url": "https://yakkun.com/ch/zukan/n679"
+  },
+  {
+    "name": "ニダンギル",
+    "url": "https://yakkun.com/ch/zukan/n680"
+  },
+  {
+    "name": "ギルガルド(シールド)",
+    "url": "https://yakkun.com/ch/zukan/n681"
+  },
+  {
+    "name": "ギルガルド(ブレード)",
+    "url": "https://yakkun.com/ch/zukan/n681b"
+  },
+  {
+    "name": "シュシュプ",
+    "url": "https://yakkun.com/ch/zukan/n682"
+  },
+  {
+    "name": "フレフワン",
+    "url": "https://yakkun.com/ch/zukan/n683"
+  },
+  {
+    "name": "ペロッパフ",
+    "url": "https://yakkun.com/ch/zukan/n684"
+  },
+  {
+    "name": "ペロリーム",
+    "url": "https://yakkun.com/ch/zukan/n685"
+  },
+  {
+    "name": "マーイーカ",
+    "url": "https://yakkun.com/ch/zukan/n686"
+  },
+  {
+    "name": "カラマネロ",
+    "url": "https://yakkun.com/ch/zukan/n687"
+  },
+  {
+    "name": "メガカラマネロ",
+    "url": "https://yakkun.com/ch/zukan/n687m"
+  },
+  {
+    "name": "カメテテ",
+    "url": "https://yakkun.com/ch/zukan/n688"
+  },
+  {
+    "name": "ガメノデス",
+    "url": "https://yakkun.com/ch/zukan/n689"
+  },
+  {
+    "name": "メガガメノデス",
+    "url": "https://yakkun.com/ch/zukan/n689m"
+  },
+  {
+    "name": "クズモー",
+    "url": "https://yakkun.com/ch/zukan/n690"
+  },
+  {
+    "name": "ドラミドロ",
+    "url": "https://yakkun.com/ch/zukan/n691"
+  },
+  {
+    "name": "メガドラミドロ",
+    "url": "https://yakkun.com/ch/zukan/n691m"
+  },
+  {
+    "name": "ウデッポウ",
+    "url": "https://yakkun.com/ch/zukan/n692"
+  },
+  {
+    "name": "ブロスター",
+    "url": "https://yakkun.com/ch/zukan/n693"
+  },
+  {
+    "name": "エリキテル",
+    "url": "https://yakkun.com/ch/zukan/n694"
+  },
+  {
+    "name": "エレザード",
+    "url": "https://yakkun.com/ch/zukan/n695"
+  },
+  {
+    "name": "チゴラス",
+    "url": "https://yakkun.com/ch/zukan/n696"
+  },
+  {
+    "name": "ガチゴラス",
+    "url": "https://yakkun.com/ch/zukan/n697"
+  },
+  {
+    "name": "アマルス",
+    "url": "https://yakkun.com/ch/zukan/n698"
+  },
+  {
+    "name": "アマルルガ",
+    "url": "https://yakkun.com/ch/zukan/n699"
+  },
+  {
+    "name": "ニンフィア",
+    "url": "https://yakkun.com/ch/zukan/n700"
+  },
+  {
+    "name": "ルチャブル",
+    "url": "https://yakkun.com/ch/zukan/n701"
+  },
+  {
+    "name": "メガルチャブル",
+    "url": "https://yakkun.com/ch/zukan/n701m"
+  },
+  {
+    "name": "デデンネ",
+    "url": "https://yakkun.com/ch/zukan/n702"
+  },
+  {
+    "name": "メレシー",
+    "url": "https://yakkun.com/ch/zukan/n703"
+  },
+  {
+    "name": "ヌメラ",
+    "url": "https://yakkun.com/ch/zukan/n704"
+  },
+  {
+    "name": "ヌメイル",
+    "url": "https://yakkun.com/ch/zukan/n705"
+  },
+  {
+    "name": "ヌメイル(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n705h"
+  },
+  {
+    "name": "ヌメルゴン",
+    "url": "https://yakkun.com/ch/zukan/n706"
+  },
+  {
+    "name": "ヌメルゴン(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n706h"
+  },
+  {
+    "name": "クレッフィ",
+    "url": "https://yakkun.com/ch/zukan/n707"
+  },
+  {
+    "name": "ボクレー",
+    "url": "https://yakkun.com/ch/zukan/n708"
+  },
+  {
+    "name": "オーロット",
+    "url": "https://yakkun.com/ch/zukan/n709"
+  },
+  {
+    "name": "バケッチャ(普通)",
+    "url": "https://yakkun.com/ch/zukan/n710"
+  },
+  {
+    "name": "バケッチャ(小)",
+    "url": "https://yakkun.com/ch/zukan/n710s"
+  },
+  {
+    "name": "バケッチャ(大)",
+    "url": "https://yakkun.com/ch/zukan/n710l"
+  },
+  {
+    "name": "バケッチャ(特大)",
+    "url": "https://yakkun.com/ch/zukan/n710k"
+  },
+  {
+    "name": "パンプジン(普通)",
+    "url": "https://yakkun.com/ch/zukan/n711"
+  },
+  {
+    "name": "パンプジン(小)",
+    "url": "https://yakkun.com/ch/zukan/n711s"
+  },
+  {
+    "name": "パンプジン(大)",
+    "url": "https://yakkun.com/ch/zukan/n711l"
+  },
+  {
+    "name": "パンプジン(特大)",
+    "url": "https://yakkun.com/ch/zukan/n711k"
+  },
+  {
+    "name": "カチコール",
+    "url": "https://yakkun.com/ch/zukan/n712"
+  },
+  {
+    "name": "クレベース",
+    "url": "https://yakkun.com/ch/zukan/n713"
+  },
+  {
+    "name": "クレベース(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n713h"
+  },
+  {
+    "name": "オンバット",
+    "url": "https://yakkun.com/ch/zukan/n714"
+  },
+  {
+    "name": "オンバーン",
+    "url": "https://yakkun.com/ch/zukan/n715"
+  },
+  {
+    "name": "ゼルネアス",
+    "url": "https://yakkun.com/ch/zukan/n716"
+  },
+  {
+    "name": "イベルタル",
+    "url": "https://yakkun.com/ch/zukan/n717"
+  },
+  {
+    "name": "ジガルデ(50%)",
+    "url": "https://yakkun.com/ch/zukan/n718"
+  },
+  {
+    "name": "ジガルデ(10%)",
+    "url": "https://yakkun.com/ch/zukan/n718t"
+  },
+  {
+    "name": "ジガルデ(パーフェクト)",
+    "url": "https://yakkun.com/ch/zukan/n718c"
+  },
+  {
+    "name": "メガジガルデ",
+    "url": "https://yakkun.com/ch/zukan/n718m"
+  },
+  {
+    "name": "ディアンシー",
+    "url": "https://yakkun.com/ch/zukan/n719"
+  },
+  {
+    "name": "メガディアンシー",
+    "url": "https://yakkun.com/ch/zukan/n719m"
+  },
+  {
+    "name": "フーパ(いましめ)",
+    "url": "https://yakkun.com/ch/zukan/n720"
+  },
+  {
+    "name": "フーパ(ときはな)",
+    "url": "https://yakkun.com/ch/zukan/n720u"
+  },
+  {
+    "name": "ボルケニオン",
+    "url": "https://yakkun.com/ch/zukan/n721"
+  },
+  {
+    "name": "モクロー",
+    "url": "https://yakkun.com/ch/zukan/n722"
+  },
+  {
+    "name": "フクスロー",
+    "url": "https://yakkun.com/ch/zukan/n723"
+  },
+  {
+    "name": "ジュナイパー",
+    "url": "https://yakkun.com/ch/zukan/n724"
+  },
+  {
+    "name": "ジュナイパー(ヒスイ)",
+    "url": "https://yakkun.com/ch/zukan/n724h"
+  },
+  {
+    "name": "ニャビー",
+    "url": "https://yakkun.com/ch/zukan/n725"
+  },
+  {
+    "name": "ニャヒート",
+    "url": "https://yakkun.com/ch/zukan/n726"
+  },
+  {
+    "name": "ガオガエン",
+    "url": "https://yakkun.com/ch/zukan/n727"
+  },
+  {
+    "name": "アシマリ",
+    "url": "https://yakkun.com/ch/zukan/n728"
+  },
+  {
+    "name": "オシャマリ",
+    "url": "https://yakkun.com/ch/zukan/n729"
+  },
+  {
+    "name": "アシレーヌ",
+    "url": "https://yakkun.com/ch/zukan/n730"
+  },
+  {
+    "name": "ツツケラ",
+    "url": "https://yakkun.com/ch/zukan/n731"
+  },
+  {
+    "name": "ケララッパ",
+    "url": "https://yakkun.com/ch/zukan/n732"
+  },
+  {
+    "name": "ドデカバシ",
+    "url": "https://yakkun.com/ch/zukan/n733"
+  },
+  {
+    "name": "ヤングース",
+    "url": "https://yakkun.com/ch/zukan/n734"
+  },
+  {
+    "name": "デカグース",
+    "url": "https://yakkun.com/ch/zukan/n735"
+  },
+  {
+    "name": "アゴジムシ",
+    "url": "https://yakkun.com/ch/zukan/n736"
+  },
+  {
+    "name": "デンヂムシ",
+    "url": "https://yakkun.com/ch/zukan/n737"
+  },
+  {
+    "name": "クワガノン",
+    "url": "https://yakkun.com/ch/zukan/n738"
+  },
+  {
+    "name": "マケンカニ",
+    "url": "https://yakkun.com/ch/zukan/n739"
+  },
+  {
+    "name": "ケケンカニ",
+    "url": "https://yakkun.com/ch/zukan/n740"
+  },
+  {
+    "name": "メガケケンカニ",
+    "url": "https://yakkun.com/ch/zukan/n740m"
+  },
+  {
+    "name": "オドリドリ(めらめら)",
+    "url": "https://yakkun.com/ch/zukan/n741"
+  },
+  {
+    "name": "オドリドリ(ぱちぱち)",
+    "url": "https://yakkun.com/ch/zukan/n741p"
+  },
+  {
+    "name": "オドリドリ(ふらふら)",
+    "url": "https://yakkun.com/ch/zukan/n741f"
+  },
+  {
+    "name": "オドリドリ(まいまい)",
+    "url": "https://yakkun.com/ch/zukan/n741m"
+  },
+  {
+    "name": "アブリー",
+    "url": "https://yakkun.com/ch/zukan/n742"
+  },
+  {
+    "name": "アブリボン",
+    "url": "https://yakkun.com/ch/zukan/n743"
+  },
+  {
+    "name": "イワンコ",
+    "url": "https://yakkun.com/ch/zukan/n744"
+  },
+  {
+    "name": "ルガルガン(まひる)",
+    "url": "https://yakkun.com/ch/zukan/n745"
+  },
+  {
+    "name": "ルガルガン(まよなか)",
+    "url": "https://yakkun.com/ch/zukan/n745f"
+  },
+  {
+    "name": "ルガルガン(たそがれ)",
+    "url": "https://yakkun.com/ch/zukan/n745d"
+  },
+  {
+    "name": "ヨワシ(単独)",
+    "url": "https://yakkun.com/ch/zukan/n746"
+  },
+  {
+    "name": "ヨワシ(群れ)",
+    "url": "https://yakkun.com/ch/zukan/n746f"
+  },
+  {
+    "name": "ヒドイデ",
+    "url": "https://yakkun.com/ch/zukan/n747"
+  },
+  {
+    "name": "ドヒドイデ",
+    "url": "https://yakkun.com/ch/zukan/n748"
+  },
+  {
+    "name": "ドロバンコ",
+    "url": "https://yakkun.com/ch/zukan/n749"
+  },
+  {
+    "name": "バンバドロ",
+    "url": "https://yakkun.com/ch/zukan/n750"
+  },
+  {
+    "name": "シズクモ",
+    "url": "https://yakkun.com/ch/zukan/n751"
+  },
+  {
+    "name": "オニシズクモ",
+    "url": "https://yakkun.com/ch/zukan/n752"
+  },
+  {
+    "name": "カリキリ",
+    "url": "https://yakkun.com/ch/zukan/n753"
+  },
+  {
+    "name": "ラランテス",
+    "url": "https://yakkun.com/ch/zukan/n754"
+  },
+  {
+    "name": "ネマシュ",
+    "url": "https://yakkun.com/ch/zukan/n755"
+  },
+  {
+    "name": "マシェード",
+    "url": "https://yakkun.com/ch/zukan/n756"
+  },
+  {
+    "name": "ヤトウモリ",
+    "url": "https://yakkun.com/ch/zukan/n757"
+  },
+  {
+    "name": "エンニュート",
+    "url": "https://yakkun.com/ch/zukan/n758"
+  },
+  {
+    "name": "ヌイコグマ",
+    "url": "https://yakkun.com/ch/zukan/n759"
+  },
+  {
+    "name": "キテルグマ",
+    "url": "https://yakkun.com/ch/zukan/n760"
+  },
+  {
+    "name": "アマカジ",
+    "url": "https://yakkun.com/ch/zukan/n761"
+  },
+  {
+    "name": "アママイコ",
+    "url": "https://yakkun.com/ch/zukan/n762"
+  },
+  {
+    "name": "アマージョ",
+    "url": "https://yakkun.com/ch/zukan/n763"
+  },
+  {
+    "name": "キュワワー",
+    "url": "https://yakkun.com/ch/zukan/n764"
+  },
+  {
+    "name": "ヤレユータン",
+    "url": "https://yakkun.com/ch/zukan/n765"
+  },
+  {
+    "name": "ナゲツケサル",
+    "url": "https://yakkun.com/ch/zukan/n766"
+  },
+  {
+    "name": "コソクムシ",
+    "url": "https://yakkun.com/ch/zukan/n767"
+  },
+  {
+    "name": "グソクムシャ",
+    "url": "https://yakkun.com/ch/zukan/n768"
+  },
+  {
+    "name": "メガグソクムシャ",
+    "url": "https://yakkun.com/ch/zukan/n768m"
+  },
+  {
+    "name": "スナバァ",
+    "url": "https://yakkun.com/ch/zukan/n769"
+  },
+  {
+    "name": "シロデスナ",
+    "url": "https://yakkun.com/ch/zukan/n770"
+  },
+  {
+    "name": "ナマコブシ",
+    "url": "https://yakkun.com/ch/zukan/n771"
+  },
+  {
+    "name": "タイプ：ヌル",
+    "url": "https://yakkun.com/ch/zukan/n772"
+  },
+  {
+    "name": "シルヴァディ",
+    "url": "https://yakkun.com/ch/zukan/n773"
+  },
+  {
+    "name": "メテノ(流星)",
+    "url": "https://yakkun.com/ch/zukan/n774"
+  },
+  {
+    "name": "メテノ(コア)",
+    "url": "https://yakkun.com/ch/zukan/n774f"
+  },
+  {
+    "name": "ネッコアラ",
+    "url": "https://yakkun.com/ch/zukan/n775"
+  },
+  {
+    "name": "バクガメス",
+    "url": "https://yakkun.com/ch/zukan/n776"
+  },
+  {
+    "name": "トゲデマル",
+    "url": "https://yakkun.com/ch/zukan/n777"
+  },
+  {
+    "name": "ミミッキュ",
+    "url": "https://yakkun.com/ch/zukan/n778"
+  },
+  {
+    "name": "ハギギシリ",
+    "url": "https://yakkun.com/ch/zukan/n779"
+  },
+  {
+    "name": "ジジーロン",
+    "url": "https://yakkun.com/ch/zukan/n780"
+  },
+  {
+    "name": "メガジジーロン",
+    "url": "https://yakkun.com/ch/zukan/n780m"
+  },
+  {
+    "name": "ダダリン",
+    "url": "https://yakkun.com/ch/zukan/n781"
+  },
+  {
+    "name": "ジャラコ",
+    "url": "https://yakkun.com/ch/zukan/n782"
+  },
+  {
+    "name": "ジャランゴ",
+    "url": "https://yakkun.com/ch/zukan/n783"
+  },
+  {
+    "name": "ジャラランガ",
+    "url": "https://yakkun.com/ch/zukan/n784"
+  },
+  {
+    "name": "カプ・コケコ",
+    "url": "https://yakkun.com/ch/zukan/n785"
+  },
+  {
+    "name": "カプ・テテフ",
+    "url": "https://yakkun.com/ch/zukan/n786"
+  },
+  {
+    "name": "カプ・ブルル",
+    "url": "https://yakkun.com/ch/zukan/n787"
+  },
+  {
+    "name": "カプ・レヒレ",
+    "url": "https://yakkun.com/ch/zukan/n788"
+  },
+  {
+    "name": "コスモッグ",
+    "url": "https://yakkun.com/ch/zukan/n789"
+  },
+  {
+    "name": "コスモウム",
+    "url": "https://yakkun.com/ch/zukan/n790"
+  },
+  {
+    "name": "ソルガレオ",
+    "url": "https://yakkun.com/ch/zukan/n791"
+  },
+  {
+    "name": "ルナアーラ",
+    "url": "https://yakkun.com/ch/zukan/n792"
+  },
+  {
+    "name": "ウツロイド",
+    "url": "https://yakkun.com/ch/zukan/n793"
+  },
+  {
+    "name": "マッシブーン",
+    "url": "https://yakkun.com/ch/zukan/n794"
+  },
+  {
+    "name": "フェローチェ",
+    "url": "https://yakkun.com/ch/zukan/n795"
+  },
+  {
+    "name": "デンジュモク",
+    "url": "https://yakkun.com/ch/zukan/n796"
+  },
+  {
+    "name": "テッカグヤ",
+    "url": "https://yakkun.com/ch/zukan/n797"
+  },
+  {
+    "name": "カミツルギ",
+    "url": "https://yakkun.com/ch/zukan/n798"
+  },
+  {
+    "name": "アクジキング",
+    "url": "https://yakkun.com/ch/zukan/n799"
+  },
+  {
+    "name": "ネクロズマ",
+    "url": "https://yakkun.com/ch/zukan/n800"
+  },
+  {
+    "name": "ネクロズマ(日食)",
+    "url": "https://yakkun.com/ch/zukan/n800s"
+  },
+  {
+    "name": "ネクロズマ(月食)",
+    "url": "https://yakkun.com/ch/zukan/n800m"
+  },
+  {
+    "name": "ウルトラネクロズマ",
+    "url": "https://yakkun.com/ch/zukan/n800u"
+  },
+  {
+    "name": "マギアナ",
+    "url": "https://yakkun.com/ch/zukan/n801"
+  },
+  {
+    "name": "メガマギアナ",
+    "url": "https://yakkun.com/ch/zukan/n801m"
+  },
+  {
+    "name": "マーシャドー",
+    "url": "https://yakkun.com/ch/zukan/n802"
+  },
+  {
+    "name": "ベベノム",
+    "url": "https://yakkun.com/ch/zukan/n803"
+  },
+  {
+    "name": "アーゴヨン",
+    "url": "https://yakkun.com/ch/zukan/n804"
+  },
+  {
+    "name": "ツンデツンデ",
+    "url": "https://yakkun.com/ch/zukan/n805"
+  },
+  {
+    "name": "ズガドーン",
+    "url": "https://yakkun.com/ch/zukan/n806"
+  },
+  {
+    "name": "ゼラオラ",
+    "url": "https://yakkun.com/ch/zukan/n807"
+  },
+  {
+    "name": "メガゼラオラ",
+    "url": "https://yakkun.com/ch/zukan/n807m"
+  },
+  {
+    "name": "メルタン",
+    "url": "https://yakkun.com/ch/zukan/n808"
+  },
+  {
+    "name": "メルメタル",
+    "url": "https://yakkun.com/ch/zukan/n809"
+  },
+  {
+    "name": "サルノリ",
+    "url": "https://yakkun.com/ch/zukan/n810"
+  },
+  {
+    "name": "バチンキー",
+    "url": "https://yakkun.com/ch/zukan/n811"
+  },
+  {
+    "name": "ゴリランダー",
+    "url": "https://yakkun.com/ch/zukan/n812"
+  },
+  {
+    "name": "ヒバニー",
+    "url": "https://yakkun.com/ch/zukan/n813"
+  },
+  {
+    "name": "ラビフット",
+    "url": "https://yakkun.com/ch/zukan/n814"
+  },
+  {
+    "name": "エースバーン",
+    "url": "https://yakkun.com/ch/zukan/n815"
+  },
+  {
+    "name": "メッソン",
+    "url": "https://yakkun.com/ch/zukan/n816"
+  },
+  {
+    "name": "ジメレオン",
+    "url": "https://yakkun.com/ch/zukan/n817"
+  },
+  {
+    "name": "インテレオン",
+    "url": "https://yakkun.com/ch/zukan/n818"
+  },
+  {
+    "name": "ホシガリス",
+    "url": "https://yakkun.com/ch/zukan/n819"
+  },
+  {
+    "name": "ヨクバリス",
+    "url": "https://yakkun.com/ch/zukan/n820"
+  },
+  {
+    "name": "ココガラ",
+    "url": "https://yakkun.com/ch/zukan/n821"
+  },
+  {
+    "name": "アオガラス",
+    "url": "https://yakkun.com/ch/zukan/n822"
+  },
+  {
+    "name": "アーマーガア",
+    "url": "https://yakkun.com/ch/zukan/n823"
+  },
+  {
+    "name": "サッチムシ",
+    "url": "https://yakkun.com/ch/zukan/n824"
+  },
+  {
+    "name": "レドームシ",
+    "url": "https://yakkun.com/ch/zukan/n825"
+  },
+  {
+    "name": "イオルブ",
+    "url": "https://yakkun.com/ch/zukan/n826"
+  },
+  {
+    "name": "クスネ",
+    "url": "https://yakkun.com/ch/zukan/n827"
+  },
+  {
+    "name": "フォクスライ",
+    "url": "https://yakkun.com/ch/zukan/n828"
+  },
+  {
+    "name": "ヒメンカ",
+    "url": "https://yakkun.com/ch/zukan/n829"
+  },
+  {
+    "name": "ワタシラガ",
+    "url": "https://yakkun.com/ch/zukan/n830"
+  },
+  {
+    "name": "ウールー",
+    "url": "https://yakkun.com/ch/zukan/n831"
+  },
+  {
+    "name": "バイウールー",
+    "url": "https://yakkun.com/ch/zukan/n832"
+  },
+  {
+    "name": "カムカメ",
+    "url": "https://yakkun.com/ch/zukan/n833"
+  },
+  {
+    "name": "カジリガメ",
+    "url": "https://yakkun.com/ch/zukan/n834"
+  },
+  {
+    "name": "ワンパチ",
+    "url": "https://yakkun.com/ch/zukan/n835"
+  },
+  {
+    "name": "パルスワン",
+    "url": "https://yakkun.com/ch/zukan/n836"
+  },
+  {
+    "name": "タンドン",
+    "url": "https://yakkun.com/ch/zukan/n837"
+  },
+  {
+    "name": "トロッゴン",
+    "url": "https://yakkun.com/ch/zukan/n838"
+  },
+  {
+    "name": "セキタンザン",
+    "url": "https://yakkun.com/ch/zukan/n839"
+  },
+  {
+    "name": "カジッチュ",
+    "url": "https://yakkun.com/ch/zukan/n840"
+  },
+  {
+    "name": "アップリュー",
+    "url": "https://yakkun.com/ch/zukan/n841"
+  },
+  {
+    "name": "タルップル",
+    "url": "https://yakkun.com/ch/zukan/n842"
+  },
+  {
+    "name": "スナヘビ",
+    "url": "https://yakkun.com/ch/zukan/n843"
+  },
+  {
+    "name": "サダイジャ",
+    "url": "https://yakkun.com/ch/zukan/n844"
+  },
+  {
+    "name": "ウッウ",
+    "url": "https://yakkun.com/ch/zukan/n845"
+  },
+  {
+    "name": "サシカマス",
+    "url": "https://yakkun.com/ch/zukan/n846"
+  },
+  {
+    "name": "カマスジョー",
+    "url": "https://yakkun.com/ch/zukan/n847"
+  },
+  {
+    "name": "エレズン",
+    "url": "https://yakkun.com/ch/zukan/n848"
+  },
+  {
+    "name": "ストリンダー(ハイ)",
+    "url": "https://yakkun.com/ch/zukan/n849"
+  },
+  {
+    "name": "ストリンダー(ロー)",
+    "url": "https://yakkun.com/ch/zukan/n849f"
+  },
+  {
+    "name": "ヤクデ",
+    "url": "https://yakkun.com/ch/zukan/n850"
+  },
+  {
+    "name": "マルヤクデ",
+    "url": "https://yakkun.com/ch/zukan/n851"
+  },
+  {
+    "name": "タタッコ",
+    "url": "https://yakkun.com/ch/zukan/n852"
+  },
+  {
+    "name": "オトスパス",
+    "url": "https://yakkun.com/ch/zukan/n853"
+  },
+  {
+    "name": "ヤバチャ",
+    "url": "https://yakkun.com/ch/zukan/n854"
+  },
+  {
+    "name": "ポットデス",
+    "url": "https://yakkun.com/ch/zukan/n855"
+  },
+  {
+    "name": "ミブリム",
+    "url": "https://yakkun.com/ch/zukan/n856"
+  },
+  {
+    "name": "テブリム",
+    "url": "https://yakkun.com/ch/zukan/n857"
+  },
+  {
+    "name": "ブリムオン",
+    "url": "https://yakkun.com/ch/zukan/n858"
+  },
+  {
+    "name": "ベロバー",
+    "url": "https://yakkun.com/ch/zukan/n859"
+  },
+  {
+    "name": "ギモー",
+    "url": "https://yakkun.com/ch/zukan/n860"
+  },
+  {
+    "name": "オーロンゲ",
+    "url": "https://yakkun.com/ch/zukan/n861"
+  },
+  {
+    "name": "タチフサグマ",
+    "url": "https://yakkun.com/ch/zukan/n862"
+  },
+  {
+    "name": "ニャイキング",
+    "url": "https://yakkun.com/ch/zukan/n863"
+  },
+  {
+    "name": "サニゴーン",
+    "url": "https://yakkun.com/ch/zukan/n864"
+  },
+  {
+    "name": "ネギガナイト",
+    "url": "https://yakkun.com/ch/zukan/n865"
+  },
+  {
+    "name": "バリコオル",
+    "url": "https://yakkun.com/ch/zukan/n866"
+  },
+  {
+    "name": "デスバーン",
+    "url": "https://yakkun.com/ch/zukan/n867"
+  },
+  {
+    "name": "マホミル",
+    "url": "https://yakkun.com/ch/zukan/n868"
+  },
+  {
+    "name": "マホイップ",
+    "url": "https://yakkun.com/ch/zukan/n869"
+  },
+  {
+    "name": "タイレーツ",
+    "url": "https://yakkun.com/ch/zukan/n870"
+  },
+  {
+    "name": "メガタイレーツ",
+    "url": "https://yakkun.com/ch/zukan/n870m"
+  },
+  {
+    "name": "バチンウニ",
+    "url": "https://yakkun.com/ch/zukan/n871"
+  },
+  {
+    "name": "ユキハミ",
+    "url": "https://yakkun.com/ch/zukan/n872"
+  },
+  {
+    "name": "モスノウ",
+    "url": "https://yakkun.com/ch/zukan/n873"
+  },
+  {
+    "name": "イシヘンジン",
+    "url": "https://yakkun.com/ch/zukan/n874"
+  },
+  {
+    "name": "コオリッポ(アイス)",
+    "url": "https://yakkun.com/ch/zukan/n875"
+  },
+  {
+    "name": "コオリッポ(ナイス)",
+    "url": "https://yakkun.com/ch/zukan/n875f"
+  },
+  {
+    "name": "イエッサン♂",
+    "url": "https://yakkun.com/ch/zukan/n876"
+  },
+  {
+    "name": "イエッサン♀",
+    "url": "https://yakkun.com/ch/zukan/n876f"
+  },
+  {
+    "name": "モルペコ",
+    "url": "https://yakkun.com/ch/zukan/n877"
+  },
+  {
+    "name": "ゾウドウ",
+    "url": "https://yakkun.com/ch/zukan/n878"
+  },
+  {
+    "name": "ダイオウドウ",
+    "url": "https://yakkun.com/ch/zukan/n879"
+  },
+  {
+    "name": "パッチラゴン",
+    "url": "https://yakkun.com/ch/zukan/n880"
+  },
+  {
+    "name": "パッチルドン",
+    "url": "https://yakkun.com/ch/zukan/n881"
+  },
+  {
+    "name": "ウオノラゴン",
+    "url": "https://yakkun.com/ch/zukan/n882"
+  },
+  {
+    "name": "ウオチルドン",
+    "url": "https://yakkun.com/ch/zukan/n883"
+  },
+  {
+    "name": "ジュラルドン",
+    "url": "https://yakkun.com/ch/zukan/n884"
+  },
+  {
+    "name": "ドラメシヤ",
+    "url": "https://yakkun.com/ch/zukan/n885"
+  },
+  {
+    "name": "ドロンチ",
+    "url": "https://yakkun.com/ch/zukan/n886"
+  },
+  {
+    "name": "ドラパルト",
+    "url": "https://yakkun.com/ch/zukan/n887"
+  },
+  {
+    "name": "ザシアン",
+    "url": "https://yakkun.com/ch/zukan/n888"
+  },
+  {
+    "name": "ザシアン(王)",
+    "url": "https://yakkun.com/ch/zukan/n888f"
+  },
+  {
+    "name": "ザマゼンタ",
+    "url": "https://yakkun.com/ch/zukan/n889"
+  },
+  {
+    "name": "ザマゼンタ(王)",
+    "url": "https://yakkun.com/ch/zukan/n889f"
+  },
+  {
+    "name": "ムゲンダイナ",
+    "url": "https://yakkun.com/ch/zukan/n890"
+  },
+  {
+    "name": "ダクマ",
+    "url": "https://yakkun.com/ch/zukan/n891"
+  },
+  {
+    "name": "ウーラオス(いちげき)",
+    "url": "https://yakkun.com/ch/zukan/n892"
+  },
+  {
+    "name": "ウーラオス(れんげき)",
+    "url": "https://yakkun.com/ch/zukan/n892r"
+  },
+  {
+    "name": "ザルード",
+    "url": "https://yakkun.com/ch/zukan/n893"
+  },
+  {
+    "name": "レジエレキ",
+    "url": "https://yakkun.com/ch/zukan/n894"
+  },
+  {
+    "name": "レジドラゴ",
+    "url": "https://yakkun.com/ch/zukan/n895"
+  },
+  {
+    "name": "ブリザポス",
+    "url": "https://yakkun.com/ch/zukan/n896"
+  },
+  {
+    "name": "レイスポス",
+    "url": "https://yakkun.com/ch/zukan/n897"
+  },
+  {
+    "name": "バドレックス",
+    "url": "https://yakkun.com/ch/zukan/n898"
+  },
+  {
+    "name": "バドレックス(はくば)",
+    "url": "https://yakkun.com/ch/zukan/n898w"
+  },
+  {
+    "name": "バドレックス(こくば)",
+    "url": "https://yakkun.com/ch/zukan/n898b"
+  },
+  {
+    "name": "アヤシシ",
+    "url": "https://yakkun.com/ch/zukan/n899"
+  },
+  {
+    "name": "バサギリ",
+    "url": "https://yakkun.com/ch/zukan/n900"
+  },
+  {
+    "name": "ガチグマ",
+    "url": "https://yakkun.com/ch/zukan/n901"
+  },
+  {
+    "name": "ガチグマ(アカツキ)",
+    "url": "https://yakkun.com/ch/zukan/n901f"
+  },
+  {
+    "name": "イダイトウ♂",
+    "url": "https://yakkun.com/ch/zukan/n902"
+  },
+  {
+    "name": "イダイトウ♀",
+    "url": "https://yakkun.com/ch/zukan/n902f"
+  },
+  {
+    "name": "オオニューラ",
+    "url": "https://yakkun.com/ch/zukan/n903"
+  },
+  {
+    "name": "ハリーマン",
+    "url": "https://yakkun.com/ch/zukan/n904"
+  },
+  {
+    "name": "ラブトロス(化身)",
+    "url": "https://yakkun.com/ch/zukan/n905"
+  },
+  {
+    "name": "ラブトロス(霊獣)",
+    "url": "https://yakkun.com/ch/zukan/n905a"
+  },
+  {
+    "name": "ニャオハ",
+    "url": "https://yakkun.com/ch/zukan/n906"
+  },
+  {
+    "name": "ニャローテ",
+    "url": "https://yakkun.com/ch/zukan/n907"
+  },
+  {
+    "name": "マスカーニャ",
+    "url": "https://yakkun.com/ch/zukan/n908"
+  },
+  {
+    "name": "ホゲータ",
+    "url": "https://yakkun.com/ch/zukan/n909"
+  },
+  {
+    "name": "アチゲータ",
+    "url": "https://yakkun.com/ch/zukan/n910"
+  },
+  {
+    "name": "ラウドボーン",
+    "url": "https://yakkun.com/ch/zukan/n911"
+  },
+  {
+    "name": "クワッス",
+    "url": "https://yakkun.com/ch/zukan/n912"
+  },
+  {
+    "name": "ウェルカモ",
+    "url": "https://yakkun.com/ch/zukan/n913"
+  },
+  {
+    "name": "ウェーニバル",
+    "url": "https://yakkun.com/ch/zukan/n914"
+  },
+  {
+    "name": "グルトン",
+    "url": "https://yakkun.com/ch/zukan/n915"
+  },
+  {
+    "name": "パフュートン♂",
+    "url": "https://yakkun.com/ch/zukan/n916"
+  },
+  {
+    "name": "パフュートン♀",
+    "url": "https://yakkun.com/ch/zukan/n916f"
+  },
+  {
+    "name": "タマンチュラ",
+    "url": "https://yakkun.com/ch/zukan/n918"
+  },
+  {
+    "name": "ワナイダー",
+    "url": "https://yakkun.com/ch/zukan/n919"
+  },
+  {
+    "name": "マメバッタ",
+    "url": "https://yakkun.com/ch/zukan/n920"
+  },
+  {
+    "name": "エクスレッグ",
+    "url": "https://yakkun.com/ch/zukan/n921"
+  },
+  {
+    "name": "パモ",
+    "url": "https://yakkun.com/ch/zukan/n954"
+  },
+  {
+    "name": "パモット",
+    "url": "https://yakkun.com/ch/zukan/n955"
+  },
+  {
+    "name": "パーモット",
+    "url": "https://yakkun.com/ch/zukan/n956"
+  },
+  {
+    "name": "ワッカネズミ",
+    "url": "https://yakkun.com/ch/zukan/n945"
+  },
+  {
+    "name": "イッカネズミ",
+    "url": "https://yakkun.com/ch/zukan/n946"
+  },
+  {
+    "name": "パピモッチ",
+    "url": "https://yakkun.com/ch/zukan/n970"
+  },
+  {
+    "name": "バウッツェル",
+    "url": "https://yakkun.com/ch/zukan/n971"
+  },
+  {
+    "name": "ミニーブ",
+    "url": "https://yakkun.com/ch/zukan/n935"
+  },
+  {
+    "name": "オリーニョ",
+    "url": "https://yakkun.com/ch/zukan/n936"
+  },
+  {
+    "name": "オリーヴァ",
+    "url": "https://yakkun.com/ch/zukan/n937"
+  },
+  {
+    "name": "イキリンコ",
+    "url": "https://yakkun.com/ch/zukan/n960"
+  },
+  {
+    "name": "コジオ",
+    "url": "https://yakkun.com/ch/zukan/n963"
+  },
+  {
+    "name": "ジオヅム",
+    "url": "https://yakkun.com/ch/zukan/n964"
+  },
+  {
+    "name": "キョジオーン",
+    "url": "https://yakkun.com/ch/zukan/n965"
+  },
+  {
+    "name": "カルボウ",
+    "url": "https://yakkun.com/ch/zukan/n1003"
+  },
+  {
+    "name": "グレンアルマ",
+    "url": "https://yakkun.com/ch/zukan/n1004"
+  },
+  {
+    "name": "ソウブレイズ",
+    "url": "https://yakkun.com/ch/zukan/n1005"
+  },
+  {
+    "name": "ズピカ",
+    "url": "https://yakkun.com/ch/zukan/n940"
+  },
+  {
+    "name": "ハラバリー",
+    "url": "https://yakkun.com/ch/zukan/n941"
+  },
+  {
+    "name": "カイデン",
+    "url": "https://yakkun.com/ch/zukan/n957"
+  },
+  {
+    "name": "タイカイデン",
+    "url": "https://yakkun.com/ch/zukan/n958"
+  },
+  {
+    "name": "オラチフ",
+    "url": "https://yakkun.com/ch/zukan/n972"
+  },
+  {
+    "name": "マフィティフ",
+    "url": "https://yakkun.com/ch/zukan/n973"
+  },
+  {
+    "name": "シルシュルー",
+    "url": "https://yakkun.com/ch/zukan/n968"
+  },
+  {
+    "name": "タギングル",
+    "url": "https://yakkun.com/ch/zukan/n969"
+  },
+  {
+    "name": "アノクサ",
+    "url": "https://yakkun.com/ch/zukan/n974"
+  },
+  {
+    "name": "アノホラグサ",
+    "url": "https://yakkun.com/ch/zukan/n975"
+  },
+  {
+    "name": "ノノクラゲ",
+    "url": "https://yakkun.com/ch/zukan/n1006"
+  },
+  {
+    "name": "リククラゲ",
+    "url": "https://yakkun.com/ch/zukan/n1007"
+  },
+  {
+    "name": "ガケガニ",
+    "url": "https://yakkun.com/ch/zukan/n962"
+  },
+  {
+    "name": "カプサイジ",
+    "url": "https://yakkun.com/ch/zukan/n938"
+  },
+  {
+    "name": "スコヴィラン",
+    "url": "https://yakkun.com/ch/zukan/n939"
+  },
+  {
+    "name": "メガスコヴィラン",
+    "url": "https://yakkun.com/ch/zukan/n939m"
+  },
+  {
+    "name": "シガロコ",
+    "url": "https://yakkun.com/ch/zukan/n922"
+  },
+  {
+    "name": "ベラカス",
+    "url": "https://yakkun.com/ch/zukan/n923"
+  },
+  {
+    "name": "ヒラヒナ",
+    "url": "https://yakkun.com/ch/zukan/n926"
+  },
+  {
+    "name": "クエスパトラ",
+    "url": "https://yakkun.com/ch/zukan/n927"
+  },
+  {
+    "name": "カヌチャン",
+    "url": "https://yakkun.com/ch/zukan/n1000"
+  },
+  {
+    "name": "ナカヌチャン",
+    "url": "https://yakkun.com/ch/zukan/n1001"
+  },
+  {
+    "name": "デカヌチャン",
+    "url": "https://yakkun.com/ch/zukan/n1002"
+  },
+  {
+    "name": "ウミディグダ",
+    "url": "https://yakkun.com/ch/zukan/n929"
+  },
+  {
+    "name": "ウミトリオ",
+    "url": "https://yakkun.com/ch/zukan/n930"
+  },
+  {
+    "name": "オトシドリ",
+    "url": "https://yakkun.com/ch/zukan/n959"
+  },
+  {
+    "name": "ナミイルカ",
+    "url": "https://yakkun.com/ch/zukan/n933"
+  },
+  {
+    "name": "イルカマン(ナイーブ)",
+    "url": "https://yakkun.com/ch/zukan/n934"
+  },
+  {
+    "name": "イルカマン(マイティ)",
+    "url": "https://yakkun.com/ch/zukan/n934f"
+  },
+  {
+    "name": "ブロロン",
+    "url": "https://yakkun.com/ch/zukan/n942"
+  },
+  {
+    "name": "ブロロローム",
+    "url": "https://yakkun.com/ch/zukan/n943"
+  },
+  {
+    "name": "モトトカゲ",
+    "url": "https://yakkun.com/ch/zukan/n953"
+  },
+  {
+    "name": "ミミズズ",
+    "url": "https://yakkun.com/ch/zukan/n944"
+  },
+  {
+    "name": "キラーメ",
+    "url": "https://yakkun.com/ch/zukan/n966"
+  },
+  {
+    "name": "キラフロル",
+    "url": "https://yakkun.com/ch/zukan/n967"
+  },
+  {
+    "name": "メガキラフロル",
+    "url": "https://yakkun.com/ch/zukan/n967m"
+  },
+  {
+    "name": "ボチ",
+    "url": "https://yakkun.com/ch/zukan/n924"
+  },
+  {
+    "name": "ハカドッグ",
+    "url": "https://yakkun.com/ch/zukan/n925"
+  },
+  {
+    "name": "カラミンゴ",
+    "url": "https://yakkun.com/ch/zukan/n961"
+  },
+  {
+    "name": "アルクジラ",
+    "url": "https://yakkun.com/ch/zukan/n947"
+  },
+  {
+    "name": "ハルクジラ",
+    "url": "https://yakkun.com/ch/zukan/n948"
+  },
+  {
+    "name": "ミガルーサ",
+    "url": "https://yakkun.com/ch/zukan/n932"
+  },
+  {
+    "name": "ヘイラッシャ",
+    "url": "https://yakkun.com/ch/zukan/n931"
+  },
+  {
+    "name": "シャリタツ",
+    "url": "https://yakkun.com/ch/zukan/n952"
+  },
+  {
+    "name": "メガシャリタツ",
+    "url": "https://yakkun.com/ch/zukan/n952m"
+  },
+  {
+    "name": "コノヨザル",
+    "url": "https://yakkun.com/ch/zukan/n1010"
+  },
+  {
+    "name": "ドオー",
+    "url": "https://yakkun.com/ch/zukan/n1009"
+  },
+  {
+    "name": "リキキリン",
+    "url": "https://yakkun.com/ch/zukan/n928"
+  },
+  {
+    "name": "ノココッチ",
+    "url": "https://yakkun.com/ch/zukan/n917"
+  },
+  {
+    "name": "ドドゲザン",
+    "url": "https://yakkun.com/ch/zukan/n1008"
+  },
+  {
+    "name": "イダイナキバ",
+    "url": "https://yakkun.com/ch/zukan/n978"
+  },
+  {
+    "name": "サケブシッポ",
+    "url": "https://yakkun.com/ch/zukan/n982"
+  },
+  {
+    "name": "アラブルタケ",
+    "url": "https://yakkun.com/ch/zukan/n979"
+  },
+  {
+    "name": "ハバタクカミ",
+    "url": "https://yakkun.com/ch/zukan/n983"
+  },
+  {
+    "name": "チヲハウハネ",
+    "url": "https://yakkun.com/ch/zukan/n984"
+  },
+  {
+    "name": "スナノケガワ",
+    "url": "https://yakkun.com/ch/zukan/n981"
+  },
+  {
+    "name": "テツノワダチ",
+    "url": "https://yakkun.com/ch/zukan/n986"
+  },
+  {
+    "name": "テツノツツミ",
+    "url": "https://yakkun.com/ch/zukan/n992"
+  },
+  {
+    "name": "テツノカイナ",
+    "url": "https://yakkun.com/ch/zukan/n989"
+  },
+  {
+    "name": "テツノコウベ",
+    "url": "https://yakkun.com/ch/zukan/n990"
+  },
+  {
+    "name": "テツノドクガ",
+    "url": "https://yakkun.com/ch/zukan/n988"
+  },
+  {
+    "name": "テツノイバラ",
+    "url": "https://yakkun.com/ch/zukan/n991"
+  },
+  {
+    "name": "セビエ",
+    "url": "https://yakkun.com/ch/zukan/n949"
+  },
+  {
+    "name": "セゴール",
+    "url": "https://yakkun.com/ch/zukan/n950"
+  },
+  {
+    "name": "セグレイブ",
+    "url": "https://yakkun.com/ch/zukan/n951"
+  },
+  {
+    "name": "メガセグレイブ",
+    "url": "https://yakkun.com/ch/zukan/n951m"
+  },
+  {
+    "name": "コレクレー(はこ)",
+    "url": "https://yakkun.com/ch/zukan/n976"
+  },
+  {
+    "name": "コレクレー(とほ)",
+    "url": "https://yakkun.com/ch/zukan/n976f"
+  },
+  {
+    "name": "サーフゴー",
+    "url": "https://yakkun.com/ch/zukan/n977"
+  },
+  {
+    "name": "チオンジェン",
+    "url": "https://yakkun.com/ch/zukan/n996"
+  },
+  {
+    "name": "パオジアン",
+    "url": "https://yakkun.com/ch/zukan/n995"
+  },
+  {
+    "name": "ディンルー",
+    "url": "https://yakkun.com/ch/zukan/n994"
+  },
+  {
+    "name": "イーユイ",
+    "url": "https://yakkun.com/ch/zukan/n997"
+  },
+  {
+    "name": "トドロクツキ",
+    "url": "https://yakkun.com/ch/zukan/n985"
+  },
+  {
+    "name": "テツノブジン",
+    "url": "https://yakkun.com/ch/zukan/n993"
+  },
+  {
+    "name": "コライドン",
+    "url": "https://yakkun.com/ch/zukan/n998"
+  },
+  {
+    "name": "ミライドン",
+    "url": "https://yakkun.com/ch/zukan/n999"
+  },
+  {
+    "name": "ウネルミナモ",
+    "url": "https://yakkun.com/ch/zukan/n980"
+  },
+  {
+    "name": "テツノイサハ",
+    "url": "https://yakkun.com/ch/zukan/n987"
+  },
+  {
+    "name": "カミッチュ",
+    "url": "https://yakkun.com/ch/zukan/n1012"
+  },
+  {
+    "name": "チャデス",
+    "url": "https://yakkun.com/ch/zukan/n1024"
+  },
+  {
+    "name": "ヤバソチャ",
+    "url": "https://yakkun.com/ch/zukan/n1025"
+  },
+  {
+    "name": "イイネイヌ",
+    "url": "https://yakkun.com/ch/zukan/n1014"
+  },
+  {
+    "name": "マシマシラ",
+    "url": "https://yakkun.com/ch/zukan/n1015"
+  },
+  {
+    "name": "キチキギス",
+    "url": "https://yakkun.com/ch/zukan/n1016"
+  },
+  {
+    "name": "オーガポン",
+    "url": "https://yakkun.com/ch/zukan/n1011"
+  },
+  {
+    "name": "オーガポン(いど)",
+    "url": "https://yakkun.com/ch/zukan/n1011w"
+  },
+  {
+    "name": "オーガポン(かまど)",
+    "url": "https://yakkun.com/ch/zukan/n1011h"
+  },
+  {
+    "name": "オーガポン(いしずえ)",
+    "url": "https://yakkun.com/ch/zukan/n1011c"
+  },
+  {
+    "name": "ブリジュラス",
+    "url": "https://yakkun.com/ch/zukan/n1023"
+  },
+  {
+    "name": "カミツオロチ",
+    "url": "https://yakkun.com/ch/zukan/n1013"
+  },
+  {
+    "name": "ウガツホムラ",
+    "url": "https://yakkun.com/ch/zukan/n1017"
+  },
+  {
+    "name": "タケルライコ",
+    "url": "https://yakkun.com/ch/zukan/n1018"
+  },
+  {
+    "name": "テツノイワオ",
+    "url": "https://yakkun.com/ch/zukan/n1020"
+  },
+  {
+    "name": "テツノカシラ",
+    "url": "https://yakkun.com/ch/zukan/n1019"
+  },
+  {
+    "name": "テラパゴス",
+    "url": "https://yakkun.com/ch/zukan/n1021"
+  },
+  {
+    "name": "テラパゴス(テラスタル)",
+    "url": "https://yakkun.com/ch/zukan/n1021t"
+  },
+  {
+    "name": "テラパゴス(ステラ)",
+    "url": "https://yakkun.com/ch/zukan/n1021s"
+  },
+  {
+    "name": "モモワロウ",
+    "url": "https://yakkun.com/ch/zukan/n1022"
+  },
+  {
+    "name": "新メガシンカポケモン一覧",
+    "url": "https://yakkun.com/ch/zukan/new_mega/"
+  }
+]

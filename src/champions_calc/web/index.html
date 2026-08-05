@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BATTLE SCOPE — Champions Calculator</title>
+  <link rel="stylesheet" href="styles.css?v=0.7.1">
+  <link rel="stylesheet" href="remaining.css?v=0.7.3">
+  <link rel="stylesheet" href="theme-v2.css?v=1.0.0">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">◈</span><div><strong>BATTLE SCOPE</strong><small>CHAMPIONS CALCULATOR</small></div></div>
+    <nav>
+      <button class="nav-item active" id="nav-calc"><span>計</span><div>ダメージ計算<small>対面・控え</small></div></button>
+      <button class="nav-item" id="nav-parties"><span>6</span><div>パーティ管理<small>登録・呼び出し</small></div></button>
+      <button class="nav-item"><span>録</span><div>対戦ログ<small>相手構築・照合</small></div></button>
+      <button class="nav-item"><span>映</span><div>映像入力<small>カメラ・自動読取</small></div></button>
+    </nav>
+    <div class="local"><i></i><b>オフライン動作</b><small>計算データは端末内だけで処理</small></div>
+  </aside>
+  <main>
+    <header><div><small class="eyebrow">BATTLE WORKSPACE</small><h1>対戦ダメージ分析</h1><p>盤面・構築・残りHPをひとつの画面で比較</p></div><button class="reset">↻ 条件をリセット</button></header>
+    <div id="calc-page">
+    <section class="capture panel">
+      <div class="capture-title"><small>対戦セッション</small><h2>OBS映像・相手パーティ読取</h2></div>
+      <div class="camera-controls"><select id="camera-select" aria-label="読み取るカメラ"><option value="">カメラを検索中…</option></select><button type="button" id="camera-refresh" title="カメラ一覧を更新">↻</button></div>
+      <button type="button" class="primary" id="capture-start">選択したカメラを読み取る</button>
+      <button type="button" class="secondary capture-file-button" id="capture-file">選出画面を取り込む</button>
+      <input id="capture-file-input" type="file" accept="image/png,image/jpeg" aria-label="選出画面画像">
+      <div class="status-row" id="statuses"></div>
+      <div class="signal" id="capture-signal"><span>映像入力なし</span><small>OBS仮想カメラを開始してから読み取ります</small></div>
+    </section>
+    <section class="rules panel">
+      <label class="party-loader">登録PT<select id="party-load-select"><option value="">選択してください</option></select><button type="button" id="party-load-button">呼び出す</button><span id="party-load-status" aria-live="polite"></span></label>
+      <label>ルール<select><option>シングル</option></select></label>
+      <label>天候<select id="weather-select"><option value="none">なし</option><option value="sun">晴れ</option><option value="rain">雨</option><option value="sandstorm">砂嵐</option><option value="snow">雪</option></select></label>
+      <label>フィールド<select id="field-select"><option value="none">なし</option><option value="electric">エレキフィールド</option><option value="grassy">グラスフィールド</option><option value="psychic">サイコフィールド</option><option value="misty">ミストフィールド</option></select></label>
+      <div class="wall-group"><small>自分側</small><label class="toggle"><input id="player-reflect" type="checkbox"><span></span>リフレクター</label><label class="toggle"><input id="player-light-screen" type="checkbox"><span></span>ひかりのかべ</label></div>
+      <div class="wall-group"><small>相手側</small><label class="toggle"><input id="opponent-reflect" type="checkbox"><span></span>リフレクター</label><label class="toggle"><input id="opponent-light-screen" type="checkbox"><span></span>ひかりのかべ</label></div>
+    </section>
+    <section class="panel player-roster-panel">
+      <div class="section-title"><div><small>自分のパーティ</small><h2>場・控えポケモン</h2></div><span>選択すると攻撃側を切り替えます</span></div>
+      <div id="player-team" class="team-list player-team-list"></div>
+    </section>
+    <section class="panel opponent-roster-panel"><div class="section-title"><div><small>相手パーティ</small><h2>相手パーティ・選出状態</h2></div><b class="pill purple">OCR待機</b></div><div id="opponent-team" class="team-list"></div></section>
+    <section class="combatants">
+      <div id="player-card" class="pokemon-card player"></div>
+      <div id="opponent-card" class="pokemon-card opponent"></div>
+    </section>
+    <section class="damage-grid">
+      <div class="panel damage-panel"><div class="section-title"><div><small>与えるダメージ</small><h2>自分の技・与ダメージ</h2></div><b class="pill cyan">自動計算</b></div><div id="moves"></div></div>
+      <div class="panel damage-panel"><div class="section-title"><div><small>受けるダメージ</small><h2>相手の技・被ダメージ</h2></div><b class="pill purple">自動計算</b></div><div id="incoming-moves"></div></div>
+    </section>
+    <section class="panel matrix-panel"><div class="section-title"><div><small>全体ダメージ表</small><h2>場・控えを含む与ダメージ</h2></div><span>相手を選択すると対面へ反映</span></div><div id="matrix" class="matrix"></div></section>
+    <section class="panel matrix-panel"><div class="section-title"><div><small>全体被ダメージ表</small><h2>相手の技 → 自分の場・控え</h2></div><span>自分の控えを含む計算結果</span></div><div id="incoming-matrix" class="matrix incoming-matrix"></div></section>
+    </div>
+    <section id="party-page" class="panel party-page" hidden>
+      <div class="section-title"><div><small>PARTY LIBRARY</small><h2>パーティ管理</h2></div><button type="button" id="party-new">新規作成</button></div>
+      <div class="party-toolbar"><label>PT名<input id="party-name" maxlength="40" placeholder="例：ランクバトル用"></label><select id="party-saved"><option value="">登録済みPTを選択</option></select><button type="button" id="party-edit-load">編集</button><button type="button" id="party-delete">削除</button></div>
+      <div id="party-editor" class="party-editor"></div>
+      <div class="party-save-row"><span id="party-message"></span><button type="button" id="party-save">このPTを保存</button></div>
+    </section>
+  </main>
+  <script src="app.js?v=0.7.2"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "champions-board-calc"
+version = "0.1.0"
+description = "Local OCR-assisted damage board for Pokemon Champions single battles"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "opencv-python>=4.10,<5",
+  "Pillow>=10,<12",
+  "pytesseract>=0.3.13,<0.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "ruff>=0.9,<1"]
+
+[project.scripts]
+champions-calc = "champions_calc.app:main"
+champions-web = "champions_calc.web_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+champions_calc = ["data/*.json", "web/*", "web/assets/*", "web/assets/recognition/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
